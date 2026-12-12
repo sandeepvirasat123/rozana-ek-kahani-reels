@@ -1,0 +1,5 @@
+engine/models/
+out/
+__pycache__/
+*.mp4
+*.wav

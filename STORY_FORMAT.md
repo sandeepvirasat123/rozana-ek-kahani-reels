@@ -1,0 +1,61 @@
+# Rozana Ek Kahani — daily story reels
+
+`python3 engine/make.py stories/DATE/partN.json OUTDIR` renders one 9:16 reel (Hindi AI voices, lip-sync, music, captions).
+`python3 engine/preview.py stories/DATE/partN.json sheet.jpg` draws one still per scene (fast; use it to check layouts before rendering).
+Run `sh setup.sh` once per fresh workspace.
+
+## Part file (JSON, UTF-8)
+```json
+{ "title": "चायवाले की बेटी", "file": "Chaiwale Ki Beti",      // file = ASCII name for the mp4
+  "part": 1, "parts": 4, "true_story": false, "mood": "hopeful",
+  "moral": "सपने हैसियत नहीं देखते…\nहिम्मत देखते हैं",          // LAST part only: shown + spoken on end card
+  "moral_spoken": "सपने हैसियत नहीं देखते… हिम्मत देखते हैं।",
+  "scenes": [ SCENE, ... ] }
+```
+Parts 1–3 automatically end with a "आगे क्या हुआ…? देखिए भाग N+1" card; part 1 shows the title + "भाग 1/4" (+ "सच्ची घटना पर आधारित" when true_story).
+
+## SCENE
+| key | values |
+|---|---|
+| bg | outdoor: `village` `town` `street` `field` `terrace` `river` `bridge` `school` `station` · indoor: `room` `kitchen` `classroom` `hospital` `office` · special: `note` `stage` `bokeh` |
+| time | `day` `morning` `sunset` `night` (indoor: shows in the window) |
+| cam | `in` (default) `out` `left` `right` `still` `shake` `sway`; `focus: [x,y]` (frame is 1080×1920, characters usually around y 1100–1760, use focus y ≈ 1250–1450) |
+| fx | list: `clouds` `birds` `kites` `stars` `sparkles` (behind people) · `rain` `fireflies` `motes` `confetti` `leaves` (in front) |
+| mood | overrides part mood for music: `happy` `hopeful` `sad` `tense` `emotional` |
+| sfx | `[{"type":"knock|snap|whoosh|bell|thunder|cheer|horn|heartbeat|door|phone","at":seconds}]` |
+| lights | warm glows `[[x,y,radius]]` (lanterns, street lamp ≈ `[lampx+95, 1080, 320]`) |
+| chars | list of characters (see below). Index in this list = `who` |
+| props | list of props (see below) |
+| lines | narration/dialogue in order (see below) |
+| min | minimum seconds for the scene |
+
+Ground line (feet) is automatic per background (street/village ≈ 1760, indoor 1720, bridge 1290, stage 1500).
+
+### Character
+`{"kind":"girl|boy|woman|man|oldman|oldwoman","x":540,"pose":"stand|wave|raise|hold|point|pray|facepalm|think","expr":"happy|sad|cry|joy|surprised|angry|neutral|closed","cloth":[r,g,b],"back":false,"mustache":true,"y":optional,"h":optional}`
+- Default heights: girl 520, boy 530, woman 640, man 700, oldman 680, oldwoman 630. Keep 2–4 characters per scene, x spaced ≥ 170 apart, inside 150–950.
+- `cry`/`joy` draw falling tears. Speaking characters get automatic lip-sync; everyone blinks.
+- Keep the same `cloth` for the same person across all parts so viewers recognise them. Show ageing by switching kind (girl→woman, man→oldman).
+
+### Prop
+`{"type":T,"x":..,"y":..,"s":60,"color":[r,g,b],"front":true}` — `front:true` draws in front of people.
+Held props: `{"type":"book","on":0}` puts it in character 0's hands (`dx`,`dy` to nudge).
+Types: `kite book bag cycle lantern trophy letter phone flowers pot cot table chair plant stall sign lamp medal tiffin bat ball frame`.
+`sign` accepts `text` (Hindi ok, `\n` for lines), `w`,`h` (half-size multipliers of s), `fs` font size, `tcolor`, `legs` (post height).
+Typical sizes: stall s=110 (`x`≈330, a person standing behind it at `y:1720`), cycle s=120 `y:1745`, lamp s=110.
+
+### Line
+`{"text":"spoken Hindi","show":"on-screen text (\n ok, '' to hide)","who":0,"voice":"narrator|girl|boy|woman|man|man2|oldman|oldwoman","style":"sub|note","pre":0.4}`
+- No `who` → narrator (female voice). With `who`, the voice follows that character's kind; use `"voice":"man2"` for a second adult male so two men sound different.
+- `style:"note"` shows a paper note card (centre y 720 by default, above heads) (letters, prices, messages).
+- Write numbers in words in `text` (दो हज़ार) and digits in `show` (रु. 2000). Avoid symbols like ₹ and emoji (font lacks them).
+- Keep each spoken line under ~20 words; subtitles ≤ 2 lines of ~28 characters.
+
+## Story rules
+- 4 parts per story, each 40–85 s: 4–6 scenes, ending on a cliffhanger (parts 1–3); part 4 resolves with a clear moral.
+- Alternate days: realistic everyday-life stories (family, village, school, work, struggle, kindness) and true stories of real people.
+- True stories: research with web search first; keep names, places, dates and events accurate; set `"true_story": true`; don't put invented quotes in a real person's mouth (narrate instead, or use well-documented quotes); avoid politics, religion-conflict, violence, tragedy involving children.
+- Suitable for all ages. No ghosts or fantasy on realistic days.
+- Check `stories/` so a story is never repeated.
+- Also write `stories/DATE/captions.md`: story type, one Instagram caption per part (Hindi, 1–2 lines, emoji ok there) and one hashtag line.
+- Indoor `rain` shows only through the window (room/kitchen/office).
