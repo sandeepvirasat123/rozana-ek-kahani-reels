@@ -1,0 +1,218 @@
+{
+ "title": "माउंटेन मैन",
+ "file": "Mountain Man Dashrath Manjhi",
+ "parts": 4,
+ "true_story": true,
+ "part": 3,
+ "mood": "hopeful",
+ "scenes": [
+  {
+   "bg": "hillwork",
+   "time": "day",
+   "cam": "shake",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "clouds"
+   ],
+   "sfx": [
+    {
+     "type": "hammer",
+     "at": 0.5
+    }
+   ],
+   "props": [
+    {
+     "type": "hammer",
+     "on": 0,
+     "hand": "r",
+     "s": 80,
+     "front": true
+    },
+    {
+     "type": "rocks",
+     "x": 780,
+     "y": 1760,
+     "s": 70,
+     "front": true
+    }
+   ],
+   "chars": [
+    {
+     "kind": "man",
+     "cloth": [
+      235,
+      228,
+      212
+     ],
+     "x": 480,
+     "pose": "wave",
+     "expr": "neutral"
+    }
+   ],
+   "lines": [
+    {
+     "text": "दिन… महीने… साल बीतते गए।",
+     "show": "दिन… महीने… साल बीतते गए"
+    },
+    {
+     "text": "धूप हो या बारिश, दशरथ का हथौड़ा, रोज़ चलता रहा।",
+     "show": "धूप हो या बारिश…\nदशरथ का हथौड़ा रोज़ चलता रहा"
+    }
+   ]
+  },
+  {
+   "bg": "hillwork",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "rain"
+   ],
+   "sfx": [
+    {
+     "type": "thunder",
+     "at": 0.4
+    },
+    {
+     "type": "hammer",
+     "at": 3
+    }
+   ],
+   "props": [
+    {
+     "type": "hammer",
+     "on": 0,
+     "hand": "r",
+     "s": 80,
+     "front": true
+    }
+   ],
+   "chars": [
+    {
+     "kind": "man",
+     "cloth": [
+      235,
+      228,
+      212
+     ],
+     "x": 540,
+     "pose": "wave",
+     "expr": "angry"
+    }
+   ],
+   "lines": [
+    {
+     "text": "बारिश में भी… वो रुके नहीं।",
+     "show": "बारिश में भी… वो रुके नहीं",
+     "pre": 1.0
+    }
+   ],
+   "min": 6
+  },
+  {
+   "bg": "hillwork",
+   "time": "sunset",
+   "cam": "right",
+   "focus": [
+    540,
+    1350
+   ],
+   "props": [
+    {
+     "type": "tiffin",
+     "on": 1,
+     "s": 55,
+     "front": true
+    },
+    {
+     "type": "rocks",
+     "x": 860,
+     "y": 1770,
+     "s": 60,
+     "front": true
+    }
+   ],
+   "chars": [
+    {
+     "kind": "man",
+     "cloth": [
+      235,
+      228,
+      212
+     ],
+     "x": 330,
+     "expr": "happy"
+    },
+    {
+     "kind": "woman",
+     "x": 560,
+     "cloth": [
+      60,
+      140,
+      120
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    },
+    {
+     "kind": "boy",
+     "x": 760,
+     "pose": "wave",
+     "expr": "happy"
+    }
+   ],
+   "lines": [
+    {
+     "text": "धीरे धीरे, लोगों की सोच बदलने लगी।",
+     "show": "धीरे-धीरे…\nलोगों की सोच बदलने लगी"
+    },
+    {
+     "text": "कुछ गाँव वाले, उनके लिए खाना और औज़ार लाने लगे।",
+     "show": "कुछ गाँव वाले उनके लिए\nखाना और औज़ार लाने लगे"
+    }
+   ]
+  },
+  {
+   "bg": "hillwork",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1300
+   ],
+   "fx": [
+    "stars"
+   ],
+   "mood": "emotional",
+   "chars": [
+    {
+     "kind": "oldman",
+     "cloth": [
+      235,
+      228,
+      212
+     ],
+     "x": 540,
+     "expr": "neutral"
+    }
+   ],
+   "lines": [
+    {
+     "text": "बाल सफ़ेद होने लगे… पर पहाड़ के बीच, अब रास्ता दिखने लगा था।",
+     "show": "बाल सफ़ेद होने लगे…\nपर पहाड़ में रास्ता दिखने लगा"
+    },
+    {
+     "text": "और फिर, बाईस साल बाद… वो दिन आ ही गया।",
+     "show": "और फिर… 22 साल बाद\nवो दिन आ ही गया",
+     "pre": 0.6
+    }
+   ]
+  }
+ ]
+}

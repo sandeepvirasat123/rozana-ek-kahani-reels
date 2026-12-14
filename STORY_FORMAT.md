@@ -17,7 +17,7 @@ Parts 1–3 automatically end with a "आगे क्या हुआ…? द�
 ## SCENE
 | key | values |
 |---|---|
-| bg | outdoor: `village` `town` `street` `field` `terrace` `river` `bridge` `school` `station` · indoor: `room` `kitchen` `classroom` `hospital` `office` · special: `note` `stage` `bokeh` |
+| bg | outdoor: `village` `town` `street` `field` `terrace` `river` `bridge` `school` `station` `hill` `hillwork` (half-cut) `hillcut` (road through hill) · indoor: `room` `kitchen` `classroom` `hospital` `office` · special: `note` `stage` `bokeh` |
 | time | `day` `morning` `sunset` `night` (indoor: shows in the window) |
 | cam | `in` (default) `out` `left` `right` `still` `shake` `sway`; `focus: [x,y]` (frame is 1080×1920, characters usually around y 1100–1760, use focus y ≈ 1250–1450) |
 | fx | list: `clouds` `birds` `kites` `stars` `sparkles` (behind people) · `rain` `fireflies` `motes` `confetti` `leaves` (in front) |
@@ -39,8 +39,8 @@ Ground line (feet) is automatic per background (street/village ≈ 1760, indoor 
 
 ### Prop
 `{"type":T,"x":..,"y":..,"s":60,"color":[r,g,b],"front":true}` — `front:true` draws in front of people.
-Held props: `{"type":"book","on":0}` puts it in character 0's hands (`dx`,`dy` to nudge).
-Types: `kite book bag cycle lantern trophy letter phone flowers pot cot table chair plant stall sign lamp medal tiffin bat ball frame`.
+Held props: `{"type":"book","on":0}` puts it in character 0's hands (`"hand":"r"` or `"l"` for one hand, e.g. a raised hammer with pose `wave`) (`dx`,`dy` to nudge).
+Types: `hammer rocks kite book bag cycle lantern trophy letter phone flowers pot cot table chair plant stall sign lamp medal tiffin bat ball frame`.
 `sign` accepts `text` (Hindi ok, `\n` for lines), `w`,`h` (half-size multipliers of s), `fs` font size, `tcolor`, `legs` (post height).
 Typical sizes: stall s=110 (`x`≈330, a person standing behind it at `y:1720`), cycle s=120 `y:1745`, lamp s=110.
 

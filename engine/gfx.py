@@ -180,6 +180,11 @@ def prop(d,p,dim=1.0):
             d.multiline_text(P(x,y),p['text'],font=f,anchor='mm',align='center',spacing=int(8*K),fill=C(tuple(p.get('tcolor',(255,255,255)))),language='hi')
     elif t=='lamp':  # street lamp
         rect(d,x-s*.08,y-s*6,x+s*.08,y,C((60,60,65))); line(d,[(x,y-s*6),(x+s*.8,y-s*6.2)],C((60,60,65)),s*.14); ell(d,x+s*.85,y-s*6.05,s*.3,s*.18,C((255,240,190)))
+    elif t=='hammer':
+        line(d,[(x,y),(x+s*.15,y-s*1.3)],C((150,100,60)),s*.12); poly(d,[(x-s*.25,y-s*1.25),(x+s*.5,y-s*1.4),(x+s*.55,y-s*1.15),(x-s*.2,y-s*1.0)],C((90,90,100)))
+    elif t=='rocks':
+        r=random.Random(int(x))
+        for i in range(9): ell(d,x+r.uniform(-1.2,1.2)*s,y-r.uniform(0,.6)*s,s*r.uniform(.25,.45),s*r.uniform(.18,.3),C(r.choice([(140,120,100),(110,92,78),(170,150,125)])))
     elif t=='medal': ell(d,x,y,s*.4,s*.4,C((240,190,40))); line(d,[(x-s*.3,y-s*1.2),(x,y-s*.4),(x+s*.3,y-s*1.2)],C((220,40,60)),s*.12)
     elif t=='tiffin':
         for i in range(3): rect(d,x-s*.45,y-s*(.4+i*.4),x+s*.45,y-s*(i*.4)-2,C((190,195,205)))
@@ -260,6 +265,30 @@ def outdoor(kind,time,seed):
         rect(d,-100,700,W+100,740,dc((120,90,70)))
         for x in range(0,W+60,300): rect(d,x,740,x+20,1000,dc((100,80,60)))
         gy=1780
+    elif kind in('hill','hillwork','hillcut'):
+        poly(d,[(-100,1250),(W+100,1230),(W+100,1560),(-100,1560)],dc((150,160,110)))
+        for x in range(-40,W+60,120): tree(d,x,1260,random.Random(x+seed).randint(70,120),dc((90,130,80)))
+        gap={'hill':0,'hillwork':70,'hillcut':230}[kind]; rc=dc((140,120,100)); rd=dc((110,92,78)); rl=dc((170,150,125))
+        L=[(-100,1560),(-100,900),(60,780),(200,640),(330,560),(430,520),(540-gap/2,500+gap*.6),(540-gap/2*1.25,1560)]
+        R=[(540+gap/2*1.25,1560),(540+gap/2,500+gap*.6),(650,520),(760,580),(880,660),(1000,760),(W+100,880),(W+100,1560)]
+        if gap==0: L=L[:6]+[(540,480)]+R[2:]; poly(d,L,rc); halves=[L]
+        else: poly(d,L,rc); poly(d,R,rc); halves=[L,R]
+        r=random.Random(seed+5)
+        for _ in range(60):
+            x=r.uniform(-60,W+60); y=r.uniform(620,1520); s=r.uniform(30,90)
+            if gap and abs(x-540)<gap*0.75: continue
+            if y<560+abs(x-540)*0.55: continue
+            poly(d,[(x-s,y),(x-s*.3,y-s*.6),(x+s*.7,y-s*.4),(x+s,y+s*.2),(x,y+s*.4)],r.choice([rd,rl]))
+        if gap:
+            poly(d,[(540-gap/2*1.25,1560),(540+gap/2*1.25,1560),(540+gap/2,1250),(540-gap/2,1250)],dc((200,170,120)))
+            for sx in (-1,1): line(d,[(540+sx*gap/2,500+gap*.6),(540+sx*gap/2*1.25,1560)],rd,6)
+        else:
+            line(d,[(200,1560),(320,1350),(260,1150),(400,950),(470,700)],dc((190,165,120)),14)
+        poly(d,[(-100,1540),(W+100,1540),(W+100,2100),(-100,2100)],dc((190,160,115)))
+        if gap: poly(d,[(540-gap/2*1.25,1540),(540+gap/2*1.25,1540),(540+gap*2.6,2100),(540-gap*2.6,2100)],dc((215,185,135)))
+        if kind=='hillwork':
+            for _ in range(14): x=540+r.uniform(-260,260); y=r.uniform(1560,1700); s=r.uniform(14,34); ell(d,x,y,s,s*.7,r.choice([rd,rl]))
+        gy=1780
     else: gy=1720
     if kind in('bridge',) and time=='sunset': pass
     return im,g,gy
@@ -311,7 +340,9 @@ def background(kind,time='day',seed=1):
     if kind=='bokeh':
         im=grad([(-100,(20,14,30)),(2000,(50,25,35))]); r=random.Random(seed)
         return im,[(r.uniform(0,W),r.uniform(0,H),r.uniform(40,120),(255,170,80),r.uniform(.3,.7)) for _ in range(26)],1800
-    return outdoor(kind,time,seed)
+    im,g,gy=outdoor(kind,time,seed)
+    if kind.startswith('hill') and time=='sunset': g=[(540,380,420,(255,170,90),.55)]+([(540,1000,160,(255,220,170),.6)] if kind=='hillcut' else [])
+    return im,g,gy
 def foreground(f,kind,time,gy):
     dc=lambda c:A4(dimc(c,time))
     if kind=='terrace':

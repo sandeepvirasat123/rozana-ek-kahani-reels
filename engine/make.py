@@ -59,7 +59,7 @@ def build(sc):
         infos.append(G.figure(f,x,y,kd,dim=dim,**{k:v for k,v in c.items() if k in('h','cloth','pose','expr','back','rh','lh','mustache')}))
     for p in sc.get('props',[]):
         if 'on' in p:
-            inf=infos[p['on']]; hx=(inf['lh'][0]+inf['rh'][0])/2; hy=(inf['lh'][1]+inf['rh'][1])/2
+            inf=infos[p['on']]; hd=p.get('hand'); hx,hy=(inf['rh'] if hd=='r' else inf['lh'] if hd=='l' else ((inf['lh'][0]+inf['rh'][0])/2,(inf['lh'][1]+inf['rh'][1])/2))
             G.prop(f,dict(p,x=hx+p.get('dx',0),y=hy+p.get('dy',0),s=p.get('s',60)*inf['h']/600),dim)
         elif p.get('front'): G.prop(f,dict(p,y=p.get('y',gy)),dim)
     if lights: b=cv2.add(b,G.glow(lights))
@@ -154,7 +154,7 @@ def music(n,regions):
             x+=beat; b+=1
     return m
 def sfx(n,events,rng=np.random.default_rng(3)):
-    o=np.zeros(n)
+    o=np.zeros(n); e_n={}
     def add(at,w):
         i=int(at*SR); L=min(len(w),n-i)
         if L>0 and i>=0: o[i:i+L]+=w[:L]
@@ -171,6 +171,8 @@ def sfx(n,events,rng=np.random.default_rng(3)):
         elif typ=='horn': x=tt[:int(1.5*SR)]; add(at,(np.sign(np.sin(2*np.pi*220*x))*.5+np.sin(2*np.pi*277*x))*np.minimum(x/0.05,1)*np.minimum((1.5-x)/0.2,1)*0.18)
         elif typ=='heartbeat':
             for k in range(4): x=tt[:int(.2*SR)]; add(at+k*0.8,np.sin(2*np.pi*55*x)*np.exp(-x*20)*0.9); add(at+k*0.8+0.22,np.sin(2*np.pi*50*x)*np.exp(-x*22)*0.6)
+        elif typ=='hammer':
+            for k in range(int(e_n.get(at,6))): x=tt[:int(.3*SR)]; add(at+k*0.75,(np.sin(2*np.pi*1800*x)*.5+np.sin(2*np.pi*2650*x)*.3+rng.standard_normal(len(x))*.4)*np.exp(-x*30)*0.5)
         elif typ=='door': x=tt[:int(.6*SR)]; add(at,np.sin(2*np.pi*(300-200*x)*x)*np.exp(-x*6)*0.3)
         elif typ=='phone':
             for k in range(3): x=tt[:int(.8*SR)]; add(at+k*1.2,(np.sin(2*np.pi*1000*x)+np.sin(2*np.pi*1300*x))*0.12*(np.sin(2*np.pi*20*x)>0))
