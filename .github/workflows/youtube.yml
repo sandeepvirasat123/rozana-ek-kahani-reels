@@ -23,7 +23,7 @@ jobs:
           D="${{ github.event.inputs.date }}"; [ -n "$D" ] || D=$(TZ=Asia/Kolkata date +%F); echo "DATE=$D" >> $GITHUB_ENV
           mkdir -p dl && cd dl
           if gh release download "reels-$D" -p "posted-youtube.txt" 2>/dev/null; then echo "already uploaded"; echo "SKIP=1" >> $GITHUB_ENV; exit 0; fi
-          gh release download "reels-$D" -p "* Full Story.mp4" -p captions.json
+          gh release download "reels-$D" -p "*Full?Story.mp4" -p captions.json
       - name: Upload
         if: env.SKIP != '1' && env.YT_REFRESH_TOKEN != ''
         env:
@@ -32,7 +32,7 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           YT_PRIVACY: ${{ vars.YT_PRIVACY }}
           DRY_RUN: ${{ github.event.inputs.dry_run }}
-        run: python3 tools/youtube.py dl/*" Full Story.mp4" dl/captions.json
+        run: python3 tools/youtube.py dl/*Full?Story.mp4 dl/captions.json
       - name: Mark uploaded
         if: env.SKIP != '1' && env.YT_REFRESH_TOKEN != '' && github.event.inputs.dry_run != '1'
         env: {GH_TOKEN: '${{ github.token }}'}

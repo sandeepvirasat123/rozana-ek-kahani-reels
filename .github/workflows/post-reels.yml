@@ -34,7 +34,7 @@ jobs:
         run: |
           mkdir -p dl && cd dl
           if gh release download "reels-$DATE" -p "posted-$PART.txt" 2>/dev/null; then echo "Part $PART already posted"; echo "SKIP=1" >> $GITHUB_ENV; exit 0; fi
-          gh release download "reels-$DATE" -p "* Part $PART.mp4" -p captions.json
+          gh release download "reels-$DATE" -p "*Part?${PART}.mp4" -p captions.json
           ls -la
       - name: Post
         if: env.SKIP != '1'
@@ -49,7 +49,7 @@ jobs:
           import json,sys; d=json.load(open('dl/captions.json')); p=int('$PART')
           c=(d.get('captions') or ['']*4)[p-1]; t=d.get('title','')
           print(f'{t} | भाग {p}/4\n\n{c}\n\n{d.get(\"hashtags\",\"#RozanaEkKahani\")}')")
-          python3 tools/post.py dl/*" Part $PART.mp4" "$CAP"
+          python3 tools/post.py dl/*Part?${PART}.mp4 "$CAP"
       - name: Mark posted
         if: env.SKIP != '1' && github.event.inputs.dry_run != '1'
         env: {GH_TOKEN: '${{ github.token }}'}
