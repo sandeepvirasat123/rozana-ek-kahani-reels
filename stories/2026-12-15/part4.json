@@ -1,0 +1,260 @@
+{
+ "title": "दादी की पाठशाला",
+ "file": "Dadi Ki Pathshala",
+ "parts": 4,
+ "true_story": false,
+ "part": 4,
+ "mood": "happy",
+ "moral": "सीखने की कोई उम्र नहीं होती…\nबस हिम्मत चाहिए",
+ "moral_spoken": "सीखने की कोई उम्र नहीं होती… बस हिम्मत चाहिए।",
+ "scenes": [
+  {
+   "bg": "village",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    400,
+    1300
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "on": 0,
+     "s": 60,
+     "front": true
+    }
+   ],
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "cloth": [
+      236,
+      228,
+      210
+     ],
+     "x": 380,
+     "pose": "hold",
+     "expr": "happy"
+    },
+    {
+     "kind": "man",
+     "cloth": [
+      90,
+      140,
+      90
+     ],
+     "mustache": false,
+     "x": 680,
+     "expr": "surprised"
+    },
+    {
+     "kind": "woman",
+     "cloth": [
+      60,
+      140,
+      120
+     ],
+     "x": 880,
+     "expr": "surprised"
+    }
+   ],
+   "lines": [
+    {
+     "who": 0,
+     "text": "माँ… मैं दिवाली पर… घर आ रहा हूँ।",
+     "show": "माँ,\nमैं दिवाली पर\nघर आ रहा हूँ।\n– तुम्हारा रवि",
+     "style": "note",
+     "speed": 0.65,
+     "pre": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "village",
+   "time": "day",
+   "cam": "out",
+   "focus": [
+    540,
+    1300
+   ],
+   "fx": [
+    "confetti"
+   ],
+   "sfx": [
+    {
+     "type": "cheer",
+     "at": 0.2
+    }
+   ],
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "cloth": [
+      236,
+      228,
+      210
+     ],
+     "x": 330,
+     "expr": "joy"
+    },
+    {
+     "kind": "girl",
+     "cloth": [
+      250,
+      170,
+      40
+     ],
+     "x": 560,
+     "pose": "raise",
+     "expr": "happy"
+    },
+    {
+     "kind": "woman",
+     "cloth": [
+      60,
+      140,
+      120
+     ],
+     "x": 780,
+     "pose": "raise",
+     "expr": "happy"
+    },
+    {
+     "kind": "woman",
+     "cloth": [
+      200,
+      80,
+      140
+     ],
+     "x": 960,
+     "expr": "happy"
+    }
+   ],
+   "lines": [
+    {
+     "text": "पूरा मोहल्ला ताली बजाने लगा।",
+     "show": "पूरा मोहल्ला ताली बजाने लगा!"
+    },
+    {
+     "text": "जो कभी हँसते थे… आज उनकी आँखों में, इज़्ज़त थी।",
+     "show": "जो कभी हँसते थे…\nआज उनकी आँखों में इज़्ज़त थी"
+    }
+   ]
+  },
+  {
+   "bg": "station",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "motes"
+   ],
+   "sfx": [
+    {
+     "type": "horn",
+     "at": 0.3
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "on": 0,
+     "s": 60,
+     "front": true
+    }
+   ],
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "cloth": [
+      236,
+      228,
+      210
+     ],
+     "x": 400,
+     "pose": "hold",
+     "expr": "happy"
+    },
+    {
+     "kind": "man",
+     "cloth": [
+      85,
+      107,
+      47
+     ],
+     "x": 680,
+     "expr": "joy"
+    }
+   ],
+   "lines": [
+    {
+     "text": "दिवाली पर रवि घर आया।",
+     "show": "दिवाली पर रवि घर आया…"
+    },
+    {
+     "who": 0,
+     "text": "बेटा, ये चिट्ठी… मैंने ख़ुद लिखी है।",
+     "show": "“बेटा, ये चिट्ठी…\nमैंने ख़ुद लिखी है”"
+    },
+    {
+     "who": 1,
+     "voice": "man",
+     "text": "माँ… आप तो कमाल हो।",
+     "show": "“माँ… आप तो कमाल हो!”"
+    }
+   ]
+  },
+  {
+   "bg": "classroom",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1250
+   ],
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "cloth": [
+      236,
+      228,
+      210
+     ],
+     "x": 540,
+     "pose": "point",
+     "expr": "happy",
+     "y": 1600
+    },
+    {
+     "kind": "woman",
+     "cloth": [
+      60,
+      140,
+      120
+     ],
+     "x": 250,
+     "back": true
+    },
+    {
+     "kind": "woman",
+     "cloth": [
+      200,
+      80,
+      140
+     ],
+     "x": 830,
+     "back": true
+    }
+   ],
+   "lines": [
+    {
+     "text": "और आज… कमला दादी, गाँव की दूसरी औरतों को पढ़ना सिखाती हैं।",
+     "show": "और आज… कमला दादी\nगाँव की औरतों को पढ़ना सिखाती हैं"
+    }
+   ]
+  }
+ ]
+}
