@@ -217,8 +217,9 @@ def main(path,outdir):
         if texts and texts[-1][3]!='sub': texts[-1][1]=dur
         elif texts: texts[-1][1]=min(dur,max(texts[-1][1],dur-0.3))
         if si==0:
-            texts+=[[0.2,min(dur,4.2),title,'title',800],[0.5,min(dur,4.2),f'भाग {part} / {parts}','part',940]]
-            if S.get('true_story'): texts.append([0.8,min(dur,4.2),'सच्ची घटना पर आधारित','tag',1040])
+            te=min([dur,4.2]+[x[0]-0.05 for x in texts if x[3]=='note'])
+            texts+=[[0.2,te,title,'title',800],[0.5,te,f'भाग {part} / {parts}','part',940]]
+            if S.get('true_story'): texts.append([0.8,te,'सच्ची घटना पर आधारित','tag',1040])
         if not sc.get('end'): texts.append([0,dur,f'भाग {part}/{parts}','badge',170])
         regions.append((ta,ta+dur,sc.get('mood',S.get('mood','hopeful'))))
         events+=[(e['type'],ta+e.get('at',0)) for e in sc.get('sfx',[])]
