@@ -1,0 +1,39 @@
+name: Upload full story to YouTube
+on:
+  schedule:
+    - cron: '0 16 * * *'      # 21:30 IST, after part 4
+  workflow_dispatch:
+    inputs:
+      date: {description: 'Date YYYY-MM-DD (blank = today IST)', required: false}
+      dry_run: {description: '1 = test without uploading', required: false, default: '0'}
+permissions:
+  contents: write
+jobs:
+  youtube:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -qq ffmpeg >/dev/null && pip install -q requests
+      - name: Download full video
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          D="${{ github.event.inputs.date }}"; [ -n "$D" ] || D=$(TZ=Asia/Kolkata date +%F); echo "DATE=$D" >> $GITHUB_ENV
+          mkdir -p dl && cd dl
+          if gh release download "reels-$D" -p "posted-youtube.txt" 2>/dev/null; then echo "already uploaded"; echo "SKIP=1" >> $GITHUB_ENV; exit 0; fi
+          gh release download "reels-$D" -p "* Full Story.mp4" -p captions.json
+      - name: Upload
+        if: env.SKIP != '1' && env.YT_REFRESH_TOKEN != ''
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PRIVACY: ${{ vars.YT_PRIVACY }}
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
+        run: python3 tools/youtube.py dl/*" Full Story.mp4" dl/captions.json
+      - name: Mark uploaded
+        if: env.SKIP != '1' && env.YT_REFRESH_TOKEN != '' && github.event.inputs.dry_run != '1'
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: echo done > posted-youtube.txt && gh release upload "reels-$DATE" posted-youtube.txt --clobber

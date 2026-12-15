@@ -35,6 +35,7 @@ jobs:
         run: |
           mkdir -p out
           for p in 1 2 3 4; do python3 engine/make.py "stories/$DATE/part$p.json" out; done
+          python3 tools/combine.py out
           ls -la out
       - name: Save story to repo
         run: |

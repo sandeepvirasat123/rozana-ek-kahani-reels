@@ -1,6 +1,6 @@
 # Rozana Ek Kahani — automatic daily reels (Facebook + Instagram)
 
-Runs fully on GitHub Actions. No Claude needed after setup. Free tools only.
+Runs on GitHub Actions (free). Stories are written by a daily Claude scheduled task that puts them in `queue/`; if no queued story is there, Gemini (free key) writes one, so posting never stops. Each reel is also shared as a Facebook + Instagram **Story**.
 
 **Every day (IST)**
 | time | what happens |
@@ -10,6 +10,7 @@ Runs fully on GitHub Actions. No Claude needed after setup. Free tools only.
 | 13:00 | Part 2 |
 | 18:00 | Part 3 |
 | 21:00 | Part 4 |
+| 21:30 | The 4 parts joined into one **full story video** → uploaded to YouTube (also saved in the day's Release) |
 
 GitHub may start scheduled jobs 5–30 minutes late. That is normal.
 
@@ -42,9 +43,19 @@ Then in the Facebook Page settings → **Linked accounts → Instagram → Conne
 
 (Your app can stay in *Development* mode: you are its admin and the page owner, so it can post to your own page and Instagram.)
 
+### 3b. YouTube (optional, for the full story video)
+1. **console.cloud.google.com** → create a project → *APIs & Services → Library* → enable **YouTube Data API v3**.
+2. *OAuth consent screen* → External → fill app name + your email → add yourself under **Test users**.
+3. *Credentials → Create credentials → OAuth client ID* → type **Web application** → Authorized redirect URI: `https://developers.google.com/oauthplayground` → copy **Client ID** and **Client secret**.
+4. Open **developers.google.com/oauthplayground** → ⚙ (top right) → tick *Use your own OAuth credentials* → paste ID + secret.
+   In the scope box type `https://www.googleapis.com/auth/youtube.upload` → **Authorize APIs** → log in with the YouTube channel's Google account → **Exchange authorization code for tokens** → copy the **Refresh token**.
+5. Secrets: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`.
+6. Important: YouTube keeps videos uploaded by a new (unaudited) API project **private**. Submit the free *YouTube API Services Audit* form (support.google.com/youtube/contact/yt_api_form) for your project. Until it is approved, open YouTube Studio and switch each video to Public yourself, or download `… Full Story.mp4` from the day's Release and upload it in the YouTube app.
+   Tip: in the Google consent screen click **Publish app** (to Production) so the refresh token does not expire after 7 days.
+
 ### 4. Add the secrets to GitHub
 Repo → **Settings → Secrets and variables → Actions → New repository secret**, add 4 secrets:
-`GEMINI_API_KEY`, `FB_PAGE_ID`, `FB_PAGE_TOKEN`, `IG_USER_ID`
+`GEMINI_API_KEY`, `FB_PAGE_ID`, `FB_PAGE_TOKEN`, `IG_USER_ID` (+ the 3 `YT_…` secrets for YouTube)
 
 ### 5. Test
 1. Repo → **Actions → Daily reels (write + render) → Run workflow** (takes ~15 min). Check the new Release with 4 videos.
@@ -57,6 +68,7 @@ Done. From now on it runs every day by itself.
 ## Useful
 - **Write a story yourself / with Claude**: put `part1.json … part4.json` + `captions.json` in `queue/ANY-NAME/`. The next morning uses it instead of Gemini.
 - **Force story type**: Run *Daily reels* manually with `story_type` = `true` or `real`.
+- **Turn off Stories**: add a repository *variable* `POST_STORIES` = `0`.
 - **Change posting times**: edit the 4 `cron` lines in `.github/workflows/post-reels.yml` (times are UTC = IST − 5:30).
 - **Add true-story topics**: edit `tools/true_topics.txt`.
 - **If Gemini changes model names**: add a repository *variable* `GEMINI_MODEL` (e.g. `gemini-flash-latest`).

@@ -247,5 +247,6 @@ def main(path,outdir):
     for o in outs+[wav,lst,vid]:
         try: os.remove(o)
         except OSError: pass
+    json.dump({'duration':round(T,3),'end_card_start':round(T-plans[-1]['dur'],3),'title':title,'part':part},open(final+'.json','w'),ensure_ascii=False)
     print(final,round(T,1)); return final
 if __name__=='__main__': main(sys.argv[1],sys.argv[2])

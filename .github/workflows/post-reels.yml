@@ -43,6 +43,7 @@ jobs:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           DRY_RUN: ${{ github.event.inputs.dry_run }}
+          POST_STORIES: ${{ vars.POST_STORIES || '1' }}
         run: |
           CAP=$(python3 -c "
           import json,sys; d=json.load(open('dl/captions.json')); p=int('$PART')
