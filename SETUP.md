@@ -1,0 +1,65 @@
+# Rozana Ek Kahani — automatic daily reels (Facebook + Instagram)
+
+Runs fully on GitHub Actions. No Claude needed after setup. Free tools only.
+
+**Every day (IST)**
+| time | what happens |
+|---|---|
+| 05:00 | *Daily reels* workflow: Gemini writes a new 4-part story (alternating realistic / true story), the engine renders 4 reels, saves them as a GitHub Release `reels-DATE` |
+| 09:00 | Part 1 posted to your Facebook Page + Instagram |
+| 13:00 | Part 2 |
+| 18:00 | Part 3 |
+| 21:00 | Part 4 |
+
+GitHub may start scheduled jobs 5–30 minutes late. That is normal.
+
+---
+
+## One-time setup (about 20 minutes)
+
+### 1. Gemini key (writes the stories, free)
+1. Open **aistudio.google.com/apikey** and sign in with Google.
+2. **Create API key** → copy it.
+
+### 2. Instagram must be a Professional account linked to the Facebook Page
+Instagram app → Settings → *Account type and tools* → **Switch to professional account** (Creator or Business).
+Then in the Facebook Page settings → **Linked accounts → Instagram → Connect**.
+
+### 3. Meta app + Page token
+1. Go to **developers.facebook.com** → *My Apps* → **Create App** → use case *Other* → type **Business** → create.
+2. Open **developers.facebook.com/tools/explorer** (Graph API Explorer).
+   - *Meta App*: choose your new app.
+   - *User or Page*: **Get User Access Token**, tick these permissions:
+     `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`, `business_management`, `instagram_basic`, `instagram_content_publish`
+   - **Generate Access Token** → log in → allow your Rozana Ek Kahani page and Instagram account.
+3. Make it long-lived: click the **ⓘ** next to the token → **Open in Access Token Tool** → **Extend Access Token** → copy the new token.
+4. Back in Graph API Explorer, paste that long token in the token box and run this GET query:
+   `me/accounts?fields=id,name,access_token,instagram_business_account`
+5. From the result for *Rozana Ek Kahani* copy:
+   - `id` → **FB_PAGE_ID**
+   - `access_token` → **FB_PAGE_TOKEN** (this page token does not expire)
+   - `instagram_business_account.id` → **IG_USER_ID**
+
+(Your app can stay in *Development* mode: you are its admin and the page owner, so it can post to your own page and Instagram.)
+
+### 4. Add the secrets to GitHub
+Repo → **Settings → Secrets and variables → Actions → New repository secret**, add 4 secrets:
+`GEMINI_API_KEY`, `FB_PAGE_ID`, `FB_PAGE_TOKEN`, `IG_USER_ID`
+
+### 5. Test
+1. Repo → **Actions → Daily reels (write + render) → Run workflow** (takes ~15 min). Check the new Release with 4 videos.
+2. **Actions → Post reel to Facebook + Instagram → Run workflow**, part `1`, dry_run `1` (test only), then again with dry_run `0` to really post.
+
+Done. From now on it runs every day by itself.
+
+---
+
+## Useful
+- **Write a story yourself / with Claude**: put `part1.json … part4.json` + `captions.json` in `queue/ANY-NAME/`. The next morning uses it instead of Gemini.
+- **Force story type**: Run *Daily reels* manually with `story_type` = `true` or `real`.
+- **Change posting times**: edit the 4 `cron` lines in `.github/workflows/post-reels.yml` (times are UTC = IST − 5:30).
+- **Add true-story topics**: edit `tools/true_topics.txt`.
+- **If Gemini changes model names**: add a repository *variable* `GEMINI_MODEL` (e.g. `gemini-flash-latest`).
+- **Token stopped working** (password change etc.): repeat step 3 and update `FB_PAGE_TOKEN`.
+- **Cost**: GitHub gives 2,000 free Action minutes/month for private repos; this uses about 15 min/day ≈ 450/month.
+- Engine docs: `STORY_FORMAT.md`. Render locally: `sh setup.sh && python3 engine/make.py stories/DATE/part1.json out`.

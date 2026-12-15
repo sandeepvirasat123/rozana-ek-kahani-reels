@@ -1,0 +1,50 @@
+name: Daily reels (write + render)
+on:
+  schedule:
+    - cron: '30 23 * * *'        # 05:00 IST every day
+  workflow_dispatch:
+    inputs:
+      date: {description: 'Story date YYYY-MM-DD (blank = today IST)', required: false}
+      story_type: {description: 'auto / true / real', required: false, default: 'auto'}
+permissions:
+  contents: write
+concurrency: {group: daily-reels, cancel-in-progress: false}
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: System packages
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-freefont-ttf libraqm0 libfribidi0 libharfbuzz0b >/dev/null
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - uses: actions/cache@v4
+        with: {path: engine/models, key: kokoro-v1.0}
+      - name: Setup engine
+        run: sh setup.sh
+      - name: Date
+        run: echo "DATE=${{ github.event.inputs.date || '' }}" >> $GITHUB_ENV && [ -n "${{ github.event.inputs.date }}" ] || echo "DATE=$(TZ=Asia/Kolkata date +%F)" >> $GITHUB_ENV
+      - name: Write story (Gemini)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          STORY_TYPE: ${{ github.event.inputs.story_type }}
+        run: python3 tools/write_story.py "$DATE"
+      - name: Render 4 reels
+        run: |
+          mkdir -p out
+          for p in 1 2 3 4; do python3 engine/make.py "stories/$DATE/part$p.json" out; done
+          ls -la out
+      - name: Save story to repo
+        run: |
+          git config user.name "reels-bot"; git config user.email "reels-bot@users.noreply.github.com"
+          git add stories queue 2>/dev/null || git add stories
+          git commit -m "Story $DATE" || echo "nothing to commit"
+          git push
+      - name: Publish reels as a release
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          cp "stories/$DATE/captions.json" out/captions.json 2>/dev/null || echo '{}' > out/captions.json
+          gh release delete "reels-$DATE" -y --cleanup-tag 2>/dev/null || true
+          gh release create "reels-$DATE" out/*.mp4 out/captions.json --title "Reels $DATE" --notes "$(python3 -c "import json;d=json.load(open('out/captions.json'));print(d.get('title',''))")"

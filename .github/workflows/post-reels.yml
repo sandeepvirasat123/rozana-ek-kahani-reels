@@ -1,0 +1,55 @@
+name: Post reel to Facebook + Instagram
+on:
+  schedule:
+    - cron: '30 3 * * *'     # 09:00 IST  -> part 1
+    - cron: '30 7 * * *'     # 13:00 IST  -> part 2
+    - cron: '30 12 * * *'    # 18:00 IST  -> part 3
+    - cron: '30 15 * * *'    # 21:00 IST  -> part 4
+  workflow_dispatch:
+    inputs:
+      part: {description: 'Part 1-4', required: true, default: '1'}
+      date: {description: 'Date YYYY-MM-DD (blank = today IST)', required: false}
+      dry_run: {description: '1 = test without posting', required: false, default: '0'}
+permissions:
+  contents: write
+concurrency: {group: post-reels, cancel-in-progress: false}
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install -q requests
+      - name: Which part
+        run: |
+          case "${{ github.event.schedule }}" in
+            '30 3 * * *') P=1;; '30 7 * * *') P=2;; '30 12 * * *') P=3;; '30 15 * * *') P=4;; *) P="${{ github.event.inputs.part }}";;
+          esac
+          D="${{ github.event.inputs.date }}"; [ -n "$D" ] || D=$(TZ=Asia/Kolkata date +%F)
+          echo "PART=$P" >> $GITHUB_ENV; echo "DATE=$D" >> $GITHUB_ENV
+      - name: Download reel
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          mkdir -p dl && cd dl
+          if gh release download "reels-$DATE" -p "posted-$PART.txt" 2>/dev/null; then echo "Part $PART already posted"; echo "SKIP=1" >> $GITHUB_ENV; exit 0; fi
+          gh release download "reels-$DATE" -p "* Part $PART.mp4" -p captions.json
+          ls -la
+      - name: Post
+        if: env.SKIP != '1'
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
+        run: |
+          CAP=$(python3 -c "
+          import json,sys; d=json.load(open('dl/captions.json')); p=int('$PART')
+          c=(d.get('captions') or ['']*4)[p-1]; t=d.get('title','')
+          print(f'{t} | भाग {p}/4\n\n{c}\n\n{d.get(\"hashtags\",\"#RozanaEkKahani\")}')")
+          python3 tools/post.py dl/*" Part $PART.mp4" "$CAP"
+      - name: Mark posted
+        if: env.SKIP != '1' && github.event.inputs.dry_run != '1'
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: echo posted > "posted-$PART.txt" && gh release upload "reels-$DATE" "posted-$PART.txt" --clobber

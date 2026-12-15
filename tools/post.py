@@ -1,0 +1,44 @@
+"""Post one reel to the Facebook Page and Instagram account.
+python3 tools/post.py VIDEO.mp4 "caption"   Env: FB_PAGE_ID, FB_PAGE_TOKEN, IG_USER_ID (optional), GRAPH_VERSION (default v25.0), DRY_RUN=1 to test."""
+import os,sys,time,json,requests
+V=os.environ.get('GRAPH_VERSION','v25.0'); G=f'https://graph.facebook.com/{V}'; R='https://rupload.facebook.com'
+PAGE=os.environ.get('FB_PAGE_ID'); TOK=os.environ.get('FB_PAGE_TOKEN'); IG=os.environ.get('IG_USER_ID')
+def ok(r,what):
+    try: j=r.json()
+    except Exception: j={'raw':r.text[:300]}
+    if r.status_code>=400 or 'error' in j: raise RuntimeError(f'{what} failed: {r.status_code} {json.dumps(j)[:500]}')
+    return j
+def facebook(path,caption):
+    j=ok(requests.post(f'{G}/{PAGE}/video_reels',data={'upload_phase':'start','access_token':TOK},timeout=60),'FB start'); vid=j['video_id']
+    size=os.path.getsize(path)
+    with open(path,'rb') as f:
+        ok(requests.post(f'{R}/video-upload/{V}/{vid}',headers={'Authorization':f'OAuth {TOK}','offset':'0','file_size':str(size)},data=f,timeout=600),'FB upload')
+    ok(requests.post(f'{G}/{PAGE}/video_reels',data={'upload_phase':'finish','video_id':vid,'video_state':'PUBLISHED','description':caption,'access_token':TOK},timeout=120),'FB publish')
+    for _ in range(40):
+        s=requests.get(f'{G}/{vid}',params={'fields':'status','access_token':TOK},timeout=30).json().get('status',{})
+        if s.get('video_status') in('ready','published') or s.get('publishing_phase',{}).get('status')=='complete': break
+        if s.get('video_status')=='error': raise RuntimeError(f'FB processing error {s}')
+        time.sleep(15)
+    print('Facebook reel posted',vid); return vid
+def instagram(path,caption):
+    j=ok(requests.post(f'{G}/{IG}/media',data={'media_type':'REELS','upload_type':'resumable','caption':caption,'share_to_feed':'true','access_token':TOK},timeout=60),'IG container'); cid=j['id']
+    size=os.path.getsize(path)
+    with open(path,'rb') as f:
+        ok(requests.post(f'{R}/ig-api-upload/{V}/{cid}',headers={'Authorization':f'OAuth {TOK}','offset':'0','file_size':str(size)},data=f,timeout=600),'IG upload')
+    for _ in range(60):
+        st=requests.get(f'{G}/{cid}',params={'fields':'status_code,status','access_token':TOK},timeout=30).json()
+        if st.get('status_code')=='FINISHED': break
+        if st.get('status_code') in('ERROR','EXPIRED'): raise RuntimeError(f'IG processing failed {st}')
+        time.sleep(10)
+    m=ok(requests.post(f'{G}/{IG}/media_publish',data={'creation_id':cid,'access_token':TOK},timeout=120),'IG publish')
+    print('Instagram reel posted',m.get('id')); return m.get('id')
+if __name__=='__main__':
+    path,caption=sys.argv[1],sys.argv[2]
+    if os.environ.get('DRY_RUN')=='1': print('DRY RUN would post',path,os.path.getsize(path),'bytes\n',caption); sys.exit()
+    assert PAGE and TOK, 'FB_PAGE_ID and FB_PAGE_TOKEN secrets are required'
+    errs=[]
+    for name,fn,need in (('facebook',facebook,True),('instagram',instagram,bool(IG))):
+        if not need: print('IG_USER_ID not set: skipping Instagram'); continue
+        try: fn(path,caption)
+        except Exception as e: print(f'{name} ERROR: {e}'); errs.append(name)
+    if errs: sys.exit(1)
