@@ -39,6 +39,14 @@ def _ig_wait(cid):
         time.sleep(10)
     raise RuntimeError('IG processing timed out')
 def instagram(path,caption,media_type='REELS'):
+    last=None
+    for attempt in range(3):
+        try: return _instagram(path,caption,media_type)
+        except Exception as e:
+            last=e; print(f'Instagram attempt {attempt+1} failed: {e}')
+            if attempt<2: time.sleep(90)
+    raise last
+def _instagram(path,caption,media_type='REELS'):
     base=({'media_type':'REELS','caption':caption,'share_to_feed':'true'} if media_type=='REELS' else {'media_type':media_type})
     size=os.path.getsize(path); err=None
     # 1) resumable upload of the local file
