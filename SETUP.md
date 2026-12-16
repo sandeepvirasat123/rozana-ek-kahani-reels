@@ -53,6 +53,12 @@ Then in the Facebook Page settings → **Linked accounts → Instagram → Conne
 6. Important: YouTube keeps videos uploaded by a new (unaudited) API project **private**. Submit the free *YouTube API Services Audit* form (support.google.com/youtube/contact/yt_api_form) for your project. Until it is approved, open YouTube Studio and switch each video to Public yourself, or download `… Full Story.mp4` from the day's Release and upload it in the YouTube app.
    Tip: in the Google consent screen click **Publish app** (to Production) so the refresh token does not expire after 7 days.
 
+### 3c. Instagram video link (needed because the main repo is private)
+Instagram downloads each reel from a public link. A second, **empty public repo** holds the video for a few minutes and the workflow deletes it right after posting.
+1. github.com/new → name `rozana-reels-media`, **Public**, tick *Add a README file* → Create.
+2. github.com/settings/personal-access-tokens/new (fine-grained token) → name `reels media`, expiration: longest allowed → *Repository access: Only select repositories* → `rozana-reels-media` → *Permissions → Repository permissions → Contents: Read and write* → Generate → copy.
+3. In **rozana-ek-kahani-reels** → Settings → Secrets → Actions → new secret `MEDIA_TOKEN` = that token.
+
 ### 4. Add the secrets to GitHub
 Repo → **Settings → Secrets and variables → Actions → New repository secret**, add 4 secrets:
 `GEMINI_API_KEY`, `FB_PAGE_ID`, `FB_PAGE_TOKEN`, `IG_USER_ID` (+ the 3 `YT_…` secrets for YouTube)
