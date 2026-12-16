@@ -85,13 +85,21 @@ if __name__=='__main__':
     assert PAGE and TOK, 'FB_PAGE_ID and FB_PAGE_TOKEN secrets are required'
     errs=[]
     st=os.environ.get('POST_STORIES','1')=='1'; only=os.environ.get('ONLY','both')
-    fb=only in('both','facebook'); ig=only in('both','instagram') and bool(IG)
+    done=os.environ.get('DONE','').split(); markf=os.environ.get('MARK_FILE'); part=os.environ.get('PART','?')
+    fb=only in('both','facebook') and 'fb' not in done; ig=only in('both','instagram') and bool(IG) and 'ig' not in done
+    if 'fb' in done: print('Facebook already posted for this part: skipping')
+    if 'ig' in done: print('Instagram already posted for this part: skipping')
+    def mark(p):
+        if markf: open(markf,'a').write(f'p{part} {p}\n')
     if ig and not fb and os.environ.get('FB_VIDEO_ID'):
         try: HOSTED['url']=hosted_url(os.environ['FB_VIDEO_ID'])
         except Exception as e: print('hosted url failed',e)
     for name,fn,need in (('facebook reel',facebook,fb),('instagram reel',instagram,ig),('facebook story',fb_story,st and fb),('instagram story',ig_story,st and ig)):
         if not need: print('IG_USER_ID not set: skipping Instagram'); continue
-        try: fn(path,caption)
+        try:
+            fn(path,caption)
+            if name=='facebook reel': mark('fb')
+            if name=='instagram reel': mark('ig')
         except Exception as e:
             print(f'{name} ERROR: {e}')
             if 'story' not in name: errs.append(name)

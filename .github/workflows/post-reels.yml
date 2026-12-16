@@ -34,20 +34,24 @@ jobs:
       - name: Download reel
         env: {GH_TOKEN: '${{ github.token }}'}
         run: |
-          mkdir -p dl && cd dl
-          if gh release download "reels-$DATE" -p "posted-$PART.txt" 2>/dev/null; then echo "Part $PART already posted"; echo "SKIP=1" >> $GITHUB_ENV; exit 0; fi
-          gh release download "reels-$DATE" -p "*Part?${PART}.mp4" -p captions.json
-          ls -la
+          mkdir -p posted dl; touch "posted/$DATE.txt"
+          DONE=$(grep "^p$PART " "posted/$DATE.txt" | cut -d' ' -f2 | tr '\n' ' ')
+          echo "DONE=$DONE" >> $GITHUB_ENV; echo "already done for part $PART: $DONE"
+          case "$DONE" in *fb*ig*|*ig*fb*) echo "SKIP=1" >> $GITHUB_ENV; exit 0;; esac
+          cd dl && gh release download "reels-$DATE" -p "*Part?${PART}.mp4" -p captions.json && ls -la
       - name: Temporary public link (for Instagram, auto-deletes after 1 hour)
         if: env.SKIP != '1' && github.event.inputs.only != 'facebook'
         run: |
-          F=$(ls dl/*Part?${PART}.mp4 | head -1)
-          ok() { [ -n "$1" ] && curl -sIL "$1" | grep -qi '^content-type: *video/mp4'; }
+          F=$(ls dl/*Part?${PART}.mp4 | head -1); ls -la "$F"
+          check() { echo "checking $1"; curl -sIL -m 60 "$1" | grep -iE '^(HTTP|content-type|content-length)'; curl -sIL -m 60 "$1" | grep -qiE '^content-type: *(video/mp4|application/octet-stream)'; }
           U=$(curl -s -m 300 -F reqtype=fileupload -F time=1h -F "fileToUpload=@$F" https://litterbox.catbox.moe/resources/internals/api.php || true)
-          if ! ok "$U"; then
-            U=$(curl -s -m 300 -F "file=@$F" https://tmpfiles.org/api/v1/upload | python3 -c "import sys,json;print(json.load(sys.stdin)['data']['url'].replace('tmpfiles.org/','tmpfiles.org/dl/',1))" || true)
+          echo "litterbox answered: $U"
+          if ! check "$U"; then
+            J=$(curl -s -m 300 -F "file=@$F" https://tmpfiles.org/api/v1/upload || true); echo "tmpfiles answered: $J"
+            U=$(echo "$J" | python3 -c "import sys,json;print(json.load(sys.stdin)['data']['url'].replace('http://','https://').replace('tmpfiles.org/','tmpfiles.org/dl/',1))" 2>/dev/null || true)
+            check "$U" || U=""
           fi
-          if ok "$U"; then echo "PUBLIC_VIDEO_URL=$U" >> $GITHUB_ENV; echo "temporary link ready"; else echo "no temporary link; Instagram will try direct upload"; fi
+          if [ -n "$U" ]; then echo "PUBLIC_VIDEO_URL=$U" >> $GITHUB_ENV; echo "temporary link ready"; else echo "no temporary link; Instagram will try direct upload"; fi
       - name: Post
         if: env.SKIP != '1'
         env:
@@ -58,13 +62,16 @@ jobs:
           POST_STORIES: ${{ vars.POST_STORIES || '1' }}
           ONLY: ${{ github.event.inputs.only || 'both' }}
           FB_VIDEO_ID: ${{ github.event.inputs.fb_video_id }}
+          MARK_FILE: posted/${{ env.DATE }}.txt
         run: |
           CAP=$(python3 -c "
           import json,sys; d=json.load(open('dl/captions.json')); p=int('$PART')
           c=(d.get('captions') or ['']*4)[p-1]; t=d.get('title','')
           print(f'{t} | भाग {p}/4\n\n{c}\n\n{d.get(\"hashtags\",\"#RozanaEkKahani\")}')")
           python3 tools/post.py dl/*Part?${PART}.mp4 "$CAP"
-      - name: Mark posted
-        if: env.SKIP != '1' && github.event.inputs.dry_run != '1'
-        env: {GH_TOKEN: '${{ github.token }}'}
-        run: echo posted > "posted-$PART.txt" && gh release upload "reels-$DATE" "posted-$PART.txt" --clobber
+      - name: Remember what was posted
+        if: always() && env.SKIP != '1' && github.event.inputs.dry_run != '1'
+        run: |
+          git config user.name "reels-bot"; git config user.email "reels-bot@users.noreply.github.com"
+          git add posted && git commit -m "posted part $PART ($DATE)" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
