@@ -10,6 +10,8 @@ on:
       part: {description: 'Part 1-4', required: true, default: '1'}
       date: {description: 'Date YYYY-MM-DD (blank = today IST)', required: false}
       dry_run: {description: '1 = test without posting', required: false, default: '0'}
+      only: {description: 'both / facebook / instagram', required: false, default: 'both'}
+      fb_video_id: {description: '(optional) Facebook reel id to reuse as Instagram source', required: false}
 permissions:
   contents: write
 concurrency: {group: post-reels, cancel-in-progress: false}
@@ -44,6 +46,8 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           DRY_RUN: ${{ github.event.inputs.dry_run }}
           POST_STORIES: ${{ vars.POST_STORIES || '1' }}
+          ONLY: ${{ github.event.inputs.only || 'both' }}
+          FB_VIDEO_ID: ${{ github.event.inputs.fb_video_id }}
         run: |
           CAP=$(python3 -c "
           import json,sys; d=json.load(open('dl/captions.json')); p=int('$PART')

@@ -19,7 +19,10 @@ def facebook(path,caption):
         if s.get('video_status') in('ready','published') or s.get('publishing_phase',{}).get('status')=='complete': break
         if s.get('video_status')=='error': raise RuntimeError(f'FB processing error {s}')
         time.sleep(15)
-    print('Facebook reel posted',vid); return vid
+    print('Facebook reel posted',vid)
+    try: HOSTED['url']=hosted_url(vid)
+    except Exception as e: print('could not get hosted url',e)
+    return vid
 def fb_story(path,caption=''):
     j=ok(requests.post(f'{G}/{PAGE}/video_stories',data={'upload_phase':'start','access_token':TOK},timeout=60),'FB story start'); vid=j['video_id']
     size=os.path.getsize(path)
@@ -28,25 +31,49 @@ def fb_story(path,caption=''):
     ok(requests.post(f'{G}/{PAGE}/video_stories',data={'upload_phase':'finish','video_id':vid,'access_token':TOK},timeout=120),'FB story publish')
     print('Facebook story posted',vid)
 def ig_story(path,caption=''): return instagram(path,'',media_type='STORIES')
-def instagram(path,caption,media_type='REELS'):
-    j=ok(requests.post(f'{G}/{IG}/media',data=({'media_type':'REELS','caption':caption,'share_to_feed':'true'} if media_type=='REELS' else {'media_type':media_type})|{'upload_type':'resumable','access_token':TOK},timeout=60),'IG container'); cid=j['id']
-    size=os.path.getsize(path)
-    with open(path,'rb') as f:
-        ok(requests.post(f'{R}/ig-api-upload/{V}/{cid}',headers={'Authorization':f'OAuth {TOK}','offset':'0','file_size':str(size)},data=f,timeout=600),'IG upload')
+def _ig_wait(cid):
     for _ in range(60):
         st=requests.get(f'{G}/{cid}',params={'fields':'status_code,status','access_token':TOK},timeout=30).json()
-        if st.get('status_code')=='FINISHED': break
+        if st.get('status_code')=='FINISHED': return
         if st.get('status_code') in('ERROR','EXPIRED'): raise RuntimeError(f'IG processing failed {st}')
         time.sleep(10)
+    raise RuntimeError('IG processing timed out')
+def instagram(path,caption,media_type='REELS'):
+    base=({'media_type':'REELS','caption':caption,'share_to_feed':'true'} if media_type=='REELS' else {'media_type':media_type})
+    size=os.path.getsize(path); err=None
+    # 1) resumable upload of the local file
+    try:
+        j=ok(requests.post(f'{G}/{IG}/media',data=base|{'upload_type':'resumable','access_token':TOK},timeout=60),'IG container'); cid=j['id']
+        uri=j.get('uri') or f'{R}/ig-api-upload/{V}/{cid}'
+        with open(path,'rb') as f: body=f.read()
+        ok(requests.post(uri,headers={'Authorization':f'OAuth {TOK}','offset':'0','file_size':str(size),'Content-Type':'application/octet-stream'},data=body,timeout=600),'IG upload')
+        _ig_wait(cid)
+    except Exception as e:
+        err=e; print('IG resumable upload failed, trying hosted copy:',e)
+        # 2) let Instagram fetch the same video from Facebook's copy (public CDN url of the page video)
+        src=HOSTED.get('url')
+        if not src: raise
+        j=ok(requests.post(f'{G}/{IG}/media',data=base|{'video_url':src,'access_token':TOK},timeout=60),'IG container (url)'); cid=j['id']
+        _ig_wait(cid)
     m=ok(requests.post(f'{G}/{IG}/media_publish',data={'creation_id':cid,'access_token':TOK},timeout=120),'IG publish')
     print(f'Instagram {media_type.lower()} posted',m.get('id')); return m.get('id')
+def hosted_url(vid):
+    for _ in range(20):
+        j=requests.get(f'{G}/{vid}',params={'fields':'source','access_token':TOK},timeout=30).json()
+        if j.get('source'): return j['source']
+        time.sleep(15)
+HOSTED={}
 if __name__=='__main__':
     path,caption=sys.argv[1],sys.argv[2]
     if os.environ.get('DRY_RUN')=='1': print('DRY RUN would post',path,os.path.getsize(path),'bytes\n',caption); sys.exit()
     assert PAGE and TOK, 'FB_PAGE_ID and FB_PAGE_TOKEN secrets are required'
     errs=[]
-    st=os.environ.get('POST_STORIES','1')=='1'
-    for name,fn,need in (('facebook reel',facebook,True),('instagram reel',instagram,bool(IG)),('facebook story',fb_story,st),('instagram story',ig_story,st and bool(IG))):
+    st=os.environ.get('POST_STORIES','1')=='1'; only=os.environ.get('ONLY','both')
+    fb=only in('both','facebook'); ig=only in('both','instagram') and bool(IG)
+    if ig and not fb and os.environ.get('FB_VIDEO_ID'):
+        try: HOSTED['url']=hosted_url(os.environ['FB_VIDEO_ID'])
+        except Exception as e: print('hosted url failed',e)
+    for name,fn,need in (('facebook reel',facebook,fb),('instagram reel',instagram,ig),('facebook story',fb_story,st and fb),('instagram story',ig_story,st and ig)):
         if not need: print('IG_USER_ID not set: skipping Instagram'); continue
         try: fn(path,caption)
         except Exception as e: print(f'{name} ERROR: {e}'); errs.append(name)
