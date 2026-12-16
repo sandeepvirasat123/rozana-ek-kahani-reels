@@ -1,7 +1,8 @@
 name: Daily reels (write + render)
 on:
   schedule:
-    - cron: '30 23 * * *'        # 05:00 IST every day
+    - cron: '41 22 * * *'        # 04:11 IST
+    - cron: '17 0 * * *'         # 05:47 IST backup run (skips if reels already exist)
   workflow_dispatch:
     inputs:
       date: {description: 'Story date YYYY-MM-DD (blank = today IST)', required: false}
@@ -25,25 +26,33 @@ jobs:
         run: sh setup.sh
       - name: Date
         run: echo "DATE=${{ github.event.inputs.date || '' }}" >> $GITHUB_ENV && [ -n "${{ github.event.inputs.date }}" ] || echo "DATE=$(TZ=Asia/Kolkata date +%F)" >> $GITHUB_ENV
+      - name: Skip if today's reels already exist
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && gh release view "reels-$DATE" >/dev/null 2>&1; then echo "SKIP=1" >> $GITHUB_ENV; echo "already rendered"; fi
       - name: Write story (Gemini)
+        if: env.SKIP != '1'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           STORY_TYPE: ${{ github.event.inputs.story_type }}
         run: python3 tools/write_story.py "$DATE"
       - name: Render 4 reels
+        if: env.SKIP != '1'
         run: |
           mkdir -p out
           for p in 1 2 3 4; do python3 engine/make.py "stories/$DATE/part$p.json" out; done
           python3 tools/combine.py out
           ls -la out
       - name: Save story to repo
+        if: env.SKIP != '1'
         run: |
           git config user.name "reels-bot"; git config user.email "reels-bot@users.noreply.github.com"
           git add stories queue 2>/dev/null || git add stories
           git commit -m "Story $DATE" || echo "nothing to commit"
           git push
       - name: Publish reels as a release
+        if: env.SKIP != '1'
         env: {GH_TOKEN: '${{ github.token }}'}
         run: |
           cp "stories/$DATE/captions.json" out/captions.json 2>/dev/null || echo '{}' > out/captions.json

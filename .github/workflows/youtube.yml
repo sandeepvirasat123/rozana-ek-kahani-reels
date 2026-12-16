@@ -1,7 +1,7 @@
 name: Upload full story to YouTube
 on:
   schedule:
-    - cron: '0 16 * * *'      # 21:30 IST, after part 4
+    - cron: '23 16 * * *'     # 21:53 IST, after part 4
   workflow_dispatch:
     inputs:
       date: {description: 'Date YYYY-MM-DD (blank = today IST)', required: false}

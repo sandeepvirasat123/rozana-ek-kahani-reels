@@ -1,10 +1,10 @@
 name: Post reel to Facebook + Instagram
 on:
   schedule:
-    - cron: '30 3 * * *'     # 09:00 IST  -> part 1
-    - cron: '30 7 * * *'     # 13:00 IST  -> part 2
-    - cron: '30 12 * * *'    # 18:00 IST  -> part 3
-    - cron: '30 15 * * *'    # 21:00 IST  -> part 4
+    - cron: '7 3 * * *'     # 08:37 IST  -> part 1
+    - cron: '7 7 * * *'     # 12:37 IST  -> part 2
+    - cron: '7 12 * * *'    # 17:37 IST  -> part 3
+    - cron: '7 15 * * *'    # 20:37 IST  -> part 4
   workflow_dispatch:
     inputs:
       part: {description: 'Part 1-4', required: true, default: '1'}
@@ -25,7 +25,7 @@ jobs:
       - name: Which part
         run: |
           case "${{ github.event.schedule }}" in
-            '30 3 * * *') P=1;; '30 7 * * *') P=2;; '30 12 * * *') P=3;; '30 15 * * *') P=4;; *) P="${{ github.event.inputs.part }}";;
+            '7 3 * * *') P=1;; '7 7 * * *') P=2;; '7 12 * * *') P=3;; '7 15 * * *') P=4;; *) P="${{ github.event.inputs.part }}";;
           esac
           D="${{ github.event.inputs.date }}"; [ -n "$D" ] || D=$(TZ=Asia/Kolkata date +%F)
           echo "PART=$P" >> $GITHUB_ENV; echo "DATE=$D" >> $GITHUB_ENV
