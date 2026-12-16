@@ -38,14 +38,16 @@ jobs:
           if gh release download "reels-$DATE" -p "posted-$PART.txt" 2>/dev/null; then echo "Part $PART already posted"; echo "SKIP=1" >> $GITHUB_ENV; exit 0; fi
           gh release download "reels-$DATE" -p "*Part?${PART}.mp4" -p captions.json
           ls -la
-      - name: Public video link (for Instagram)
-        if: env.SKIP != '1'
-        env: {GH_TOKEN: '${{ github.token }}'}
+      - name: Temporary public link (for Instagram, auto-deletes after 1 hour)
+        if: env.SKIP != '1' && github.event.inputs.only != 'facebook'
         run: |
-          U=$(gh api "repos/${{ github.repository }}/releases/tags/reels-$DATE" --jq ".assets[] | select(.name|test(\"Part.$PART.mp4$\")) | .browser_download_url" | head -1)
-          F=$(curl -sIL -o /dev/null -w '%{url_effective} %{http_code}' "$U")
-          echo "release url: $U -> $F"
-          case "$F" in *" 200") echo "PUBLIC_VIDEO_URL=$U" >> $GITHUB_ENV;; *) echo "repo is private: no public link";; esac
+          F=$(ls dl/*Part?${PART}.mp4 | head -1)
+          ok() { [ -n "$1" ] && curl -sIL "$1" | grep -qi '^content-type: *video/mp4'; }
+          U=$(curl -s -m 300 -F reqtype=fileupload -F time=1h -F "fileToUpload=@$F" https://litterbox.catbox.moe/resources/internals/api.php || true)
+          if ! ok "$U"; then
+            U=$(curl -s -m 300 -F "file=@$F" https://tmpfiles.org/api/v1/upload | python3 -c "import sys,json;print(json.load(sys.stdin)['data']['url'].replace('tmpfiles.org/','tmpfiles.org/dl/',1))" || true)
+          fi
+          if ok "$U"; then echo "PUBLIC_VIDEO_URL=$U" >> $GITHUB_ENV; echo "temporary link ready"; else echo "no temporary link; Instagram will try direct upload"; fi
       - name: Post
         if: env.SKIP != '1'
         env:

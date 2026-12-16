@@ -92,5 +92,7 @@ if __name__=='__main__':
     for name,fn,need in (('facebook reel',facebook,fb),('instagram reel',instagram,ig),('facebook story',fb_story,st and fb),('instagram story',ig_story,st and ig)):
         if not need: print('IG_USER_ID not set: skipping Instagram'); continue
         try: fn(path,caption)
-        except Exception as e: print(f'{name} ERROR: {e}'); errs.append(name)
+        except Exception as e:
+            print(f'{name} ERROR: {e}')
+            if 'story' not in name: errs.append(name)
     if errs: sys.exit(1)
