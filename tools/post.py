@@ -49,6 +49,14 @@ def instagram(path,caption,media_type='REELS'):
 def _instagram(path,caption,media_type='REELS'):
     base=({'media_type':'REELS','caption':caption,'share_to_feed':'true'} if media_type=='REELS' else {'media_type':media_type})
     size=os.path.getsize(path); err=None
+    pub=os.environ.get('PUBLIC_VIDEO_URL')
+    if pub:  # preferred: Instagram downloads the reel from a public link (GitHub release of a public repo)
+        try:
+            j=ok(requests.post(f'{G}/{IG}/media',data=base|{'video_url':pub,'access_token':TOK},timeout=60),'IG container (public url)'); cid=j['id']
+            _ig_wait(cid)
+            m=ok(requests.post(f'{G}/{IG}/media_publish',data={'creation_id':cid,'access_token':TOK},timeout=120),'IG publish')
+            print(f'Instagram {media_type.lower()} posted',m.get('id')); return m.get('id')
+        except Exception as e: print('IG public-url method failed, trying upload:',e)
     # 1) resumable upload of the local file
     try:
         j=ok(requests.post(f'{G}/{IG}/media',data=base|{'upload_type':'resumable','access_token':TOK},timeout=60),'IG container'); cid=j['id']

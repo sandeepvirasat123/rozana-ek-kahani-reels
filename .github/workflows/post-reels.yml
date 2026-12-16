@@ -38,6 +38,14 @@ jobs:
           if gh release download "reels-$DATE" -p "posted-$PART.txt" 2>/dev/null; then echo "Part $PART already posted"; echo "SKIP=1" >> $GITHUB_ENV; exit 0; fi
           gh release download "reels-$DATE" -p "*Part?${PART}.mp4" -p captions.json
           ls -la
+      - name: Public video link (for Instagram)
+        if: env.SKIP != '1'
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          U=$(gh api "repos/${{ github.repository }}/releases/tags/reels-$DATE" --jq ".assets[] | select(.name|test(\"Part.$PART.mp4$\")) | .browser_download_url" | head -1)
+          F=$(curl -sIL -o /dev/null -w '%{url_effective} %{http_code}' "$U")
+          echo "release url: $U -> $F"
+          case "$F" in *" 200") echo "PUBLIC_VIDEO_URL=$U" >> $GITHUB_ENV;; *) echo "repo is private: no public link";; esac
       - name: Post
         if: env.SKIP != '1'
         env:
