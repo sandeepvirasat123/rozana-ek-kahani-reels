@@ -39,19 +39,22 @@ jobs:
           echo "DONE=$DONE" >> $GITHUB_ENV; echo "already done for part $PART: $DONE"
           case "$DONE" in *fb*ig*|*ig*fb*) echo "SKIP=1" >> $GITHUB_ENV; exit 0;; esac
           cd dl && gh release download "reels-$DATE" -p "*Part?${PART}.mp4" -p captions.json && ls -la
-      - name: Temporary public link (for Instagram, auto-deletes after 1 hour)
+      - name: Temporary public link (for Instagram)
         if: env.SKIP != '1' && github.event.inputs.only != 'facebook'
         run: |
           F=$(ls dl/*Part?${PART}.mp4 | head -1); ls -la "$F"
-          check() { echo "checking $1"; curl -sIL -m 60 "$1" | grep -iE '^(HTTP|content-type|content-length)'; curl -sIL -m 60 "$1" | grep -qiE '^content-type: *(video/mp4|application/octet-stream)'; }
-          U=$(curl -s -m 300 -F reqtype=fileupload -F time=1h -F "fileToUpload=@$F" https://litterbox.catbox.moe/resources/internals/api.php || true)
-          echo "litterbox answered: $U"
-          if ! check "$U"; then
-            J=$(curl -s -m 300 -F "file=@$F" https://tmpfiles.org/api/v1/upload || true); echo "tmpfiles answered: $J"
-            U=$(echo "$J" | python3 -c "import sys,json;print(json.load(sys.stdin)['data']['url'].replace('http://','https://').replace('tmpfiles.org/','tmpfiles.org/dl/',1))" 2>/dev/null || true)
-            check "$U" || U=""
-          fi
-          if [ -n "$U" ]; then echo "PUBLIC_VIDEO_URL=$U" >> $GITHUB_ENV; echo "temporary link ready"; else echo "no temporary link; Instagram will try direct upload"; fi
+          check() { case "$1" in https://*) ;; *) return 1;; esac; echo "checking $1"; H=$(curl -sIL -m 60 "$1"); echo "$H" | grep -iE '^(HTTP|content-type|content-length)'; echo "$H" | grep -qiE '^content-type: *video/mp4'; }
+          U=""
+          for host in litterbox uguu catbox; do
+            case $host in
+              litterbox) R=$(curl -s -m 300 -F reqtype=fileupload -F time=1h -F "fileToUpload=@$F" https://litterbox.catbox.moe/resources/internals/api.php || true);;
+              uguu) R=$(curl -s -m 300 -F "files[]=@$F" https://uguu.se/upload | python3 -c "import sys,json;print(json.load(sys.stdin)['files'][0]['url'])" 2>/dev/null || true);;
+              catbox) R=$(curl -s -m 300 -F reqtype=fileupload -F "fileToUpload=@$F" https://catbox.moe/user/api.php || true);;
+            esac
+            echo "$host -> $(echo "$R" | head -c 120)"
+            if check "$R"; then U="$R"; break; fi
+          done
+          if [ -n "$U" ]; then echo "PUBLIC_VIDEO_URL=$U" >> $GITHUB_ENV; echo "temporary link ready ($host)"; else echo "no temporary link; Instagram will try direct upload"; fi
       - name: Post
         if: env.SKIP != '1'
         env:
