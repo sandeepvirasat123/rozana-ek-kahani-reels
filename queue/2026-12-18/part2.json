@@ -1,0 +1,332 @@
+{
+ "title": "सालूमरदा तिम्मक्का",
+ "file": "Saalumarada Thimmakka Pedon Ki Maa",
+ "parts": 4,
+ "true_story": true,
+ "part": 2,
+ "mood": "hopeful",
+ "scenes": [
+  {
+   "bg": "field",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "clouds",
+    "birds"
+   ],
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 380,
+     "cloth": [
+      46,
+      139,
+      87
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    },
+    {
+     "kind": "man",
+     "x": 640,
+     "cloth": [
+      200,
+      170,
+      120
+     ],
+     "pose": "stand",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "plant",
+     "front": true,
+     "on": 0,
+     "s": 55
+    },
+    {
+     "type": "plant",
+     "x": 850,
+     "s": 60,
+     "front": false
+    },
+    {
+     "type": "plant",
+     "x": 170,
+     "s": 50,
+     "front": false
+    }
+   ],
+   "lines": [
+    {
+     "text": "उन्नीस सौ पचास का दशक। दोनों ने बरगद की टहनियों से छोटे पौधे तैयार किए।",
+     "show": "1950 का दशक…\nबरगद के छोटे पौधे तैयार"
+    },
+    {
+     "text": "पहले साल, उन्होंने सड़क किनारे दस पौधे लगाए।",
+     "show": "पहले साल: 10 पौधे",
+     "style": "note"
+    }
+   ]
+  },
+  {
+   "bg": "river",
+   "time": "day",
+   "cam": "right",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds"
+   ],
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 380,
+     "cloth": [
+      46,
+      139,
+      87
+     ],
+     "pose": "hold",
+     "expr": "neutral"
+    },
+    {
+     "kind": "man",
+     "x": 640,
+     "cloth": [
+      200,
+      170,
+      120
+     ],
+     "pose": "hold",
+     "expr": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "pot",
+     "front": true,
+     "on": 0,
+     "s": 55
+    },
+    {
+     "type": "pot",
+     "front": true,
+     "on": 1,
+     "s": 55
+    }
+   ],
+   "lines": [
+    {
+     "text": "पर सड़क के पास पानी नहीं था। पानी लाने के लिए, क़रीब चार किलोमीटर दूर जाना पड़ता था।",
+     "show": "पास में पानी नहीं…\n4 किलोमीटर दूर से लाना पड़ता"
+    },
+    {
+     "text": "दोनों कंधों पर पानी की बाल्टियाँ ढोकर, हर पौधे को सींचते।",
+     "show": "बाल्टियाँ ढोकर…\nहर पौधे को सींचते"
+    }
+   ]
+  },
+  {
+   "bg": "hillcut",
+   "time": "day",
+   "cam": "left",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 300,
+     "cloth": [
+      46,
+      139,
+      87
+     ],
+     "pose": "point",
+     "expr": "angry"
+    },
+    {
+     "kind": "boy",
+     "x": 560,
+     "cloth": [
+      60,
+      130,
+      210
+     ],
+     "pose": "stand",
+     "expr": "surprised"
+    },
+    {
+     "kind": "man",
+     "x": 800,
+     "cloth": [
+      200,
+      170,
+      120
+     ],
+     "pose": "hold",
+     "expr": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "plant",
+     "x": 150,
+     "s": 60,
+     "front": false
+    },
+    {
+     "type": "plant",
+     "x": 930,
+     "s": 60,
+     "front": false
+    }
+   ],
+   "lines": [
+    {
+     "text": "चरते हुए जानवर नन्हे पौधों को खा न जाएँ… इसलिए वो हर पौधे की रखवाली करते।",
+     "show": "जानवर पौधे न खा जाएँ…\nहर पौधे की रखवाली"
+    },
+    {
+     "text": "दिन में खदान की मज़दूरी, और शाम को पेड़ों की सेवा। यही उनकी ज़िंदगी बन गई।",
+     "show": "दिन में मज़दूरी…\nशाम को पेड़ों की सेवा"
+    }
+   ]
+  },
+  {
+   "bg": "hill",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds",
+    "clouds"
+   ],
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 400,
+     "cloth": [
+      46,
+      139,
+      87
+     ],
+     "pose": "stand",
+     "expr": "joy"
+    },
+    {
+     "kind": "man",
+     "x": 660,
+     "cloth": [
+      200,
+      170,
+      120
+     ],
+     "pose": "wave",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "plant",
+     "x": 170,
+     "s": 70,
+     "front": false
+    },
+    {
+     "type": "plant",
+     "x": 880,
+     "s": 75,
+     "front": false
+    }
+   ],
+   "lines": [
+    {
+     "text": "मेहनत रंग लाई। दूसरे साल पंद्रह, और तीसरे साल बीस पौधे और लग गए।",
+     "show": "दूसरे साल: 15 पौधे\nतीसरे साल: 20 पौधे",
+     "style": "note"
+    },
+    {
+     "text": "सूनी सड़क पर, धीरे धीरे हरियाली की एक कतार बनने लगी।",
+     "show": "सूनी सड़क पर बनने लगी\nहरियाली की कतार"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "bg": "village",
+   "time": "night",
+   "cam": "shake",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "stars"
+   ],
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 420,
+     "cloth": [
+      46,
+      139,
+      87
+     ],
+     "pose": "think",
+     "expr": "surprised"
+    },
+    {
+     "kind": "man",
+     "x": 680,
+     "cloth": [
+      200,
+      170,
+      120
+     ],
+     "pose": "stand",
+     "expr": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "plant",
+     "x": 180,
+     "s": 55,
+     "front": false
+    }
+   ],
+   "lines": [
+    {
+     "text": "पर फिर आई भयंकर गर्मी। दूर के कुएँ भी सूखने लगे।",
+     "show": "फिर आई भयंकर गर्मी…\nकुएँ भी सूखने लगे",
+     "pre": 0.5
+    },
+    {
+     "text": "पौधे मुरझाने लगे… अब तिम्मक्का अपने इन बच्चों को कैसे बचाएँगी?",
+     "show": "पौधे मुरझाने लगे…\nअब इन्हें कैसे बचाएँगी?"
+    }
+   ],
+   "mood": "tense",
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 3
+    }
+   ]
+  }
+ ]
+}
