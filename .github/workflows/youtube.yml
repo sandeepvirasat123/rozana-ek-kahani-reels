@@ -20,7 +20,10 @@ jobs:
       - name: Download full video
         env: {GH_TOKEN: '${{ github.token }}'}
         run: |
-          D="${{ github.event.inputs.date }}"; [ -n "$D" ] || D=$(TZ=Asia/Kolkata date +%F); echo "DATE=$D" >> $GITHUB_ENV
+          D="${{ github.event.inputs.date }}"; [ -n "$D" ] || D=$(TZ=Asia/Kolkata date +%F)
+          # a scheduled run that GitHub starts after midnight IST still belongs to the previous day
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(TZ=Asia/Kolkata date +%-H)" -lt 20 ]; then D=$(TZ=Asia/Kolkata date -d yesterday +%F); echo "late run: using $D"; fi
+          echo "DATE=$D" >> $GITHUB_ENV
           mkdir -p dl && cd dl
           if gh release download "reels-$D" -p "posted-youtube.txt" 2>/dev/null; then echo "already uploaded"; echo "SKIP=1" >> $GITHUB_ENV; exit 0; fi
           gh release download "reels-$D" -p "*Full?Story.mp4" -p captions.json
