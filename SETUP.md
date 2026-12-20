@@ -6,10 +6,10 @@ Runs on GitHub Actions (free). Stories are written by a daily Claude scheduled t
 | time | what happens |
 |---|---|
 | 05:00 | *Daily reels* workflow: Gemini writes a new 4-part story (alternating realistic / true story), the engine renders 4 reels, saves them as a GitHub Release `reels-DATE` |
-| 09:00 | Part 1 posted to your Facebook Page + Instagram |
-| 13:00 | Part 2 |
-| 18:00 | Part 3 |
-| 21:00 | Part 4 |
+| 08:17 | Part 1 posted to your Facebook Page + Instagram (started by a Claude scheduled task; GitHub's own schedule is a backup about an hour later) |
+| 12:17 | Part 2 |
+| 16:17 | Part 3 |
+| 19:17 | Part 4 |
 | 21:30 | The 4 parts joined into one **full story video** → uploaded to YouTube (also saved in the day's Release) |
 
 GitHub may start scheduled jobs 5–30 minutes late. That is normal.
