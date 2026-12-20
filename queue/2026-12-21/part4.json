@@ -1,0 +1,353 @@
+{
+ "title": "बाँस का पुल",
+ "file": "Baans Ka Pul",
+ "part": 4,
+ "parts": 4,
+ "true_story": false,
+ "mood": "happy",
+ "scenes": [
+  {
+   "bg": "river",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds"
+   ],
+   "chars": [
+    {
+     "kind": "boy",
+     "cloth": [
+      235,
+      140,
+      40
+     ],
+     "x": 280,
+     "pose": "stand",
+     "expr": "surprised"
+    },
+    {
+     "kind": "man",
+     "cloth": [
+      140,
+      90,
+      50
+     ],
+     "x": 540,
+     "pose": "pray",
+     "expr": "sad"
+    },
+    {
+     "kind": "man",
+     "cloth": [
+      70,
+      100,
+      160
+     ],
+     "x": 800,
+     "pose": "stand",
+     "expr": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "रुक जा… अकेले नहीं, खंभा हम सब मिलकर गाड़ेंगे। एक बच्चे ने हम सबको शर्मिंदा कर दिया।",
+     "show": "“खंभा हम सब\nमिलकर गाड़ेंगे!”",
+     "who": 1,
+     "voice": "man2"
+    },
+    {
+     "text": "फिर पूरे सोनपुर ने एक साथ ज़ोर लगाया… और खंभा खड़ा हो गया!",
+     "show": "पूरे गाँव ने ज़ोर लगाया…\nखंभा खड़ा हो गया!"
+    }
+   ],
+   "mood": "hopeful",
+   "sfx": [
+    {
+     "type": "cheer",
+     "at": 5.0
+    }
+   ]
+  },
+  {
+   "bg": "bridge",
+   "time": "morning",
+   "cam": "sway",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "confetti",
+    "clouds"
+   ],
+   "chars": [
+    {
+     "kind": "girl",
+     "cloth": [
+      60,
+      170,
+      90
+     ],
+     "x": 300,
+     "pose": "wave",
+     "expr": "joy"
+    },
+    {
+     "kind": "boy",
+     "cloth": [
+      235,
+      140,
+      40
+     ],
+     "x": 520,
+     "pose": "raise",
+     "expr": "joy"
+    },
+    {
+     "kind": "oldman",
+     "cloth": [
+      240,
+      235,
+      220
+     ],
+     "x": 760,
+     "pose": "stand",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "bag",
+     "on": 1,
+     "s": 50,
+     "front": true
+    }
+   ],
+   "lines": [
+    {
+     "text": "दसवें दिन, परीक्षा की सुबह, सोनपुर के बच्चे बाँस के पुल से स्कूल चले।",
+     "show": "दसवें दिन…\nबच्चे बाँस के पुल पर!"
+    },
+    {
+     "text": "दादा भी बुखार से उठकर देखने आए। उनकी आँखें भर आईं।",
+     "show": "दादा की आँखें\nभर आईं…"
+    }
+   ],
+   "mood": "emotional",
+   "sfx": [
+    {
+     "type": "cheer",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "school",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "kites"
+   ],
+   "chars": [
+    {
+     "kind": "boy",
+     "cloth": [
+      235,
+      140,
+      40
+     ],
+     "x": 300,
+     "pose": "hold",
+     "expr": "happy"
+    },
+    {
+     "kind": "girl",
+     "cloth": [
+      60,
+      170,
+      90
+     ],
+     "x": 520,
+     "pose": "hold",
+     "expr": "happy"
+    },
+    {
+     "kind": "woman",
+     "cloth": [
+      120,
+      80,
+      170
+     ],
+     "x": 780,
+     "pose": "point",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "book",
+     "on": 0,
+     "s": 55,
+     "front": true,
+     "color": [
+      200,
+      60,
+      60
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "text": "तुम लोग नदी पार करके आए? पूरा स्कूल तुम्हारी बात कर रहा है!",
+     "show": "“पूरा स्कूल तुम्हारी\nबात कर रहा है!”",
+     "who": 2
+    },
+    {
+     "text": "सोनपुर का एक भी बच्चा परीक्षा से नहीं छूटा।",
+     "show": "सोनपुर का एक भी बच्चा\nपरीक्षा से नहीं छूटा"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "village",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "sparkles",
+    "birds"
+   ],
+   "chars": [
+    {
+     "kind": "man",
+     "cloth": [
+      70,
+      100,
+      160
+     ],
+     "x": 260,
+     "pose": "stand",
+     "expr": "happy"
+    },
+    {
+     "kind": "boy",
+     "cloth": [
+      235,
+      140,
+      40
+     ],
+     "x": 500,
+     "pose": "hold",
+     "expr": "joy"
+    },
+    {
+     "kind": "oldman",
+     "cloth": [
+      240,
+      235,
+      220
+     ],
+     "x": 760,
+     "pose": "pray",
+     "expr": "joy"
+    }
+   ],
+   "props": [
+    {
+     "type": "trophy",
+     "on": 1,
+     "s": 55,
+     "front": true
+    }
+   ],
+   "lines": [
+    {
+     "text": "और नतीजे आए तो किशन पूरी कक्षा में पहले नंबर पर था!",
+     "show": "नतीजा: किशन\nकक्षा में पहला!"
+    },
+    {
+     "text": "दादा, पुल बाँस से नहीं… सबके हाथों से बना है।",
+     "show": "“पुल बाँस से नहीं…\nसबके हाथों से बना है”",
+     "who": 1
+    }
+   ],
+   "mood": "emotional"
+  },
+  {
+   "bg": "bridge",
+   "time": "sunset",
+   "cam": "out",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds",
+    "leaves"
+   ],
+   "chars": [
+    {
+     "kind": "boy",
+     "cloth": [
+      235,
+      140,
+      40
+     ],
+     "x": 330,
+     "pose": "wave",
+     "expr": "joy"
+    },
+    {
+     "kind": "girl",
+     "cloth": [
+      60,
+      170,
+      90
+     ],
+     "x": 560,
+     "pose": "wave",
+     "expr": "happy"
+    },
+    {
+     "kind": "woman",
+     "cloth": [
+      210,
+      80,
+      130
+     ],
+     "x": 780,
+     "pose": "stand",
+     "expr": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "आज भी सोनधारा पर वो बाँस का पुल खड़ा है… और गाँव उसे किशन का पुल कहता है।",
+     "show": "आज भी गाँव उसे कहता है…\nकिशन का पुल"
+    }
+   ],
+   "mood": "happy"
+  }
+ ],
+ "moral": "एक कदम तुम बढ़ाओ…\nसाथ अपने आप जुड़ जाएगा",
+ "moral_spoken": "एक कदम तुम बढ़ाओ… साथ अपने आप जुड़ जाएगा।"
+}
