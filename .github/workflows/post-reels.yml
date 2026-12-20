@@ -51,7 +51,8 @@ jobs:
           DONE=$(grep "^p$PART " "posted/$DATE.txt" | cut -d' ' -f2 | tr '\n' ' ')
           echo "DONE=$DONE" >> $GITHUB_ENV; echo "already done for part $PART: $DONE"
           case "$DONE" in *fb*ig*|*ig*fb*) echo "SKIP=1" >> $GITHUB_ENV; exit 0;; esac
-          cd dl && gh release download "reels-$DATE" -p "*Part?${PART}.mp4" -p captions.json && ls -la
+          cd dl && gh release download "reels-$DATE" -p "*Part?${PART}.mp4" -p captions.json && (gh release download "reels-$DATE" -p "*Part?${PART}.cover.jpg" || echo "no cover image") && ls -la
+          C=$(ls *Part?${PART}.cover.jpg 2>/dev/null | head -1); if [ -n "$C" ]; then echo "COVER_FILE=dl/$C" >> $GITHUB_ENV; fi
       - name: Temporary public link (for Instagram)
         if: env.SKIP != '1' && github.event.inputs.only != 'facebook'
         env:
@@ -69,6 +70,12 @@ jobs:
           A=$(curl -s -X POST -H "Authorization: Bearer $MEDIA_TOKEN" -H "Content-Type: video/mp4" --data-binary "@$F" \
                 "https://uploads.github.com/repos/$MEDIA_REPO/releases/$RID/assets?name=part$PART.mp4")
           U=$(echo "$A" | python3 -c "import sys,json;print(json.load(sys.stdin).get('browser_download_url',''))")
+          C=$(ls dl/*Part?${PART}.cover.jpg 2>/dev/null | head -1)
+          if [ -n "$C" ]; then
+            CA=$(curl -s -X POST -H "Authorization: Bearer $MEDIA_TOKEN" -H "Content-Type: image/jpeg" --data-binary "@$C" "https://uploads.github.com/repos/$MEDIA_REPO/releases/$RID/assets?name=cover$PART.jpg")
+            CU=$(echo "$CA" | python3 -c "import sys,json;print(json.load(sys.stdin).get('browser_download_url',''))")
+            if curl -sIL -m 60 "$CU" | grep -qi '^HTTP/[0-9.]* 200'; then echo "PUBLIC_COVER_URL=$CU" >> $GITHUB_ENV; echo "cover link ready"; fi
+          fi
           if curl -sIL -m 60 "$U" | grep -qi '^HTTP/[0-9.]* 200'; then echo "PUBLIC_VIDEO_URL=$U" >> $GITHUB_ENV; echo "temporary public link ready"; else echo "media link not reachable: $U"; fi
       - name: Post
         if: env.SKIP != '1'
@@ -81,6 +88,7 @@ jobs:
           ONLY: ${{ github.event.inputs.only || 'both' }}
           FB_VIDEO_ID: ${{ github.event.inputs.fb_video_id }}
           MARK_FILE: posted/${{ env.DATE }}.txt
+          COVER: ${{ env.COVER_FILE }}
         run: |
           CAP=$(python3 -c "
           import json,sys; d=json.load(open('dl/captions.json')); p=int('$PART')

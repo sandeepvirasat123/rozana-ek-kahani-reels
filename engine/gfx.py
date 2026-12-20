@@ -99,6 +99,8 @@ def figure(d,x,y,kind='man',h=None,cloth=None,pose='stand',expr='happy',back=Fal
     if kind=='girl':
         for sx in (-1,1): ell(d,x+sx*hr*1.05,head_y+0.2*hr,0.4*hr,0.55*hr,C(hair)); ell(d,x+sx*hr*1.1,head_y-0.25*hr,0.22*hr,0.18*hr,C((230,40,60)))
     if kind in('woman','oldwoman'): ell(d,x,head_y-0.95*hr,0.55*hr,0.42*hr,C(hair))
+    if not back:
+        for sx in (-1,1): ell(d,x+sx*hr*0.97,head_y+0.12*hr,0.15*hr,0.21*hr,C(shade(FACE,0.93)))
     ell(d,x,head_y,hr,hr*1.05,C(FACE))
     if back: ell(d,x,head_y-0.05*hr,hr*1.04,hr*1.04,C(hair)); return info
     if kind=='girl': d.chord([*P(x-hr*1.05,head_y-hr*1.15),*P(x+hr*1.05,head_y+hr*0.6)],180,360,fill=C(hair)); rect(d,x-hr*0.9,head_y-0.45*hr,x+hr*0.9,head_y-0.25*hr,C(hair))
@@ -107,6 +109,7 @@ def figure(d,x,y,kind='man',h=None,cloth=None,pose='stand',expr='happy',back=Fal
         d.chord([*P(x-hr*1.08,head_y-hr*1.2),*P(x+hr*1.08,head_y+hr*0.5)],180,360,fill=C(hair))
         line(d,[(x,head_y-1.05*hr),(x,head_y-0.45*hr)],C(shade(hair,1.4) if kind=='woman' else (230,230,230)),0.05*hr)
     else: d.chord([*P(x-hr*1.0,head_y-hr*1.1),*P(x+hr*1.0,head_y+hr*0.2)],200,340,fill=C(hair))
+    if not old: d.arc([*P(x-hr*0.8,head_y-hr*1.05),*P(x+hr*0.6,head_y+hr*0.2)],215,270,fill=A4(shade(hair,2.2),170),width=max(1,int(0.06*hr*K)))
     ey=head_y+0.05*hr; ex=0.38*hr; mouth=(x,ey+0.42*hr)
     info.update(eyes=[(x-ex,ey),(x+ex,ey)],mouth=mouth)
     # brows
@@ -117,9 +120,16 @@ def figure(d,x,y,kind='man',h=None,cloth=None,pose='stand',expr='happy',back=Fal
         elif expr=='angry': line(d,[(x+sx*(ex-0.18*hr),ey-0.3*hr),(x+sx*(ex+0.16*hr),ey-0.2*hr)],bc,0.07*hr)
     for sx in (-1,1):
         if expr=='closed': line(d,[(x+sx*ex-0.12*hr,ey),(x+sx*ex+0.12*hr,ey)],C((30,20,20)),0.06*hr)
-        else: ell(d,x+sx*ex,ey,0.11*hr,0.13*hr,C((30,20,20))); ell(d,x+sx*ex+0.04*hr,ey-0.05*hr,0.035*hr,0.035*hr,C((255,255,255)))
+        else:
+            ell(d,x+sx*ex,ey,0.17*hr,0.19*hr,C((252,250,246)))
+            ell(d,x+sx*ex+0.02*hr,ey+0.02*hr,0.115*hr,0.135*hr,C((70,42,28)))
+            ell(d,x+sx*ex+0.02*hr,ey+0.02*hr,0.065*hr,0.075*hr,C((18,12,12)))
+            ell(d,x+sx*ex+0.06*hr,ey-0.04*hr,0.04*hr,0.04*hr,C((255,255,255)))
+            d.arc([*P(x+sx*ex-0.18*hr,ey-0.21*hr),*P(x+sx*ex+0.18*hr,ey+0.17*hr)],200,340,fill=C((35,22,20)),width=max(1,int(0.035*hr*K)))
+            if fem: line(d,[(x+sx*(ex+0.14*hr),ey-0.12*hr),(x+sx*(ex+0.23*hr),ey-0.19*hr)],C((35,22,20)),0.03*hr)
     if child or kind=='woman':
         for sx in (-1,1): ell(d,x+sx*0.6*hr,ey+0.35*hr,0.15*hr,0.09*hr,A4(shade((240,120,120),dim),150))
+    d.arc([*P(x-0.07*hr,ey+0.12*hr),*P(x+0.07*hr,ey+0.3*hr)],330,90,fill=C(shade(FACE,0.72)),width=max(1,int(0.035*hr*K)))
     mc=C((120,40,40))
     if expr in('sad','cry'): d.arc([*P(x-0.24*hr,ey+0.42*hr),*P(x+0.24*hr,ey+0.72*hr)],200,340,fill=mc,width=int(0.06*hr*K))
     elif expr=='surprised': ell(d,x,ey+0.45*hr,0.1*hr,0.14*hr,mc)

@@ -57,4 +57,4 @@ jobs:
         run: |
           cp "stories/$DATE/captions.json" out/captions.json 2>/dev/null || echo '{}' > out/captions.json
           gh release delete "reels-$DATE" -y --cleanup-tag 2>/dev/null || true
-          gh release create "reels-$DATE" out/*.mp4 out/captions.json --title "Reels $DATE" --notes "$(python3 -c "import json;d=json.load(open('out/captions.json'));print(d.get('title',''))")"
+          gh release create "reels-$DATE" out/*.mp4 out/*.cover.jpg out/captions.json --title "Reels $DATE" --notes "$(python3 -c "import json;d=json.load(open('out/captions.json'));print(d.get('title',''))")"

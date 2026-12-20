@@ -7,6 +7,12 @@ for sc in S['scenes']:
     for f in sc.get('fx',[]):
         if f in Mk.SKY_FX: (G.FX[f](fr,A,3,B['time']) if f=='clouds' else G.FX[f](fr,A,3))
     fr=cv2.add(cv2.multiply(fr,cv2.warpAffine(B['inv'],A,(G.W,G.H),borderValue=(255,255,255)),scale=1/255),cv2.warpAffine(B['pm'],A,(G.W,G.H)))
+    Ms=[]
+    for ci,sp in enumerate(B['sprites']):
+        if sp is None: Ms.append(None); continue
+        Mf=Mk.compose(A,Mk.char_matrix(sp,0,1)); Ms.append(Mf); Mk.paste_sprite(fr,sp,Mf)
+    if B['front'] is not None:
+        fpm,finv=B['front']; fr=cv2.add(cv2.multiply(fr,cv2.warpAffine(finv,A,(G.W,G.H),borderValue=(255,255,255)),scale=1/255),cv2.warpAffine(fpm,A,(G.W,G.H)))
     for f in sc.get('fx',[]):
         if f not in Mk.SKY_FX: G.FX[f](fr,A,3)
     fr=cv2.multiply(fr,Mk.VIG,scale=1/255)

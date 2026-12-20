@@ -20,6 +20,13 @@ def facebook(path,caption):
         if s.get('video_status')=='error': raise RuntimeError(f'FB processing error {s}')
         time.sleep(15)
     print('Facebook reel posted',vid)
+    cov=os.environ.get('COVER')
+    if cov and os.path.exists(cov):
+        try:
+            with open(cov,'rb') as cf:
+                r=requests.post(f'{G}/{vid}/thumbnails',data={'is_preferred':'true','access_token':TOK},files={'source':('cover.jpg',cf,'image/jpeg')},timeout=120)
+            print('Facebook cover', 'set' if r.ok else f'not set: {r.text[:200]}')
+        except Exception as e: print('Facebook cover not set:',e)
     try: HOSTED['url']=hosted_url(vid)
     except Exception as e: print('could not get hosted url',e)
     return vid
@@ -48,6 +55,9 @@ def instagram(path,caption,media_type='REELS'):
     raise last
 def _instagram(path,caption,media_type='REELS'):
     base=({'media_type':'REELS','caption':caption,'share_to_feed':'true'} if media_type=='REELS' else {'media_type':media_type})
+    if media_type=='REELS':
+        if os.environ.get('PUBLIC_COVER_URL'): base['cover_url']=os.environ['PUBLIC_COVER_URL']
+        else: base['thumb_offset']='1200'
     size=os.path.getsize(path); err=None
     pub=os.environ.get('PUBLIC_VIDEO_URL')
     if pub:  # preferred: Instagram downloads the reel from a public link (GitHub release of a public repo)
