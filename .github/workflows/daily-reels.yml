@@ -55,7 +55,7 @@ jobs:
           mkdir -p out
           for p in 1 2 3 4; do
             F="stories/$DATE/part$p.json"; A="stories/$DATE/part$p.ai.json"
-            if [ -s "$A" ] && [ -s engine/models/depth_anything_v2_small.onnx ]; then python3 engine/make.py "$A" out; else python3 engine/make.py "$F" out; fi
+            if [ -s "$A" ] && [ -s engine/models/depth_anything_v2_small.onnx ]; then python3 engine/make.py "$A" out || { echo "3D render failed: drawn style for part $p"; python3 engine/make.py "$F" out; }; else python3 engine/make.py "$F" out; fi
           done
           python3 tools/combine.py out
           ls -la out
