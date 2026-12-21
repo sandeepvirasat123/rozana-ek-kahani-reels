@@ -80,19 +80,19 @@ EXAMPLE part (style reference):
 {json.dumps(ex,ensure_ascii=False)}
 
 Return ONLY a JSON object:
-{{"title":"Hindi title","file":"ASCII title for filename","true_story":{str(true_day).lower()},"mood":"hopeful",
+{{"title":"Hindi title","file":"ASCII title for filename","cast":{{"KEY":"English look description of each main person (age, hair, clothes)"}},"true_story":{str(true_day).lower()},"mood":"hopeful",
  "moral":"Hindi moral (2 short lines with \\n)","moral_spoken":"same, one line",
  "captions":["Instagram caption part 1 (Hindi, 1-2 lines, emojis ok)","part 2","part 3","part 4"],
  "hashtags":"#RozanaEkKahani #HindiStory ...(6-8 tags)",
  "parts":[{{"mood":"..","scenes":[...]}},{{...}},{{...}},{{...}}]}}
-Rules: Hindi in Devanagari for text/show. Characters keep the same kind+cloth across parts. Use only listed bg/fx/sfx/props/poses/exprs. x between 150 and 950. No emoji or rupee sign inside text/show.'''
+Rules: every scene also has "ai": an English picture description using {{KEY}} for people (3D picture style). Hindi in Devanagari for text/show. Characters keep the same kind+cloth across parts. Use only listed bg/fx/sfx/props/poses/exprs. x between 150 and 950. No emoji or rupee sign inside text/show.'''
     for attempt in range(3):
         try:
             raw=gen(prompt); raw=raw[raw.find('{'):raw.rfind('}')+1]; S=json.loads(raw)
             parts=S['parts']; assert len(parts)>=4
             os.makedirs(out,exist_ok=True)
             for i,p in enumerate(parts[:4],1):
-                P={'title':S['title'],'file':S.get('file'),'true_story':true_day,'mood':p.get('mood',S.get('mood')),'scenes':p['scenes']}
+                P={'title':S['title'],'file':S.get('file'),'true_story':true_day,'mood':p.get('mood',S.get('mood')),'cast':S.get('cast',{}),'scenes':p['scenes']}
                 if i==4: P['moral']=S.get('moral',''); P['moral_spoken']=S.get('moral_spoken','')
                 P=V.fix_part(P,i,4); json.dump(P,open(f'{out}/part{i}.json','w'),ensure_ascii=False,indent=1)
             caps=[V.BAD.sub('',c) if False else c for c in S.get('captions',[])][:4]
