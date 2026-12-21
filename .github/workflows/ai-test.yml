@@ -20,7 +20,11 @@ jobs:
       - name: Depth model
         run: '[ -s engine/models/depth_anything_v2_small.onnx ] || curl -sSL -m 600 -o engine/models/depth_anything_v2_small.onnx https://huggingface.co/onnx-community/depth-anything-v2-small/resolve/main/onnx/model.onnx; ls -la engine/models'
       - name: AI pictures
-        run: python3 tools/ai_images.py "${{ github.event.inputs.part_file }}" aicache
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_MODEL: ${{ vars.CF_MODEL }}
+        run: pip install -q requests && python3 tools/ai_images.py "${{ github.event.inputs.part_file }}" aicache
       - name: Render
         run: |
           F="${{ github.event.inputs.part_file }}"; python3 engine/make.py "${F%.json}.ai.json" out && ls -la out aicache
