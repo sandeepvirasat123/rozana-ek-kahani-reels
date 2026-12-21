@@ -21,7 +21,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
       - uses: actions/cache@v4
-        with: {path: engine/models, key: kokoro-v1.0}
+        with: {path: engine/models, key: models-v2}
       - name: Setup engine
         run: sh setup.sh
       - name: Date
@@ -37,11 +37,26 @@ jobs:
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           STORY_TYPE: ${{ github.event.inputs.story_type }}
         run: python3 tools/write_story.py "$DATE"
+      - name: 3D pictures (Cloudflare Workers AI)
+        if: env.SKIP != '1'
+        continue-on-error: true
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_MODEL: ${{ vars.CF_MODEL }}
+        run: |
+          [ -n "$CF_API_TOKEN" ] || { echo "no Cloudflare secrets: drawn style"; exit 0; }
+          [ -s engine/models/depth_anything_v2_small.onnx ] || curl -sSL -m 600 -o engine/models/depth_anything_v2_small.onnx https://huggingface.co/onnx-community/depth-anything-v2-small/resolve/main/onnx/model.onnx
+          pip install -q requests
+          for p in 1 2 3 4; do python3 tools/ai_images.py "stories/$DATE/part$p.json" aicache || true; done
       - name: Render 4 reels
         if: env.SKIP != '1'
         run: |
           mkdir -p out
-          for p in 1 2 3 4; do python3 engine/make.py "stories/$DATE/part$p.json" out; done
+          for p in 1 2 3 4; do
+            F="stories/$DATE/part$p.json"; A="stories/$DATE/part$p.ai.json"
+            if [ -s "$A" ] && [ -s engine/models/depth_anything_v2_small.onnx ]; then python3 engine/make.py "$A" out; else python3 engine/make.py "$F" out; fi
+          done
           python3 tools/combine.py out
           ls -la out
       - name: Save story to repo

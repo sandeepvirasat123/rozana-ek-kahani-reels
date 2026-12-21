@@ -257,14 +257,17 @@ def rain_noise(n,ranges,rng=np.random.default_rng(5)):
         i0,i1=int(s*SR),int(e*SR); x=rng.standard_normal(i1-i0); o[i0:i1]+=np.convolve(x,np.ones(3)/3,'same')*0.06
     return o
 # ---------------- cover image (1080x1920 JPEG) for Facebook / Instagram / YouTube
-def make_cover(video,out,title,part,parts,true_story=False,cover_t=3.0):
-    tmp=out+'.frame.png'
-    subprocess.run(['ffmpeg','-y','-loglevel','error','-ss',str(cover_t),'-i',video,'-frames:v','1',tmp],check=False)
-    if not os.path.exists(tmp): return
-    im=Image.open(tmp).convert('RGB'); os.remove(tmp)
-    # hide the small in-video text: blur the top band, then darken it with a gradient
-    from PIL import ImageFilter
-    top=im.crop((0,0,W,900)).filter(ImageFilter.GaussianBlur(14)); im.paste(top,(0,0))
+def make_cover(video,out,title,part,parts,true_story=False,cover_t=3.0,image=None):
+    if image and os.path.exists(image):
+        im=Image.open(image).convert('RGB').resize((W,H),Image.LANCZOS)
+    else:
+        tmp=out+'.frame.png'
+        subprocess.run(['ffmpeg','-y','-loglevel','error','-ss',str(cover_t),'-i',video,'-frames:v','1',tmp],check=False)
+        if not os.path.exists(tmp): return
+        im=Image.open(tmp).convert('RGB'); os.remove(tmp)
+        # hide the small in-video text: blur the top band, then darken it with a gradient
+        from PIL import ImageFilter
+        top=im.crop((0,0,W,900)).filter(ImageFilter.GaussianBlur(14)); im.paste(top,(0,0))
     ov=Image.new('RGBA',(W,H),(0,0,0,0)); d=ImageDraw.Draw(ov)
     for y in range(0,1000): d.line([(0,y),(W,y)],fill=(10,6,20,int(215*(1-y/1000)**1.3)))
     for y in range(1500,H): d.line([(0,y),(W,y)],fill=(10,6,20,int(200*((y-1500)/420)**1.5)))
@@ -357,7 +360,7 @@ def main(path,outdir):
     for o in outs+[wav,lst,vid]:
         try: os.remove(o)
         except OSError: pass
-    make_cover(outs[0] if False else final,final[:-4]+'.cover.jpg',title,part,parts,S.get('true_story'),cover_t=min(plans[0]['dur']-0.4,max(4.8,plans[0]['dur']*0.75)))
+    make_cover(outs[0] if False else final,final[:-4]+'.cover.jpg',title,part,parts,S.get('true_story'),cover_t=min(plans[0]['dur']-0.4,max(4.8,plans[0]['dur']*0.75)),image=next((s_.get('image') for s_ in scenes if s_.get('image')),None))
     json.dump({'duration':round(T,3),'end_card_start':round(T-plans[-1]['dur'],3),'title':title,'part':part},open(final+'.json','w'),ensure_ascii=False)
     print(final,round(T,1)); return final
 if __name__=='__main__': main(sys.argv[1],sys.argv[2])

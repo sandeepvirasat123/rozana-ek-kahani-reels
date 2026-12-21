@@ -14,6 +14,15 @@ Run `sh setup.sh` once per fresh workspace.
 ```
 Parts 1–3 automatically end with a "आगे क्या हुआ…? देखिए भाग N+1" card; part 1 shows the title + "भाग 1/4" (+ "सच्ची घटना पर आधारित" when true_story).
 
+## 3D picture style (used every day when Cloudflare is set up)
+Add to the part file:
+- `"cast": {"KISHAN": "Kishan, a 12-year-old Indian village boy with short black hair, big brown eyes, orange t-shirt and khaki shorts", ...}`
+  English look descriptions, identical in all 4 parts (same keys, same words). Keys in CAPITALS. Max 6 people. Older/younger versions of a person get their own key.
+- every scene: `"ai": "English description of the picture using {KEY} for people"`: who is where, what they do and feel, the place, the time of day and light.
+  Example: `"morning at a swollen muddy river, the wooden bridge has been washed away, {MUNNI} crying and {KISHAN} pointing at the river"`.
+  Say "exactly two children" etc. when it matters; only listed characters should appear. Keep it family friendly; everyone fully clothed.
+The drawn-style fields (bg, chars, props…) stay as a fallback if a picture can't be made. In this style titles/notes sit in the lower part automatically; the picture has the faces in the middle.
+
 ## SCENE
 | key | values |
 |---|---|

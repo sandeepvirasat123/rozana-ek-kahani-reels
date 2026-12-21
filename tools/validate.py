@@ -28,6 +28,7 @@ def fix_part(P,part,parts=4):
     P['part']=part; P['parts']=parts; P['title']=clean(P.get('title','कहानी'))[:40]
     P['file']=re.sub(r'[^A-Za-z0-9 _-]','',P.get('file') or 'Kahani').strip()[:50] or 'Kahani'
     P['mood']=P.get('mood') if P.get('mood') in MOODS else 'hopeful'; P['true_story']=bool(P.get('true_story'))
+    if isinstance(P.get('cast'),dict): P['cast']={re.sub(r'[^A-Z0-9_]','',str(k).upper())[:20]:str(val)[:300] for k,val in list(P['cast'].items())[:6] if str(k).strip()}
     scenes=[]
     for sc in P.get('scenes',[])[:7]:
         s={'bg':sc.get('bg') if sc.get('bg') in BGS else 'village','time':sc.get('time') if sc.get('time') in TIMES else 'day',
@@ -38,6 +39,7 @@ def fix_part(P,part,parts=4):
         s['fx']=[x for x in sc.get('fx',[]) if x in FX][:3]
         if s['time']=='night': s['fx']=[x for x in s['fx'] if x not in('clouds','birds','kites')]
         if sc.get('mood') in MOODS: s['mood']=sc['mood']
+        if isinstance(sc.get('ai'),str) and sc['ai'].strip(): s['ai']=sc['ai'].strip()[:600]
         s['sfx']=[{'type':e['type'],'at':float(max(0,min(8,e.get('at',0))))} for e in sc.get('sfx',[]) if isinstance(e,dict) and e.get('type') in SFX][:2]
         chars=[]
         for c in sc.get('chars',[])[:4]:
