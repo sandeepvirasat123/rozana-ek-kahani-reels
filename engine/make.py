@@ -142,6 +142,7 @@ def faces(fr,A0,t,B,speaking,Ms=None):
                 cv2.ellipse(fr,G.ip(p),(int(0.05*hr*z*8),int(0.08*hr*z*8)),0,0,360,(250,210,150),-1,cv2.LINE_AA,3)
 def render_scene(args):
     i,sc,plan,out=args
+    if sc.get('image') and os.path.exists(sc['image']): return render_ai_scene(args)
     B=build(sc); B['cry']={j:1 for j,c in enumerate(sc.get('chars',[])) if c.get('expr') in('cry','joy')}
     dur=plan['dur']; fx=sc.get('fx',[]); fr_fx0=[f for f in fx if f in SKY_FX]; fr_fx1=[f for f in fx if f not in SKY_FX]
     ovs=[(a,b,txt(tx,st),y,st) for a,b,tx,st,y in plan['texts']]
@@ -170,6 +171,29 @@ def render_scene(args):
                     p0=G.T(A,wr[0],wr[1]); p1=G.T(A,wr[2],wr[3]); x0,y0,x1,y1=int(p0[0]),int(p0[1]),int(p1[0]),int(p1[1])
                     rt=fr.copy(); G.fx_rain(rt,A,t); fr[y0:y1,x0:x1]=rt[y0:y1,x0:x1]
             else: G.FX[f](fr,A,t)
+        fr=cv2.multiply(fr,VIG,scale=1/255)
+        for a,b,ov,y,st in ovs:
+            if a<=t<b:
+                al=(min(1,(t-a)/0.3,(b-t)/0.3) if b<dur-0.01 else min(1,(t-a)/0.3)) if not (plan.get('first') and st in('title','part','tag')) else (min(1,(b-t)/0.3) if b<dur-0.01 else 1)
+                if st=='note':
+                    s_=0.85+0.15*min(1,(t-a)/0.35); o2=cv2.resize(ov,None,fx=s_,fy=s_) if s_<1 else ov
+                    if o2.shape[1]<W: pad=W-o2.shape[1]; o2=cv2.copyMakeBorder(o2,0,0,pad//2,pad-pad//2,cv2.BORDER_CONSTANT,value=0)
+                    blend(fr,o2[:, :W],y,al)
+                else: blend(fr,ov,y,al)
+        fa=min(1,(t+1/FPS)/0.25 if not plan.get('first') else 1,(dur-t)/0.25)
+        if fa<1: fr=cv2.convertScaleAbs(fr,alpha=fa)
+        pr.stdin.write(fr.tobytes())
+    pr.stdin.close(); assert pr.wait()==0; os.replace(tmp,out); return out
+def render_ai_scene(args):
+    import ai as AI
+    i,sc,plan,out=args; B=AI.build(sc); dur=plan['dur']
+    fx=[f for f in sc.get('fx',[]) if f in('rain','fireflies','motes','confetti','leaves','birds')]
+    ovs=[(a,b,txt(tx,st),y,st) for a,b,tx,st,y in plan['texts']]
+    tmp=out+'.tmp.mp4'; I=np.float32([[1,0,-OX],[0,1,-OY]])
+    pr=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-crf','19','-preset','veryfast','-pix_fmt','yuv420p',tmp],stdin=subprocess.PIPE)
+    for k in range(int(round(dur*FPS))):
+        t=k/FPS; fr=AI.frame(B,sc,t,dur)
+        for f in fx: G.FX[f](fr,I,t)
         fr=cv2.multiply(fr,VIG,scale=1/255)
         for a,b,ov,y,st in ovs:
             if a<=t<b:
