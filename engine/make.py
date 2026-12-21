@@ -283,12 +283,12 @@ def make_cover(video,out,title,part,parts,true_story=False,cover_t=3.0,image=Non
                 if best is None or w_<best[0]: best=(w_,[a_,b_])
             lines=best[1]
         if max(d.textlength(l,font=f,language='hi') for l in lines)<=W-120: break
-    txt_='\n'.join(lines); y0=300 if len(lines)==1 else 250
+    txt_='\n'.join(lines); y0=(300 if len(lines)==1 else 250) if not image else 70
     d.multiline_text((W/2,y0+8),txt_,font=f,anchor='ma',align='center',spacing=sz*0.25,fill=(0,0,0,160),language='hi')
     d.multiline_text((W/2,y0),txt_,font=f,anchor='ma',align='center',spacing=sz*0.25,fill=(255,214,70,255),language='hi',stroke_width=8,stroke_fill=(70,20,10,255))
     bb=d.multiline_textbbox((W/2,y0),txt_,font=f,anchor='ma',align='center',spacing=sz*0.25,language='hi',stroke_width=8)
     pf=F(64); ptxt=f'भाग {part}/{parts}'; pw=d.textlength(ptxt,font=pf,language='hi')
-    py=bb[3]+60; d.rounded_rectangle([W/2-pw/2-44,py-12,W/2+pw/2+44,py+92],46,fill=(230,40,60,255)); d.text((W/2,py+40),ptxt,font=pf,anchor='mm',fill=(255,255,255,255),language='hi')
+    py=bb[3]+(60 if not image else 22); d.rounded_rectangle([W/2-pw/2-44,py-12,W/2+pw/2+44,py+92],46,fill=(230,40,60,255)); d.text((W/2,py+40),ptxt,font=pf,anchor='mm',fill=(255,255,255,255),language='hi')
     if true_story:
         tf=F(44); tt='सच्ची घटना पर आधारित'; tw=d.textlength(tt,font=tf,language='hi')
         d.rounded_rectangle([W/2-tw/2-30,py+120,W/2+tw/2+30,py+196],38,fill=(255,255,255,235)); d.text((W/2,py+158),tt,font=tf,anchor='mm',fill=(30,30,30,255),language='hi')
