@@ -1,0 +1,291 @@
+{
+ "title": "जंगल वाला जादव",
+ "file": "Jadav Payeng Forest Man",
+ "part": 2,
+ "parts": 4,
+ "true_story": true,
+ "mood": "hopeful",
+ "cast": {
+  "JADAVBOY": "Jadav, a thin 16-year-old Assamese village boy with short messy black hair, big dark eyes, wearing a faded light blue vest, brown knee-length shorts and a red-and-white gamosa cloth around his neck, barefoot",
+  "JADAV": "Jadav, a lean Assamese man about 50 years old with shoulder-length black hair tied back, a thin moustache, wearing a light green half-sleeve shirt, a white lungi and a red-and-white gamosa scarf around his neck",
+  "ELDER": "an elderly Assamese village man with white hair and a short white beard, wearing a white kurta and a beige shawl",
+  "BINITA": "Binita, an Assamese woman about 40 years old with her hair in a bun, wearing a maroon and cream mekhela chador",
+  "JITU": "Jitu, an Indian man in his 30s with short black hair and glasses, wearing a grey jacket over a blue shirt, a camera hanging around his neck",
+  "OFFICER": "an Indian forest officer in his 40s with short hair and a moustache, wearing a khaki forest department uniform shirt and trousers"
+ },
+ "scenes": [
+  {
+   "bg": "river",
+   "time": "morning",
+   "cam": "right",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds"
+   ],
+   "ai": "early morning on the sandbar, {JADAVBOY} kneeling and digging small holes in the sand with his hands, planting a row of tiny bamboo saplings, soft pink sunrise over the Brahmaputra",
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 420,
+     "cloth": [
+      120,
+      170,
+      220
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "plant",
+     "x": 680,
+     "y": 1740,
+     "s": 55
+    },
+    {
+     "type": "plant",
+     "x": 840,
+     "y": 1740,
+     "s": 50
+    }
+   ],
+   "lines": [
+    {
+     "text": "सुबह सुबह जादव ने रेत खोदी, और एक-एक करके, बाँस के बीसों पौधे लगा दिए।",
+     "show": "रेत खोदी…\nएक-एक करके 20 पौधे लगाए"
+    },
+    {
+     "text": "ना कोई मदद, ना कोई पैसा। बस दो हाथ, और एक सपना।",
+     "show": "ना मदद, ना पैसा…\nबस दो हाथ और एक सपना"
+    }
+   ],
+   "sfx": [],
+   "mood": "hopeful",
+   "image": "aicache/p2s0.jpg"
+  },
+  {
+   "bg": "river",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "hot sunny day on the sandbar, {JADAVBOY} carrying a clay water pot and pouring water on small bamboo plants, sweat on his face, bright light",
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 420,
+     "cloth": [
+      120,
+      170,
+      220
+     ],
+     "pose": "hold",
+     "expr": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "pot",
+     "on": 0,
+     "s": 50,
+     "front": true
+    },
+    {
+     "type": "plant",
+     "x": 700,
+     "y": 1740,
+     "s": 60
+    },
+    {
+     "type": "plant",
+     "x": 860,
+     "y": 1740,
+     "s": 55
+    }
+   ],
+   "lines": [
+    {
+     "text": "गर्मी में रेत आग जैसी तपती। पर जादव हर रोज़, अपने पौधों को पानी देने आते।",
+     "show": "रेत आग जैसी तपती…\nपर पानी हर रोज़"
+    },
+    {
+     "text": "गाँव के कुछ लोग हँसते, और उन्हें पागल कहते। पर जादव रुके नहीं।",
+     "show": "लोग हँसते, पागल कहते…\nपर जादव रुके नहीं"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 2
+    }
+   ],
+   "image": "aicache/p2s1.jpg"
+  },
+  {
+   "bg": "village",
+   "time": "day",
+   "cam": "shake",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "a village path next to tall grass, {JADAVBOY} carrying a leaf basket full of red ants, wincing because ants are biting his arms, funny and brave, sunny day",
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 540,
+     "cloth": [
+      120,
+      170,
+      220
+     ],
+     "pose": "facepalm",
+     "expr": "surprised"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "रेत की मिट्टी को उपजाऊ बनाना था। तो जादव अपने गाँव से लाल चींटियाँ उठाकर टापू पर ले गए।",
+     "show": "मिट्टी उपजाऊ बनानी थी…\nगाँव से लाल चींटियाँ लाए"
+    },
+    {
+     "text": "चींटियों ने उन्हें बहुत बार काटा। पर उन्होंने बताया, ये चींटियाँ मिट्टी का स्वभाव बदल देती हैं।",
+     "show": "बहुत बार काटा…\nपर चींटियाँ मिट्टी बदल देती हैं"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "snap",
+     "at": 1.5
+    }
+   ],
+   "mood": "happy",
+   "image": "aicache/p2s2.jpg"
+  },
+  {
+   "bg": "river",
+   "time": "morning",
+   "cam": "out",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds",
+    "leaves"
+   ],
+   "ai": "the same sandbar a few years later, a lush green clump of tall bamboo growing on the sand, {JADAVBOY} standing beside it smiling proudly with arms raised, morning sun and birds",
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 380,
+     "cloth": [
+      120,
+      170,
+      220
+     ],
+     "pose": "raise",
+     "expr": "joy"
+    }
+   ],
+   "props": [
+    {
+     "type": "plant",
+     "x": 640,
+     "y": 1740,
+     "s": 110
+    },
+    {
+     "type": "plant",
+     "x": 840,
+     "y": 1740,
+     "s": 95
+    }
+   ],
+   "lines": [
+    {
+     "text": "और फिर, चमत्कार हुआ। बंजर रेत पर बाँस लहलहाने लगे!",
+     "show": "बंजर रेत पर…\nबाँस लहलहाने लगे!"
+    },
+    {
+     "text": "जादव का हौसला बढ़ गया। अब उन्होंने और भी तरह के पेड़ लगाने शुरू किए।",
+     "show": "हौसला बढ़ा…\nअब और भी तरह के पेड़"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "cheer",
+     "at": 0.5
+    }
+   ],
+   "mood": "happy",
+   "image": "aicache/p2s3.jpg"
+  },
+  {
+   "bg": "field",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "leaves"
+   ],
+   "ai": "sunset, a young forest of bamboo, arjun and gulmohar trees on a river island, {JADAV} now a grown man walking between the trees with a sapling in his hand, calm and determined, warm golden light",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 540,
+     "cloth": [
+      110,
+      160,
+      90
+     ],
+     "pose": "hold",
+     "expr": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "plant",
+     "on": 0,
+     "s": 50,
+     "front": true
+    }
+   ],
+   "lines": [
+    {
+     "text": "अर्जुन, गुलमोहर, और कई तरह के पेड़। साल बीतते गए, लड़का अब आदमी बन चुका था।",
+     "show": "अर्जुन, गुलमोहर…\nलड़का अब आदमी बन चुका था"
+    },
+    {
+     "text": "हर दिन, वो पेड़ लगाते रहे। चुपचाप, बिना किसी को बताए।",
+     "show": "हर दिन पेड़…\nचुपचाप, बिना किसी को बताए"
+    },
+    {
+     "text": "पर एक दिन, जंगल में ऐसे मेहमान आए, जिनकी किसी ने कल्पना भी नहीं की थी…",
+     "show": "एक दिन जंगल में आए\nअनोखे मेहमान…?",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 4
+    }
+   ],
+   "mood": "tense",
+   "image": "aicache/p2s4.jpg"
+  }
+ ]
+}

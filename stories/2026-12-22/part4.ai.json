@@ -1,0 +1,294 @@
+{
+ "title": "जंगल वाला जादव",
+ "file": "Jadav Payeng Forest Man",
+ "part": 4,
+ "parts": 4,
+ "true_story": true,
+ "mood": "happy",
+ "cast": {
+  "JADAVBOY": "Jadav, a thin 16-year-old Assamese village boy with short messy black hair, big dark eyes, wearing a faded light blue vest, brown knee-length shorts and a red-and-white gamosa cloth around his neck, barefoot",
+  "JADAV": "Jadav, a lean Assamese man about 50 years old with shoulder-length black hair tied back, a thin moustache, wearing a light green half-sleeve shirt, a white lungi and a red-and-white gamosa scarf around his neck",
+  "ELDER": "an elderly Assamese village man with white hair and a short white beard, wearing a white kurta and a beige shawl",
+  "BINITA": "Binita, an Assamese woman about 40 years old with her hair in a bun, wearing a maroon and cream mekhela chador",
+  "JITU": "Jitu, an Indian man in his 30s with short black hair and glasses, wearing a grey jacket over a blue shirt, a camera hanging around his neck",
+  "OFFICER": "an Indian forest officer in his 40s with short hair and a moustache, wearing a khaki forest department uniform shirt and trousers"
+ },
+ "moral": "एक पौधा, एक इंसान…\nऔर पूरा जंगल बदल सकता है",
+ "moral_spoken": "एक पौधा, एक इंसान… और पूरा जंगल बदल सकता है।",
+ "scenes": [
+  {
+   "bg": "river",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "leaves",
+    "birds"
+   ],
+   "ai": "inside a very dense forest of bamboo and tall trees on a river island, {OFFICER} looking around in amazement, {JADAV} standing beside him calmly, sunlight beams through the leaves",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 340,
+     "cloth": [
+      170,
+      150,
+      90
+     ],
+     "pose": "raise",
+     "expr": "surprised"
+    },
+    {
+     "kind": "man",
+     "x": 660,
+     "cloth": [
+      110,
+      160,
+      90
+     ],
+     "pose": "stand",
+     "expr": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "अफ़सर हैरान थे। सामने खड़ा था, एक विशाल, घना जंगल।",
+     "show": "अफ़सर हैरान…\nसामने विशाल घना जंगल"
+    },
+    {
+     "text": "असिस्टेंट कंज़र्वेटर गुनिन सैकिया ने कहा, रेत के टापू पर इतना घना जंगल देखकर, हम हैरान रह गए।",
+     "show": "गुनिन सैकिया: \"इतना घना जंगल\nदेखकर हम हैरान रह गए\"",
+     "voice": "man2"
+    },
+    {
+     "text": "और फिर पता चला, ये जंगल किसी सरकार ने नहीं, एक अकेले आदमी ने लगाया था।",
+     "show": "ये जंगल लगाया था…\nएक अकेले आदमी ने!"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.5
+    }
+   ],
+   "mood": "emotional",
+   "image": "aicache/p4s0.jpg"
+  },
+  {
+   "bg": "village",
+   "time": "day",
+   "cam": "still",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "a village gathering near the forest edge, {JADAV} standing in front of tall trees with arms spread protectively, serious and brave expression, daylight",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 540,
+     "cloth": [
+      110,
+      160,
+      90
+     ],
+     "pose": "raise",
+     "expr": "neutral"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "आज लोग इस जंगल को, मोलाई जंगल कहते हैं। करीब तेरह सौ साठ एकड़ में फैला हुआ।",
+     "show": "\"मोलाई जंगल\"…\nकरीब 1360 एकड़"
+    },
+    {
+     "text": "हर साल करीब सौ हाथी यहाँ आते हैं। जब कुछ लोगों ने पेड़ों पर सवाल उठाए, जादव ने साफ़ कहा।",
+     "show": "हर साल करीब 100 हाथी…\nजादव ने साफ़ कहा"
+    },
+    {
+     "text": "पेड़ों को मारने से पहले, तुम्हें मुझे मारना होगा।",
+     "show": "\"पेड़ों को मारने से पहले\nतुम्हें मुझे मारना होगा\"",
+     "who": 0,
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 0.5
+    }
+   ],
+   "mood": "tense",
+   "image": "aicache/p4s1.jpg"
+  },
+  {
+   "bg": "stage",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "confetti"
+   ],
+   "ai": "a university stage at night with warm stage lights, {JADAV} standing at the centre holding a small trophy, an audience clapping, smiling shyly",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 540,
+     "cloth": [
+      110,
+      160,
+      90
+     ],
+     "pose": "hold",
+     "expr": "joy"
+    }
+   ],
+   "props": [
+    {
+     "type": "trophy",
+     "on": 0,
+     "s": 55,
+     "front": true
+    }
+   ],
+   "lines": [
+    {
+     "text": "दो हज़ार बारह। दिल्ली की जे एन यू में, उन्हें नाम मिला, फ़ॉरेस्ट मैन ऑफ़ इंडिया।",
+     "show": "2012, JNU दिल्ली…\n\"फ़ॉरेस्ट मैन ऑफ़ इंडिया\""
+    },
+    {
+     "text": "उन पर बनी फ़िल्म फ़ॉरेस्ट मैन को, कान फ़िल्म फ़ेस्टिवल के एक शोकेस में, सबसे अच्छी डॉक्यूमेंट्री का सम्मान मिला।",
+     "show": "फ़िल्म \"फ़ॉरेस्ट मैन\"…\nकान में बेस्ट डॉक्यूमेंट्री"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "cheer",
+     "at": 0.3
+    }
+   ],
+   "mood": "happy",
+   "image": "aicache/p4s2.jpg"
+  },
+  {
+   "bg": "office",
+   "time": "day",
+   "cam": "left",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "a formal award hall with flags, {JADAV} in his green shirt and gamosa holding a framed certificate with both hands, {BINITA} beside him smiling with tears of joy",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 380,
+     "cloth": [
+      110,
+      160,
+      90
+     ],
+     "pose": "hold",
+     "expr": "joy"
+    },
+    {
+     "kind": "woman",
+     "x": 640,
+     "cloth": [
+      140,
+      40,
+      60
+     ],
+     "pose": "pray",
+     "expr": "joy"
+    }
+   ],
+   "props": [
+    {
+     "type": "frame",
+     "on": 0,
+     "s": 50,
+     "front": true
+    }
+   ],
+   "lines": [
+    {
+     "text": "और दो हज़ार पंद्रह में, भारत सरकार ने उन्हें पद्मश्री से सम्मानित किया।",
+     "show": "2015: पद्मश्री सम्मान",
+     "style": "note"
+    },
+    {
+     "text": "जिस लड़के को लोग पागल कहते थे, आज पूरी दुनिया उसे सलाम करती है।",
+     "show": "जिसे लोग पागल कहते थे…\nआज दुनिया सलाम करती है"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "cheer",
+     "at": 2
+    }
+   ],
+   "mood": "emotional",
+   "image": "aicache/p4s3.jpg"
+  },
+  {
+   "bg": "river",
+   "time": "sunset",
+   "cam": "out",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds",
+    "clouds"
+   ],
+   "ai": "sunset over the Brahmaputra, a huge green forest on the river island, {JADAV} standing at the river edge holding a small sapling, looking at the forest peacefully, birds flying home",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 540,
+     "cloth": [
+      110,
+      160,
+      90
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "plant",
+     "on": 0,
+     "s": 50,
+     "front": true
+    }
+   ],
+   "lines": [
+    {
+     "text": "जादव कहते हैं, उन मरे हुए साँपों के दुख में, मैंने ये जंगल बनाया।",
+     "show": "\"उन साँपों के दुख में\nमैंने ये जंगल बनाया\"",
+     "who": 0
+    },
+    {
+     "text": "बीस छोटे बाँस से शुरू हुआ सफ़र, आज एक पूरा जंगल है। और जादव, आज भी पेड़ लगा रहे हैं।",
+     "show": "20 बाँस से पूरा जंगल…\nआज भी पेड़ लगा रहे हैं"
+    }
+   ],
+   "sfx": [],
+   "mood": "hopeful",
+   "image": "aicache/p4s4.jpg"
+  }
+ ]
+}

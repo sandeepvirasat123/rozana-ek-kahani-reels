@@ -1,0 +1,233 @@
+{
+ "title": "जंगल वाला जादव",
+ "file": "Jadav Payeng Forest Man",
+ "part": 3,
+ "parts": 4,
+ "true_story": true,
+ "mood": "hopeful",
+ "cast": {
+  "JADAVBOY": "Jadav, a thin 16-year-old Assamese village boy with short messy black hair, big dark eyes, wearing a faded light blue vest, brown knee-length shorts and a red-and-white gamosa cloth around his neck, barefoot",
+  "JADAV": "Jadav, a lean Assamese man about 50 years old with shoulder-length black hair tied back, a thin moustache, wearing a light green half-sleeve shirt, a white lungi and a red-and-white gamosa scarf around his neck",
+  "ELDER": "an elderly Assamese village man with white hair and a short white beard, wearing a white kurta and a beige shawl",
+  "BINITA": "Binita, an Assamese woman about 40 years old with her hair in a bun, wearing a maroon and cream mekhela chador",
+  "JITU": "Jitu, an Indian man in his 30s with short black hair and glasses, wearing a grey jacket over a blue shirt, a camera hanging around his neck",
+  "OFFICER": "an Indian forest officer in his 40s with short hair and a moustache, wearing a khaki forest department uniform shirt and trousers"
+ },
+ "scenes": [
+  {
+   "bg": "village",
+   "time": "morning",
+   "cam": "left",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds"
+   ],
+   "ai": "morning outside a simple bamboo house near a forest, {BINITA} carrying a steel milk can and {JADAV} beside her with two cows, a happy rural family moment, soft sunlight",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 360,
+     "cloth": [
+      110,
+      160,
+      90
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    },
+    {
+     "kind": "woman",
+     "x": 620,
+     "cloth": [
+      140,
+      40,
+      60
+     ],
+     "pose": "stand",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "pot",
+     "on": 1,
+     "s": 45,
+     "front": true
+    }
+   ],
+   "lines": [
+    {
+     "text": "जादव का घर चलता था गाय-भैंसों का दूध बेचकर। पत्नी बिनीता और तीन बच्चे, यही उनका परिवार था।",
+     "show": "दूध बेचकर घर चलता…\nपत्नी बिनीता और तीन बच्चे"
+    },
+    {
+     "text": "पर दिल हमेशा उसी टापू पर रहता, अपने जंगल के पास।",
+     "show": "पर दिल हमेशा\nअपने जंगल के पास"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell",
+     "at": 0.4
+    }
+   ],
+   "mood": "happy",
+   "image": "aicache/p3s0.jpg"
+  },
+  {
+   "bg": "river",
+   "time": "day",
+   "cam": "right",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds",
+    "leaves"
+   ],
+   "ai": "a dense green forest on a river island, a few deer grazing, many birds and vultures in the trees, {JADAV} standing among the trees looking up happily, sunlight through leaves",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 540,
+     "cloth": [
+      110,
+      160,
+      90
+     ],
+     "pose": "wave",
+     "expr": "joy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "धीरे-धीरे पेड़ों से घना जंगल बन गया। हिरण आए, बंदर आए, ढेरों पक्षी आए, गिद्ध भी।",
+     "show": "घना जंगल…\nहिरण, बंदर, ढेरों पक्षी"
+    },
+    {
+     "text": "फिर गैंडे और बाघ भी, इस जंगल को अपना घर बनाने लगे।",
+     "show": "फिर गैंडे और बाघ भी…"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 2
+    }
+   ],
+   "mood": "hopeful",
+   "image": "aicache/p3s1.jpg"
+  },
+  {
+   "bg": "river",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds"
+   ],
+   "ai": "morning on the Brahmaputra, {JITU} sitting in a small wooden boat holding up his camera, looking very surprised at a thick dark green forest on a river island, misty light",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 540,
+     "cloth": [
+      110,
+      110,
+      120
+     ],
+     "pose": "point",
+     "expr": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "phone",
+     "on": 0,
+     "s": 40,
+     "front": true
+    }
+   ],
+   "lines": [
+    {
+     "text": "दो हज़ार सात। फ़ोटोग्राफ़र और पत्रकार जीतू कलिता, नाव से पक्षियों की तस्वीरें खींच रहे थे।",
+     "show": "2007: जीतू कलिता\nनाव से पक्षियों की तस्वीरें"
+    },
+    {
+     "text": "नदी के बीच इतना घना जंगल देखकर, वो हैरान रह गए। ये जंगल आया कहाँ से?",
+     "show": "नदी के बीच घना जंगल…\nये आया कहाँ से?"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "snap",
+     "at": 1
+    }
+   ],
+   "image": "aicache/p3s2.jpg"
+  },
+  {
+   "bg": "village",
+   "time": "night",
+   "cam": "shake",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "night in a village at the river bank, a herd of wild elephants seen in the dark fields in the distance, {OFFICER} holding a torch and looking towards the forest, worried, moonlight",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 540,
+     "cloth": [
+      170,
+      150,
+      90
+     ],
+     "pose": "point",
+     "expr": "surprised"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "दो हज़ार आठ। जंगली हाथियों का एक बड़ा झुंड, आसपास के गाँवों में नुकसान करके कहीं ग़ायब हो गया।",
+     "show": "2008: जंगली हाथियों का झुंड\nनुकसान करके ग़ायब"
+    },
+    {
+     "text": "वन विभाग के अफ़सर, हाथियों के पैरों के निशान ढूँढते हुए, नदी के उस टापू तक पहुँच गए।",
+     "show": "वन विभाग के अफ़सर\nनिशान ढूँढते टापू तक पहुँचे"
+    },
+    {
+     "text": "घने पेड़ों के बीच, उन्हें क्या मिलने वाला था?",
+     "show": "घने पेड़ों के बीच\nक्या मिलने वाला था…?",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 3
+    }
+   ],
+   "mood": "tense",
+   "lights": [
+    [
+     540,
+     1100,
+     300
+    ]
+   ],
+   "image": "aicache/p3s3.jpg"
+  }
+ ]
+}
