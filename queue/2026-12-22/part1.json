@@ -1,0 +1,267 @@
+{
+ "title": "जंगल वाला जादव",
+ "file": "Jadav Payeng Forest Man",
+ "part": 1,
+ "parts": 4,
+ "true_story": true,
+ "mood": "hopeful",
+ "cast": {
+  "JADAVBOY": "Jadav, a thin 16-year-old Assamese village boy with short messy black hair, big dark eyes, wearing a faded light blue vest, brown knee-length shorts and a red-and-white gamosa cloth around his neck, barefoot",
+  "JADAV": "Jadav, a lean Assamese man about 50 years old with shoulder-length black hair tied back, a thin moustache, wearing a light green half-sleeve shirt, a white lungi and a red-and-white gamosa scarf around his neck",
+  "ELDER": "an elderly Assamese village man with white hair and a short white beard, wearing a white kurta and a beige shawl",
+  "BINITA": "Binita, an Assamese woman about 40 years old with her hair in a bun, wearing a maroon and cream mekhela chador",
+  "JITU": "Jitu, an Indian man in his 30s with short black hair and glasses, wearing a grey jacket over a blue shirt, a camera hanging around his neck",
+  "OFFICER": "an Indian forest officer in his 40s with short hair and a moustache, wearing a khaki forest department uniform shirt and trousers"
+ },
+ "scenes": [
+  {
+   "bg": "river",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "clouds",
+    "birds"
+   ],
+   "ai": "morning on the wide Brahmaputra river in Assam, a long empty grey sandbar island with no trees, a small village with bamboo huts on the far bank, {JADAVBOY} standing alone on the sand looking at the water, soft misty light",
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 540,
+     "cloth": [
+      120,
+      170,
+      220
+     ],
+     "pose": "stand",
+     "expr": "neutral"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "असम की महानदी ब्रह्मपुत्र। जोरहाट के पास, नदी के बीच रेत का एक लंबा, सूना टापू।",
+     "show": "असम, ब्रह्मपुत्र नदी…\nबीच में रेत का सूना टापू"
+    },
+    {
+     "text": "ये कहानी है जादव पायेंग की। प्यार से लोग उन्हें मोलाई बुलाते हैं।",
+     "show": "ये कहानी है जादव पायेंग की…\nप्यार का नाम: मोलाई"
+    },
+    {
+     "text": "जादव, असम की मिसिंग जनजाति के एक ग़रीब परिवार से थे।",
+     "show": "मिसिंग जनजाति…\nएक ग़रीब परिवार"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.5
+    }
+   ],
+   "mood": "hopeful"
+  },
+  {
+   "bg": "river",
+   "time": "day",
+   "cam": "shake",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "rain"
+   ],
+   "ai": "a flooded Brahmaputra river under a dark rainy sky, muddy water rushing over a sandbar, {JADAVBOY} on the river bank holding his gamosa over his head, looking worried, heavy rain",
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 600,
+     "cloth": [
+      120,
+      170,
+      220
+     ],
+     "pose": "think",
+     "expr": "surprised"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "साल उन्नीस सौ उन्यासी। ब्रह्मपुत्र में भयंकर बाढ़ आई। पानी अपने साथ सब कुछ बहा ले गया।",
+     "show": "साल 1979…\nब्रह्मपुत्र में भयंकर बाढ़"
+    },
+    {
+     "text": "बाढ़ के बाद आई तेज़ गर्मी। और जादव तब करीब सोलह साल के थे।",
+     "show": "बाढ़ के बाद तेज़ गर्मी…\nजादव तब करीब 16 साल के"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "thunder",
+     "at": 0.3
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "bg": "river",
+   "time": "day",
+   "cam": "still",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "harsh midday sun on a bare hot sandbar with no shade at all, a few small lifeless snakes lying on the cracked sand in the distance, {JADAVBOY} kneeling on the sand with tears in his eyes, sad and quiet",
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 540,
+     "cloth": [
+      120,
+      170,
+      220
+     ],
+     "pose": "pray",
+     "expr": "cry"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "एक दिन जादव उस टापू पर पहुँचे। वहाँ का नज़ारा देखकर, उनका दिल बैठ गया।",
+     "show": "एक दिन टापू पर पहुँचे…\nदिल बैठ गया",
+     "pre": 0.3
+    },
+    {
+     "text": "बाढ़ में बहकर आए बहुत से साँप, तपती रेत पर दम तोड़ चुके थे। वहाँ एक भी पेड़ नहीं था, ज़रा सी छाँव भी नहीं।",
+     "show": "तपती रेत पर साँप…\nएक भी पेड़ नहीं, कोई छाँव नहीं"
+    },
+    {
+     "text": "जादव बहुत रोए। उन्होंने सोचा, अगर पेड़ न रहे, तो एक दिन इंसान का भी यही हाल होगा।",
+     "show": "अगर पेड़ न रहे…\nतो इंसान का क्या होगा?"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 1
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "bg": "village",
+   "time": "sunset",
+   "cam": "left",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds"
+   ],
+   "ai": "sunset in an Assamese village with bamboo stilt houses and banana trees, {ELDER} sitting on a wooden bench and pointing towards a clump of bamboo, {JADAVBOY} standing in front of him listening eagerly, golden light",
+   "chars": [
+    {
+     "kind": "oldman",
+     "x": 340,
+     "cloth": [
+      230,
+      225,
+      210
+     ],
+     "pose": "point",
+     "expr": "neutral"
+    },
+    {
+     "kind": "boy",
+     "x": 640,
+     "cloth": [
+      120,
+      170,
+      220
+     ],
+     "pose": "think",
+     "expr": "surprised"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "जादव गाँव के बुज़ुर्गों के पास गए, और पूछा, क्या उस रेत पर पेड़ उग सकते हैं?",
+     "show": "बुज़ुर्गों से पूछा…\nक्या रेत पर पेड़ उगेंगे?"
+    },
+    {
+     "text": "जवाब मिला, वहाँ कुछ नहीं उगेगा। चाहो तो बाँस लगाकर देख लो।",
+     "show": "\"वहाँ कुछ नहीं उगेगा…\nबाँस लगाकर देख लो\""
+    },
+    {
+     "text": "कोई साथ देने को तैयार नहीं था।",
+     "show": "कोई साथ नहीं…"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell",
+     "at": 0.4
+    }
+   ],
+   "mood": "emotional"
+  },
+  {
+   "bg": "river",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "evening on the empty sandbar, {JADAVBOY} carrying a bundle of about twenty small green bamboo saplings in his arms, looking at the endless sand with determination, orange sky reflected in the river",
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 540,
+     "cloth": [
+      120,
+      170,
+      220
+     ],
+     "pose": "hold",
+     "expr": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "plant",
+     "on": 0,
+     "s": 60,
+     "front": true
+    }
+   ],
+   "lines": [
+    {
+     "text": "तो जादव ने ठान लिया। वो अकेले ही, बाँस के बीस छोटे पौधे लेकर टापू पर पहुँच गए।",
+     "show": "अकेले ही…\nबाँस के 20 छोटे पौधे"
+    },
+    {
+     "text": "पर क्या इस तपती, बंजर रेत में, ये नन्हे पौधे ज़िंदा बच पाएँगे?",
+     "show": "क्या बंजर रेत में ये पौधे\nज़िंदा बच पाएँगे…?",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 3
+    }
+   ],
+   "mood": "tense"
+  }
+ ]
+}
