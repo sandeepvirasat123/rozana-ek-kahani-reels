@@ -308,7 +308,7 @@ def main(path,outdir):
             who=L.get('who'); vk=L.get('voice') or (sc['chars'][who]['kind'] if who is not None else 'narrator')
             v,sp=VOICES.get(vk,VOICES['narrator']); pre=L.get('pre',1.4 if (si==0 and li==0) else 0.4); t+=pre
             a,_=kk.create(L['text'],voice=v,speed=L.get('speed',sp),lang='hi'); d=len(a)/24000
-            voice.append((ta+t,a)); st=L.get('style','sub'); y=L.get('y',720 if st=='note' else 330)
+            voice.append((ta+t,a)); st=L.get('style','sub'); y=L.get('y',(1450 if sc.get('image') else 720) if st=='note' else 330)
             if L.get('show',L['text']): texts.append([max(0,t-0.15),t+d+0.4,L.get('show',L['text']),st,y])
             if who is not None:
                 hop=24000//FPS; env=np.array([np.abs(a[j:j+hop]).mean() for j in range(0,len(a),hop)]); env=np.clip(env/(env.max()+1e-6)*1.4,0,1); env[env<0.12]=0
@@ -327,8 +327,9 @@ def main(path,outdir):
         elif texts: texts[-1][1]=min(dur,max(texts[-1][1],dur-0.3))
         if si==0:
             te=min([dur,4.2]+[x[0]-0.05 for x in texts if x[3]=='note'])
-            texts+=[[0.0,te,title,'title',560],[0.0,te,f'भाग {part} / {parts}','part',690]]
-            if S.get('true_story'): texts.append([0.0,te,'सच्ची घटना पर आधारित','tag',780])
+            ty=1430 if sc.get('image') else 560
+            texts+=[[0.0,te,title,'title',ty],[0.0,te,f'भाग {part} / {parts}','part',ty+130]]
+            if S.get('true_story'): texts.append([0.0,te,'सच्ची घटना पर आधारित','tag',ty+220])
         if not sc.get('end'): texts.append([0,dur,f'भाग {part}/{parts}','badge',170])
         regions.append((ta,ta+dur,sc.get('mood',S.get('mood','hopeful'))))
         events+=[(e['type'],ta+e.get('at',0)) for e in sc.get('sfx',[])]

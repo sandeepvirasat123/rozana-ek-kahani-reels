@@ -7,7 +7,7 @@ ACC=os.environ.get('CF_ACCOUNT_ID'); TOK=os.environ.get('CF_API_TOKEN')
 MODEL=os.environ.get('CF_MODEL') or '@cf/black-forest-labs/flux-2-klein-4b'
 STYLE=('3D animated feature film still in the style of Pixar and Disney, cute stylised characters with big expressive eyes and '
        'smooth skin, all characters fully clothed in modest traditional Indian clothes, soft cinematic lighting, rich colours, '
-       'detailed background, shallow depth of field, vertical 9:16 frame, characters in the middle and lower half, no text, no watermark')
+       'detailed background, shallow depth of field, vertical 9:16 frame, characters in the middle of the frame, show only the characters described and no extra people, no text, no watermark')
 W_,H_=864,1536
 def run(prompt,seed,refs=()):
     url=f'https://api.cloudflare.com/client/v4/accounts/{ACC}/ai/run/{MODEL}'
