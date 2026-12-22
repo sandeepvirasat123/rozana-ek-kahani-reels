@@ -1,0 +1,323 @@
+{
+ "title": "मिट्टी के रंगीन दीये",
+ "file": "Mitti Ke Rangeen Diye",
+ "part": 4,
+ "parts": 4,
+ "true_story": false,
+ "mood": "happy",
+ "cast": {
+  "GOLU": "Golu, a 12-year-old Indian village boy with short black hair, big brown eyes and a cheerful face, wearing an orange half-sleeve t-shirt and khaki shorts, small clay smudges on his hands",
+  "MEENA": "Meena, a 10-year-old Indian village girl with two black braids tied with red ribbons, wearing a pink frock with white dots",
+  "SHYAM": "Shyam, an Indian village potter about 40 years old, thin, with short black hair and a thick moustache, wearing a brown kurta and a white dhoti",
+  "DADAJI": "Dadaji, an Indian village potter about 70 years old with white hair, a white moustache and round glasses, wearing a white kurta and white dhoti with a grey shawl",
+  "SARLA": "Sarla, an Indian village woman about 35 years old with her hair in a bun and a small red bindi, wearing a green cotton saree with a yellow border",
+  "SHARMA": "Sharma ji, a plump Indian shopkeeper about 50 years old with grey side-parted hair and glasses, wearing a sky blue shirt and dark grey trousers"
+ },
+ "moral": "अपने हुनर को मत छोड़ो…\nबस उसे नया रंग दो",
+ "moral_spoken": "अपने हुनर को मत छोड़ो… बस उसे नया रंग दो।",
+ "scenes": [
+  {
+   "bg": "station",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "a small railway station platform in the morning, {GOLU} running up breathless holding a paper order slip, {SHYAM} with a cloth bag turning around surprised, train waiting behind",
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 360,
+     "cloth": [
+      235,
+      140,
+      40
+     ],
+     "pose": "raise",
+     "expr": "joy"
+    },
+    {
+     "kind": "man",
+     "x": 660,
+     "cloth": [
+      150,
+      100,
+      60
+     ],
+     "pose": "hold",
+     "expr": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "on": 0,
+     "s": 40
+    }
+   ],
+   "lines": [
+    {
+     "text": "पापा! रुको! हमें पाँच हज़ार दीयों का ऑर्डर मिला है!",
+     "show": "\"पापा! रुको!\n5000 दीयों का ऑर्डर!\"",
+     "who": 0
+    },
+    {
+     "text": "पापा ने काग़ज़ देखा। शर्मा जी के दस्तख़त थे, और पाँच हज़ार रुपये एडवांस।",
+     "show": "शर्मा जी के दस्तख़त…\nरु. 5000 एडवांस",
+     "style": "note"
+    },
+    {
+     "text": "ट्रेन चली गई। पर पापा, गोलू के साथ घर लौट आए।",
+     "show": "ट्रेन चली गई…\nपापा घर लौट आए",
+     "pre": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "type": "horn",
+     "at": 0.5
+    }
+   ],
+   "mood": "emotional"
+  },
+  {
+   "bg": "village",
+   "time": "day",
+   "cam": "left",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "clouds",
+    "birds"
+   ],
+   "ai": "a busy potters' village courtyard during the day, {SHYAM} working fast at the potter's wheel, {DADAJI} teaching a group of village potters how to paint patterns on diyas, hundreds of diyas drying in long rows, everyone working together",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 300,
+     "cloth": [
+      150,
+      100,
+      60
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    },
+    {
+     "kind": "oldman",
+     "x": 560,
+     "cloth": [
+      235,
+      230,
+      215
+     ],
+     "pose": "point",
+     "expr": "happy"
+    },
+    {
+     "kind": "woman",
+     "x": 800,
+     "cloth": [
+      60,
+      150,
+      90
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "pot",
+     "x": 150,
+     "y": 1740,
+     "s": 60
+    }
+   ],
+   "lines": [
+    {
+     "text": "पापा ने पूरे मोहल्ले के कुम्हारों को बुलाया। सबके चाक एक साथ घूमने लगे।",
+     "show": "पूरे मोहल्ले के कुम्हार…\nसबके चाक घूमने लगे"
+    },
+    {
+     "text": "दादाजी सबको, पुराने ज़माने के चित्र बनाना सिखाते। माँ और औरतें रंग भरतीं।",
+     "show": "दादाजी चित्र सिखाते…\nमाँ रंग भरतीं"
+    },
+    {
+     "text": "चलो, सात दिन हैं, और हम सब साथ हैं!",
+     "show": "\"सात दिन हैं…\nऔर हम सब साथ हैं!\"",
+     "who": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "town",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "confetti"
+   ],
+   "ai": "evening in front of a big gift shop in a small town decorated for Diwali, {SHARMA} opening boxes full of colourful painted clay diyas and smiling, {GOLU} and {SHYAM} standing proudly beside a loaded handcart",
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 300,
+     "cloth": [
+      235,
+      140,
+      40
+     ],
+     "pose": "wave",
+     "expr": "joy"
+    },
+    {
+     "kind": "man",
+     "x": 540,
+     "cloth": [
+      150,
+      100,
+      60
+     ],
+     "pose": "stand",
+     "expr": "happy"
+    },
+    {
+     "kind": "man",
+     "x": 790,
+     "cloth": [
+      60,
+      110,
+      190
+     ],
+     "pose": "raise",
+     "expr": "joy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "सातवें दिन, पाँच हज़ार रंगीन दीये, शर्मा जी की दुकान पर पहुँच गए।",
+     "show": "सातवें दिन…\n5000 दीये पहुँच गए!"
+    },
+    {
+     "text": "वाह! ये तो सबसे सुंदर दीये हैं! अगले साल, दस हज़ार चाहिए!",
+     "show": "\"अगले साल…\n10,000 चाहिए!\"",
+     "who": 2,
+     "voice": "man2"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "cheer",
+     "at": 2
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "bg": "village",
+   "time": "night",
+   "cam": "out",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "sparkles",
+    "fireflies"
+   ],
+   "ai": "Diwali night in the potters' village, hundreds of glowing painted clay diyas lighting every doorstep, {DADAJI}, {SHYAM}, {SARLA}, {GOLU} and {MEENA} standing together in front of their mud house, all smiling, fireworks in the night sky",
+   "chars": [
+    {
+     "kind": "oldman",
+     "x": 200,
+     "cloth": [
+      235,
+      230,
+      215
+     ],
+     "pose": "stand",
+     "expr": "happy"
+    },
+    {
+     "kind": "man",
+     "x": 420,
+     "cloth": [
+      150,
+      100,
+      60
+     ],
+     "pose": "stand",
+     "expr": "joy"
+    },
+    {
+     "kind": "girl",
+     "x": 660,
+     "cloth": [
+      230,
+      100,
+      150
+     ],
+     "pose": "wave",
+     "expr": "joy"
+    },
+    {
+     "kind": "boy",
+     "x": 880,
+     "cloth": [
+      235,
+      140,
+      40
+     ],
+     "pose": "raise",
+     "expr": "joy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "उस दिवाली, कुम्हारों के गाँव में, हर घर रोशन था।",
+     "show": "उस दिवाली…\nहर घर रोशन"
+    },
+    {
+     "text": "पापा ने गोलू को गले लगाया। तूने सिर्फ़ दीये नहीं, हमारा घर रोशन कर दिया बेटा।",
+     "show": "\"तूने हमारा घर\nरोशन कर दिया बेटा\"",
+     "who": 1
+    },
+    {
+     "text": "दादाजी बोले, मिट्टी वही थी, बस उसमें नई सोच का रंग भर दिया।",
+     "show": "\"मिट्टी वही…\nबस नई सोच का रंग\"",
+     "who": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "cheer",
+     "at": 1.5
+    }
+   ],
+   "mood": "emotional",
+   "lights": [
+    [
+     540,
+     1600,
+     380
+    ]
+   ]
+  }
+ ]
+}

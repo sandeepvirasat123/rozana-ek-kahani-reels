@@ -1,0 +1,337 @@
+{
+ "title": "मिट्टी के रंगीन दीये",
+ "file": "Mitti Ke Rangeen Diye",
+ "part": 1,
+ "parts": 4,
+ "true_story": false,
+ "mood": "hopeful",
+ "cast": {
+  "GOLU": "Golu, a 12-year-old Indian village boy with short black hair, big brown eyes and a cheerful face, wearing an orange half-sleeve t-shirt and khaki shorts, small clay smudges on his hands",
+  "MEENA": "Meena, a 10-year-old Indian village girl with two black braids tied with red ribbons, wearing a pink frock with white dots",
+  "SHYAM": "Shyam, an Indian village potter about 40 years old, thin, with short black hair and a thick moustache, wearing a brown kurta and a white dhoti",
+  "DADAJI": "Dadaji, an Indian village potter about 70 years old with white hair, a white moustache and round glasses, wearing a white kurta and white dhoti with a grey shawl",
+  "SARLA": "Sarla, an Indian village woman about 35 years old with her hair in a bun and a small red bindi, wearing a green cotton saree with a yellow border",
+  "SHARMA": "Sharma ji, a plump Indian shopkeeper about 50 years old with grey side-parted hair and glasses, wearing a sky blue shirt and dark grey trousers"
+ },
+ "scenes": [
+  {
+   "bg": "village",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds",
+    "motes"
+   ],
+   "ai": "early morning in a small potters' village in Uttar Pradesh, mud houses, a round potter's wheel spinning in a courtyard, {DADAJI} sitting at the wheel shaping a small clay lamp, {GOLU} squatting beside him watching happily, hundreds of drying clay diyas in rows on the ground, soft golden mist",
+   "chars": [
+    {
+     "kind": "oldman",
+     "x": 380,
+     "cloth": [
+      235,
+      230,
+      215
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    },
+    {
+     "kind": "boy",
+     "x": 650,
+     "cloth": [
+      235,
+      140,
+      40
+     ],
+     "pose": "think",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "pot",
+     "x": 200,
+     "y": 1740,
+     "s": 70
+    }
+   ],
+   "lines": [
+    {
+     "text": "उत्तर प्रदेश का एक छोटा सा गाँव। यहाँ कुम्हारों का एक परिवार रहता था।",
+     "show": "उत्तर प्रदेश का छोटा सा गाँव…\nकुम्हारों का एक परिवार"
+    },
+    {
+     "text": "दादाजी का चाक सुबह से घूमने लगता। और बारह साल का गोलू, घंटों बैठकर देखता रहता।",
+     "show": "दादाजी का चाक…\nऔर 12 साल का गोलू"
+    },
+    {
+     "text": "दादाजी, आपके हाथ में तो जादू है!",
+     "show": "\"दादाजी, आपके हाथ में\nतो जादू है!\"",
+     "who": 1
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "town",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "a busy small-town market three weeks before Diwali, shops full of bright Chinese electric light strings, {SHYAM} sitting at a simple wooden stall piled with plain brown clay diyas, nobody stopping at his stall, his face worried, daytime",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 560,
+     "cloth": [
+      150,
+      100,
+      60
+     ],
+     "pose": "think",
+     "expr": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "stall",
+     "x": 560,
+     "s": 110,
+     "front": true
+    }
+   ],
+   "lines": [
+    {
+     "text": "दिवाली में बस तीन हफ़्ते बचे थे। पापा, यानी श्याम, बाज़ार में दीये बेचने बैठे।",
+     "show": "दिवाली में 3 हफ़्ते बाकी…\nपापा बाज़ार में"
+    },
+    {
+     "text": "पर लोग बिजली की चमचमाती लड़ियाँ खरीद रहे थे। सादे दीयों की तरफ़ कोई देखता भी नहीं।",
+     "show": "सब बिजली की लड़ियाँ ले रहे…\nदीयों को कोई नहीं देखता"
+    },
+    {
+     "text": "शाम तक, सिर्फ़ चालीस रुपये की बिक्री हुई।",
+     "show": "पूरे दिन की बिक्री…\nसिर्फ़ रु. 40",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [],
+   "mood": "sad"
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "night inside a small mud house lit by one oil lamp, {SHYAM} sitting on a cot with his head down, {SARLA} standing beside him with a worried face, a cloth bag half packed on the floor",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "cloth": [
+      60,
+      150,
+      90
+     ],
+     "pose": "stand",
+     "expr": "sad"
+    },
+    {
+     "kind": "man",
+     "x": 660,
+     "cloth": [
+      150,
+      100,
+      60
+     ],
+     "pose": "facepalm",
+     "expr": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "lantern",
+     "x": 160,
+     "y": 1500,
+     "s": 55
+    },
+    {
+     "type": "bag",
+     "x": 860,
+     "y": 1720,
+     "s": 60
+    }
+   ],
+   "lines": [
+    {
+     "text": "रात को पापा ने चुपचाप कहा, अब इस काम में कुछ नहीं बचा।",
+     "show": "\"अब इस काम में\nकुछ नहीं बचा…\""
+    },
+    {
+     "text": "दिवाली के बाद मैं सूरत चला जाऊँगा। फ़ैक्ट्री में मज़दूरी करूँगा।",
+     "show": "\"दिवाली के बाद सूरत जाऊँगा…\nफ़ैक्ट्री में मज़दूरी\"",
+     "who": 1
+    },
+    {
+     "text": "पर हमारा चाक? दादाजी की कला?",
+     "show": "\"पर हमारा चाक…?\"",
+     "who": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "door",
+     "at": 0.3
+    }
+   ],
+   "mood": "emotional",
+   "lights": [
+    [
+     160,
+     1450,
+     300
+    ]
+   ]
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "cam": "still",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "stars"
+   ],
+   "ai": "the same night, {GOLU} lying awake on a mat near the door, listening sadly, his little sister {MEENA} asleep beside him with a colour box and a drawing book next to her, moonlight from the window",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 380,
+     "cloth": [
+      230,
+      100,
+      150
+     ],
+     "pose": "stand",
+     "expr": "closed"
+    },
+    {
+     "kind": "boy",
+     "x": 640,
+     "cloth": [
+      235,
+      140,
+      40
+     ],
+     "pose": "think",
+     "expr": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "book",
+     "x": 250,
+     "y": 1720,
+     "s": 50
+    }
+   ],
+   "lines": [
+    {
+     "text": "दरवाज़े के पीछे, गोलू सब सुन रहा था। उसकी आँखों में आँसू थे।",
+     "show": "गोलू सब सुन रहा था…"
+    },
+    {
+     "text": "तभी उसकी नज़र छोटी बहन मीना के रंगों के डिब्बे पर पड़ी।",
+     "show": "तभी नज़र पड़ी…\nमीना के रंगों के डिब्बे पर"
+    },
+    {
+     "text": "गोलू के मन में एक आइडिया आया।",
+     "show": "एक आइडिया…!",
+     "pre": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 2
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "bg": "village",
+   "time": "morning",
+   "cam": "right",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "clouds"
+   ],
+   "ai": "early dawn, {GOLU} running excitedly across the courtyard towards {DADAJI} at the potter's wheel, holding a small colour box in his hand, rows of plain clay diyas on the ground, pink sky",
+   "chars": [
+    {
+     "kind": "oldman",
+     "x": 360,
+     "cloth": [
+      235,
+      230,
+      215
+     ],
+     "pose": "stand",
+     "expr": "surprised"
+    },
+    {
+     "kind": "boy",
+     "x": 660,
+     "cloth": [
+      235,
+      140,
+      40
+     ],
+     "pose": "raise",
+     "expr": "joy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "सुबह होते ही गोलू दादाजी के पास दौड़ा। दादाजी, मेरे पास एक तरकीब है!",
+     "show": "\"दादाजी, मेरे पास\nएक तरकीब है!\"",
+     "who": 1
+    },
+    {
+     "text": "पर क्या एक बच्चे की छोटी सी तरकीब, पूरे परिवार की किस्मत बदल पाएगी?",
+     "show": "क्या एक बच्चे की तरकीब…\nकिस्मत बदल पाएगी?",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.4
+    }
+   ],
+   "mood": "hopeful"
+  }
+ ]
+}

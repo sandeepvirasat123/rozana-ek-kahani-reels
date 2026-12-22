@@ -1,0 +1,351 @@
+{
+ "title": "मिट्टी के रंगीन दीये",
+ "file": "Mitti Ke Rangeen Diye",
+ "part": 3,
+ "parts": 4,
+ "true_story": false,
+ "mood": "hopeful",
+ "cast": {
+  "GOLU": "Golu, a 12-year-old Indian village boy with short black hair, big brown eyes and a cheerful face, wearing an orange half-sleeve t-shirt and khaki shorts, small clay smudges on his hands",
+  "MEENA": "Meena, a 10-year-old Indian village girl with two black braids tied with red ribbons, wearing a pink frock with white dots",
+  "SHYAM": "Shyam, an Indian village potter about 40 years old, thin, with short black hair and a thick moustache, wearing a brown kurta and a white dhoti",
+  "DADAJI": "Dadaji, an Indian village potter about 70 years old with white hair, a white moustache and round glasses, wearing a white kurta and white dhoti with a grey shawl",
+  "SARLA": "Sarla, an Indian village woman about 35 years old with her hair in a bun and a small red bindi, wearing a green cotton saree with a yellow border",
+  "SHARMA": "Sharma ji, a plump Indian shopkeeper about 50 years old with grey side-parted hair and glasses, wearing a sky blue shirt and dark grey trousers"
+ },
+ "scenes": [
+  {
+   "bg": "street",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "morning on a village road, {GOLU} kneeling on the ground opening a fallen cardboard box, some colourful clay diyas broken, many still whole, {MEENA} kneeling beside him holding a whole painted diya and smiling through tears",
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 400,
+     "cloth": [
+      235,
+      140,
+      40
+     ],
+     "pose": "hold",
+     "expr": "sad"
+    },
+    {
+     "kind": "girl",
+     "x": 680,
+     "cloth": [
+      230,
+      100,
+      150
+     ],
+     "pose": "hold",
+     "expr": "joy"
+    }
+   ],
+   "props": [
+    {
+     "type": "pot",
+     "on": 1,
+     "s": 40
+    }
+   ],
+   "lines": [
+    {
+     "text": "गोलू ने काँपते हाथों से डिब्बा खोला। आधे दीये टूट चुके थे।",
+     "show": "आधे दीये टूट चुके थे…"
+    },
+    {
+     "text": "भैया, देखो! ये वाले तो बच गए!",
+     "show": "\"भैया, देखो!\nये वाले बच गए!\"",
+     "who": 1
+    },
+    {
+     "text": "ढाई सौ दीये सही-सलामत थे। गोलू ने आँसू पोंछे, और आगे बढ़ा।",
+     "show": "250 दीये सही-सलामत…\nगोलू आगे बढ़ा"
+    }
+   ],
+   "sfx": [],
+   "mood": "emotional"
+  },
+  {
+   "bg": "school",
+   "time": "day",
+   "cam": "still",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "kites"
+   ],
+   "ai": "a school Diwali fair with colourful paper buntings, {GOLU} and {MEENA} standing behind a small table with neatly arranged painted diyas, no customers yet, children crowding at a nearby balloon stall, the two siblings waiting nervously",
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 420,
+     "cloth": [
+      235,
+      140,
+      40
+     ],
+     "pose": "stand",
+     "expr": "neutral",
+     "y": 1720
+    },
+    {
+     "kind": "girl",
+     "x": 650,
+     "cloth": [
+      230,
+      100,
+      150
+     ],
+     "pose": "think",
+     "expr": "sad",
+     "y": 1720
+    }
+   ],
+   "props": [
+    {
+     "type": "stall",
+     "x": 540,
+     "s": 110,
+     "front": true
+    }
+   ],
+   "lines": [
+    {
+     "text": "मेले में सब बच्चे, गुब्बारे और चाट के पीछे भाग रहे थे।",
+     "show": "सब गुब्बारे और चाट की ओर…"
+    },
+    {
+     "text": "एक घंटा बीत गया। एक भी दीया नहीं बिका।",
+     "show": "1 घंटा… 1 भी दीया नहीं बिका",
+     "pre": 0.3
+    }
+   ],
+   "sfx": [],
+   "mood": "sad"
+  },
+  {
+   "bg": "school",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "sparkles"
+   ],
+   "ai": "evening at the school fair, the diya stall now glowing, {GOLU} has lit a long row of painted clay diyas on the table, their warm flames shining on the bright colours, a big crowd of happy parents and children gathering around, {MEENA} handing diyas to people",
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 400,
+     "cloth": [
+      235,
+      140,
+      40
+     ],
+     "pose": "point",
+     "expr": "joy",
+     "y": 1720
+    },
+    {
+     "kind": "girl",
+     "x": 660,
+     "cloth": [
+      230,
+      100,
+      150
+     ],
+     "pose": "hold",
+     "expr": "happy",
+     "y": 1720
+    }
+   ],
+   "props": [
+    {
+     "type": "stall",
+     "x": 540,
+     "s": 110,
+     "front": true
+    }
+   ],
+   "lines": [
+    {
+     "text": "तभी गोलू को सूझा। उसने दस दीयों में तेल डाला, और जला दिए।",
+     "show": "गोलू ने 10 दीये जला दिए…"
+    },
+    {
+     "text": "शाम के अँधेरे में, रंगीन दीये ऐसे चमके, कि पूरा मेला वहीं खिंच आया।",
+     "show": "रंगीन दीये चमके…\nपूरा मेला खिंच आया!"
+    },
+    {
+     "text": "एक घंटे में, सारे दीये बिक गए!",
+     "show": "1 घंटे में…\nसारे दीये बिक गए!",
+     "pre": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "type": "cheer",
+     "at": 1
+    }
+   ],
+   "mood": "happy",
+   "lights": [
+    [
+     540,
+     1450,
+     380
+    ]
+   ]
+  },
+  {
+   "bg": "school",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "stars"
+   ],
+   "ai": "night at the school fair, {SHARMA} in his sky blue shirt bending down and talking to {GOLU} with a big smile, holding a painted diya, {MEENA} watching with wide eyes, warm fairy lights",
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 330,
+     "cloth": [
+      235,
+      140,
+      40
+     ],
+     "pose": "think",
+     "expr": "surprised"
+    },
+    {
+     "kind": "girl",
+     "x": 530,
+     "cloth": [
+      230,
+      100,
+      150
+     ],
+     "pose": "stand",
+     "expr": "surprised"
+    },
+    {
+     "kind": "man",
+     "x": 760,
+     "cloth": [
+      60,
+      110,
+      190
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "pot",
+     "on": 2,
+     "s": 40
+    }
+   ],
+   "lines": [
+    {
+     "text": "तभी शहर की सबसे बड़ी गिफ़्ट की दुकान वाले, शर्मा जी आए।",
+     "show": "शहर की बड़ी गिफ़्ट दुकान…\nशर्मा जी"
+    },
+    {
+     "text": "बेटा, ऐसे दीये मुझे पाँच हज़ार चाहिए। सात दिन में। हर दीये के दस रुपये दूँगा।",
+     "show": "\"5000 दीये… 7 दिन में\nहर दीया रु. 10\"",
+     "who": 2,
+     "voice": "man2"
+    },
+    {
+     "text": "पचास हज़ार रुपये! गोलू की तो साँस ही रुक गई।",
+     "show": "रु. 50,000!",
+     "pre": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell",
+     "at": 0.5
+    }
+   ],
+   "lights": [
+    [
+     540,
+     1100,
+     300
+    ]
+   ]
+  },
+  {
+   "bg": "station",
+   "time": "morning",
+   "cam": "out",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "early morning at a small railway station, {SHYAM} standing on the platform holding a cloth bag and a train ticket, looking back sadly, a train arriving in the distance, cold misty light",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 560,
+     "cloth": [
+      150,
+      100,
+      60
+     ],
+     "pose": "hold",
+     "expr": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "bag",
+     "on": 0,
+     "s": 50
+    }
+   ],
+   "lines": [
+    {
+     "text": "पर सात दिन में, पाँच हज़ार दीये? चार लोगों का परिवार, ये कैसे करेगा?",
+     "show": "7 दिन में 5000 दीये…\nकैसे होगा?"
+    },
+    {
+     "text": "और उसी सुबह, पापा स्टेशन पर खड़े थे। सूरत की ट्रेन आने वाली थी।",
+     "show": "उसी सुबह…\nपापा स्टेशन पर"
+    },
+    {
+     "text": "क्या पापा चले जाएँगे? या गोलू उन्हें रोक पाएगा?",
+     "show": "क्या पापा चले जाएँगे…?",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "horn",
+     "at": 1
+    }
+   ],
+   "mood": "tense"
+  }
+ ]
+}
