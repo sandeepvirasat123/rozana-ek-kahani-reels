@@ -1,2 +1,4 @@
 p1 fb
 p1 ig
+p2 fb
+p2 ig
