@@ -1,0 +1,364 @@
+{
+ "title": "मिट्टी के रंगीन दीये",
+ "file": "Mitti Ke Rangeen Diye",
+ "part": 2,
+ "parts": 4,
+ "true_story": false,
+ "mood": "hopeful",
+ "cast": {
+  "GOLU": "Golu, a 12-year-old Indian village boy with short black hair, big brown eyes and a cheerful face, wearing an orange half-sleeve t-shirt and khaki shorts, small clay smudges on his hands",
+  "MEENA": "Meena, a 10-year-old Indian village girl with two black braids tied with red ribbons, wearing a pink frock with white dots",
+  "SHYAM": "Shyam, an Indian village potter about 40 years old, thin, with short black hair and a thick moustache, wearing a brown kurta and a white dhoti",
+  "DADAJI": "Dadaji, an Indian village potter about 70 years old with white hair, a white moustache and round glasses, wearing a white kurta and white dhoti with a grey shawl",
+  "SARLA": "Sarla, an Indian village woman about 35 years old with her hair in a bun and a small red bindi, wearing a green cotton saree with a yellow border",
+  "SHARMA": "Sharma ji, a plump Indian shopkeeper about 50 years old with grey side-parted hair and glasses, wearing a sky blue shirt and dark grey trousers"
+ },
+ "scenes": [
+  {
+   "bg": "village",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds"
+   ],
+   "ai": "morning in a potter's courtyard, {GOLU} showing a small clay diya painted in bright red and yellow patterns to {DADAJI}, {MEENA} standing next to them with a paint brush, everyone curious, warm sunlight",
+   "chars": [
+    {
+     "kind": "oldman",
+     "x": 300,
+     "cloth": [
+      235,
+      230,
+      215
+     ],
+     "pose": "think",
+     "expr": "surprised"
+    },
+    {
+     "kind": "boy",
+     "x": 540,
+     "cloth": [
+      235,
+      140,
+      40
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    },
+    {
+     "kind": "girl",
+     "x": 770,
+     "cloth": [
+      230,
+      100,
+      150
+     ],
+     "pose": "raise",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "pot",
+     "on": 1,
+     "s": 40
+    }
+   ],
+   "lines": [
+    {
+     "text": "गोलू ने एक दीया उठाया, और मीना के रंगों से उस पर फूल-पत्तियाँ बना दीं।",
+     "show": "रंगों से फूल-पत्तियाँ…"
+    },
+    {
+     "text": "लोगों को चमक चाहिए। तो हम अपने दीयों को ही चमका देंगे!",
+     "show": "\"हम अपने दीयों को ही\nचमका देंगे!\"",
+     "who": 1
+    },
+    {
+     "text": "दादाजी मुस्कुराए। बेटा, हमारे ज़माने में भी दीयों पर चित्र बनते थे।",
+     "show": "\"हमारे ज़माने में भी\nदीयों पर चित्र बनते थे\"",
+     "who": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell",
+     "at": 0.4
+    }
+   ],
+   "image": "aicache/p2s0.jpg"
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "cam": "sway",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "fireflies"
+   ],
+   "ai": "night inside a mud house, exactly three people sitting on the floor around a lantern painting clay diyas with bright colours, {DADAJI} drawing fine patterns, {GOLU} and {MEENA} painting happily, many colourful diyas drying around them",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 300,
+     "cloth": [
+      230,
+      100,
+      150
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    },
+    {
+     "kind": "oldman",
+     "x": 540,
+     "cloth": [
+      235,
+      230,
+      215
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    },
+    {
+     "kind": "boy",
+     "x": 780,
+     "cloth": [
+      235,
+      140,
+      40
+     ],
+     "pose": "hold",
+     "expr": "joy"
+    }
+   ],
+   "props": [
+    {
+     "type": "lantern",
+     "x": 540,
+     "y": 1500,
+     "s": 50
+    }
+   ],
+   "lines": [
+    {
+     "text": "उस रात से काम शुरू हुआ। स्कूल के बाद, दोनों बच्चे और दादाजी, देर रात तक दीये रंगते।",
+     "show": "स्कूल के बाद…\nदेर रात तक दीये रंगना"
+    },
+    {
+     "text": "लाल, पीले, नीले, हरे। हर दीया एक नया चित्र।",
+     "show": "लाल, पीले, नीले, हरे…\nहर दीया नया चित्र"
+    },
+    {
+     "text": "पाँच दिन में, पाँच सौ रंगीन दीये तैयार हो गए।",
+     "show": "5 दिन में…\n500 रंगीन दीये!",
+     "pre": 0.3
+    }
+   ],
+   "sfx": [],
+   "lights": [
+    [
+     540,
+     1450,
+     340
+    ]
+   ],
+   "image": "aicache/p2s1.jpg"
+  },
+  {
+   "bg": "school",
+   "time": "day",
+   "cam": "left",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "clouds",
+    "kites"
+   ],
+   "ai": "a village government school courtyard during the day, {GOLU} standing in front of a kind school principal's office door explaining eagerly, holding a painted diya up, school building with a flag behind",
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 540,
+     "cloth": [
+      235,
+      140,
+      40
+     ],
+     "pose": "raise",
+     "expr": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "गोलू के स्कूल में दिवाली का मेला लगने वाला था। उसने हिम्मत करके एक स्टॉल माँग लिया।",
+     "show": "स्कूल में दिवाली मेला…\nगोलू ने स्टॉल माँगा"
+    },
+    {
+     "text": "प्रिंसिपल मैडम ने हाँ कर दी! गोलू खुशी से उछल पड़ा।",
+     "show": "प्रिंसिपल ने हाँ कर दी!"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "cheer",
+     "at": 1.5
+    }
+   ],
+   "mood": "happy",
+   "image": "aicache/p2s2.jpg"
+  },
+  {
+   "bg": "room",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "evening in the mud house, {SHYAM} standing at the door with folded arms looking doubtful, {GOLU} and {SARLA} packing painted diyas carefully into a cardboard box with straw",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 300,
+     "cloth": [
+      60,
+      150,
+      90
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    },
+    {
+     "kind": "boy",
+     "x": 520,
+     "cloth": [
+      235,
+      140,
+      40
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    },
+    {
+     "kind": "man",
+     "x": 770,
+     "cloth": [
+      150,
+      100,
+      60
+     ],
+     "pose": "stand",
+     "expr": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "on": 2,
+     "s": 40
+    }
+   ],
+   "lines": [
+    {
+     "text": "पापा को भरोसा नहीं था। बच्चों का खेल है, इससे पेट नहीं भरता।",
+     "show": "\"बच्चों का खेल है…\nइससे पेट नहीं भरता\"",
+     "who": 2
+    },
+    {
+     "text": "माँ ने चुपचाप, दीयों को भूसे में लपेटकर, डिब्बे में रख दिया।",
+     "show": "माँ ने दीये डिब्बे में\nसँभालकर रखे"
+    },
+    {
+     "text": "अगली सुबह, पापा की सूरत वाली टिकट भी आ गई।",
+     "show": "और पापा की\nसूरत वाली टिकट आ गई…",
+     "pre": 0.3
+    }
+   ],
+   "sfx": [],
+   "mood": "emotional",
+   "image": "aicache/p2s3.jpg"
+  },
+  {
+   "bg": "street",
+   "time": "morning",
+   "cam": "shake",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "morning on a bumpy village road, {GOLU} pushing a bicycle with a cardboard box tied on the back carrier, {MEENA} walking beside him, the bicycle wheel hitting a deep pothole and the box sliding off, both shocked",
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 420,
+     "cloth": [
+      235,
+      140,
+      40
+     ],
+     "pose": "raise",
+     "expr": "surprised"
+    },
+    {
+     "kind": "girl",
+     "x": 720,
+     "cloth": [
+      230,
+      100,
+      150
+     ],
+     "pose": "facepalm",
+     "expr": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "cycle",
+     "x": 230,
+     "y": 1745,
+     "s": 120
+    }
+   ],
+   "lines": [
+    {
+     "text": "मेले की सुबह। गोलू साइकिल पर डिब्बा बाँधकर, मीना के साथ निकल पड़ा।",
+     "show": "मेले की सुबह…\nसाइकिल पर दीयों का डिब्बा"
+    },
+    {
+     "text": "तभी, साइकिल का पहिया एक गहरे गड्ढे में जा गिरा। धड़ाम!",
+     "show": "तभी… गहरा गड्ढा!"
+    },
+    {
+     "text": "दीयों का डिब्बा, ज़मीन पर जा गिरा। क्या सारे दीये टूट गए?",
+     "show": "डिब्बा ज़मीन पर…\nक्या सारे दीये टूट गए?",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "snap",
+     "at": 3.5
+    },
+    {
+     "type": "heartbeat",
+     "at": 5
+    }
+   ],
+   "mood": "tense",
+   "image": "aicache/p2s4.jpg"
+  }
+ ]
+}
