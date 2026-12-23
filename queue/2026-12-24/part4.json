@@ -1,0 +1,289 @@
+{
+ "title": "मिसाइल मैन कलाम",
+ "file": "Missile Man Kalam",
+ "part": 4,
+ "parts": 4,
+ "true_story": true,
+ "mood": "happy",
+ "hook": "रॉकेट आसमान चीर गया!",
+ "moral": "असफलता अंत नहीं…\nउड़ान की पहली सीढ़ी है",
+ "moral_spoken": "असफलता अंत नहीं… उड़ान की पहली सीढ़ी है।",
+ "cast": {
+  "KALAMBOY": "Kalam as an 8-to-13-year-old thin Tamil boy with dark skin, short wavy black hair, big curious eyes and a bright smile, wearing a white half-sleeve cotton shirt and navy blue shorts, barefoot",
+  "SAMSUDDIN": "Samsuddin, a friendly Tamil man about 25 years old with short black hair and a thin moustache, wearing a green half-sleeve shirt and a white veshti folded at the knees",
+  "TEACHER": "Sivasubramania Iyer, a kind Tamil school teacher about 45 years old with short grey-black hair and round spectacles, wearing a cream full-sleeve shirt and a white veshti, a cloth bag on his shoulder",
+  "KALAM": "Kalam as a lean Indian scientist about 45 years old with dark skin and thick wavy black hair with a side parting, gentle eyes, wearing a plain white half-sleeve shirt and grey trousers",
+  "DHAWAN": "Professor Satish Dhawan, a tall Indian scientist about 60 years old with grey hair combed back, thick black-rimmed glasses, wearing a dark grey suit, white shirt and no tie",
+  "OLDKALAM": "Kalam as a 75-year-old Indian man with dark skin and long straight silver-white hair parted in the middle falling to his ears, a warm smile, wearing a navy blue high-collar bandhgala jacket and trousers"
+ },
+ "scenes": [
+  {
+   "bg": "field",
+   "time": "morning",
+   "cam": "out",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "confetti",
+    "clouds"
+   ],
+   "ai": "morning at Sriharikota in 1980, a white rocket soaring high into a clear blue sky with a long trail of fire and smoke, {KALAM} raising both arms in joy, {DHAWAN} smiling and clapping",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 380,
+     "cloth": [
+      248,
+      248,
+      248
+     ],
+     "pose": "raise",
+     "expr": "joy",
+     "mustache": false
+    },
+    {
+     "kind": "man",
+     "x": 680,
+     "cloth": [
+      85,
+      90,
+      105
+     ],
+     "pose": "wave",
+     "expr": "happy",
+     "mustache": false
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "इस बार रॉकेट, आसमान चीरता चला गया!",
+     "show": "इस बार…\nरॉकेट आसमान चीर गया!"
+    },
+    {
+     "text": "रोहिणी उपग्रह, धरती की कक्षा में पहुँच गया!",
+     "show": "रोहिणी उपग्रह\nकक्षा में पहुँचा!"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "cheer",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "stage",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "a press conference hall in 1980, {KALAM} speaking happily at a microphone to reporters, {DHAWAN} standing at the back of the hall smiling proudly, camera flashes",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 400,
+     "cloth": [
+      248,
+      248,
+      248
+     ],
+     "pose": "wave",
+     "expr": "happy",
+     "mustache": false
+    },
+    {
+     "kind": "man",
+     "x": 720,
+     "cloth": [
+      85,
+      90,
+      105
+     ],
+     "pose": "stand",
+     "expr": "happy",
+     "mustache": false
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "इस बार, धवन सर ने, पत्रकारों के सामने कलाम को भेजा।",
+     "show": "इस बार धवन सर पीछे…\nआगे भेजा कलाम को"
+    },
+    {
+     "text": "कलाम ने सीखा, हार लीडर अपने सिर लेता है, और जीत, टीम को देता है।",
+     "show": "हार लीडर की…\nजीत टीम की"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "snap",
+     "at": 0.5
+    }
+   ],
+   "mood": "emotional"
+  },
+  {
+   "bg": "stage",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "sparkles"
+   ],
+   "ai": "a grand ceremony hall in New Delhi in 2002, {OLDKALAM} standing on stage with folded hands greeting people, warm golden lights and flower garlands, proud happy atmosphere",
+   "chars": [
+    {
+     "kind": "oldman",
+     "x": 540,
+     "cloth": [
+      40,
+      60,
+      125
+     ],
+     "pose": "pray",
+     "expr": "happy",
+     "mustache": false
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "उन्नीस सौ सत्तानवे में भारत रत्न। और दो हज़ार दो में, वो भारत के राष्ट्रपति बने।",
+     "show": "1997: भारत रत्न\n2002: राष्ट्रपति"
+    },
+    {
+     "text": "रामेश्वरम का अख़बार वाला लड़का, अब राष्ट्रपति भवन में था।",
+     "show": "अख़बार वाला लड़का…\nराष्ट्रपति भवन में!"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "cheer",
+     "at": 0.4
+    }
+   ],
+   "mood": "happy",
+   "lights": [
+    [
+     540,
+     1000,
+     340
+    ]
+   ]
+  },
+  {
+   "bg": "classroom",
+   "time": "day",
+   "cam": "left",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "motes"
+   ],
+   "ai": "a bright school classroom, {OLDKALAM} smiling and talking to a group of excited school children in uniforms who raise their hands to ask questions, sunlight through windows",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 300,
+     "cloth": [
+      220,
+      90,
+      90
+     ],
+     "pose": "raise",
+     "expr": "happy"
+    },
+    {
+     "kind": "oldman",
+     "x": 560,
+     "cloth": [
+      40,
+      60,
+      125
+     ],
+     "pose": "wave",
+     "expr": "happy",
+     "mustache": false
+    },
+    {
+     "kind": "boy",
+     "x": 800,
+     "cloth": [
+      230,
+      170,
+      40
+     ],
+     "pose": "raise",
+     "expr": "joy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "बच्चों से मिलना, उन्हें सबसे प्यारा था। लोग कहते, जनता के राष्ट्रपति।",
+     "show": "बच्चों के प्यारे…\nजनता के राष्ट्रपति"
+    },
+    {
+     "text": "सत्ताईस जुलाई, दो हज़ार पंद्रह। शिलॉन्ग में, छात्रों से बात करते हुए, वो चल बसे।",
+     "show": "27 जुलाई 2015, शिलॉन्ग…\nआख़िरी पल तक शिक्षक",
+     "pre": 0.3
+    }
+   ],
+   "sfx": [],
+   "mood": "emotional"
+  },
+  {
+   "bg": "river",
+   "time": "sunset",
+   "cam": "out",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds",
+    "clouds"
+   ],
+   "ai": "sunset on the Rameswaram seashore, a flock of birds flying high over the calm sea, {KALAMBOY} standing on the sand looking up at the birds and smiling, golden light",
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 540,
+     "cloth": [
+      240,
+      240,
+      235
+     ],
+     "pose": "point",
+     "expr": "joy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "पक्षियों को देखने वाला वो बच्चा, पूरे देश को उड़ना सिखा गया।",
+     "show": "वो बच्चा…\nदेश को उड़ना सिखा गया"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.4
+    }
+   ],
+   "mood": "hopeful"
+  }
+ ]
+}

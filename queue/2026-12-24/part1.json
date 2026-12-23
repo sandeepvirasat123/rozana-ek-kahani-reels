@@ -1,0 +1,296 @@
+{
+ "title": "मिसाइल मैन कलाम",
+ "file": "Missile Man Kalam",
+ "part": 1,
+ "parts": 4,
+ "true_story": true,
+ "mood": "hopeful",
+ "hook": "चलती ट्रेन से अख़बार!",
+ "cast": {
+  "KALAMBOY": "Kalam as an 8-to-13-year-old thin Tamil boy with dark skin, short wavy black hair, big curious eyes and a bright smile, wearing a white half-sleeve cotton shirt and navy blue shorts, barefoot",
+  "SAMSUDDIN": "Samsuddin, a friendly Tamil man about 25 years old with short black hair and a thin moustache, wearing a green half-sleeve shirt and a white veshti folded at the knees",
+  "TEACHER": "Sivasubramania Iyer, a kind Tamil school teacher about 45 years old with short grey-black hair and round spectacles, wearing a cream full-sleeve shirt and a white veshti, a cloth bag on his shoulder",
+  "KALAM": "Kalam as a lean Indian scientist about 45 years old with dark skin and thick wavy black hair with a side parting, gentle eyes, wearing a plain white half-sleeve shirt and grey trousers",
+  "DHAWAN": "Professor Satish Dhawan, a tall Indian scientist about 60 years old with grey hair combed back, thick black-rimmed glasses, wearing a dark grey suit, white shirt and no tie",
+  "OLDKALAM": "Kalam as a 75-year-old Indian man with dark skin and long straight silver-white hair parted in the middle falling to his ears, a warm smile, wearing a navy blue high-collar bandhgala jacket and trousers"
+ },
+ "scenes": [
+  {
+   "bg": "station",
+   "time": "morning",
+   "cam": "shake",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "early morning at the small Rameswaram railway station in 1939, an old steam train rushing past without stopping, a bundle of newspapers flying out of the train door, {KALAMBOY} running along the platform with arms stretched out to catch it, steam and golden light",
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 540,
+     "cloth": [
+      240,
+      240,
+      235
+     ],
+     "pose": "raise",
+     "expr": "surprised"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "चलती ट्रेन से, अख़बारों का बंडल फेंका गया!",
+     "show": "चलती ट्रेन से…\nअख़बारों का बंडल!"
+    },
+    {
+     "text": "और आठ साल का एक लड़का, उसे लपकने दौड़ पड़ा।",
+     "show": "8 साल का लड़का…\nलपकने दौड़ा!"
+    },
+    {
+     "text": "ये थे रामेश्वरम के अब्दुल कलाम। साल उन्नीस सौ उनतालीस।",
+     "show": "रामेश्वरम, 1939…\nअब्दुल कलाम"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "horn",
+     "at": 0.2
+    },
+    {
+     "type": "whoosh",
+     "at": 1.2
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "bg": "street",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "motes"
+   ],
+   "ai": "a narrow lane of old Rameswaram town in the morning, limestone houses, {SAMSUDDIN} handing a stack of newspapers to {KALAMBOY} who holds them proudly, both smiling, soft sunlight",
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 380,
+     "cloth": [
+      240,
+      240,
+      235
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    },
+    {
+     "kind": "man",
+     "x": 660,
+     "cloth": [
+      60,
+      140,
+      90
+     ],
+     "pose": "point",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "book",
+     "on": 0,
+     "s": 45
+    }
+   ],
+   "lines": [
+    {
+     "text": "युद्ध के कारण, ट्रेन अब यहाँ रुकती नहीं थी।",
+     "show": "युद्ध का समय…\nट्रेन अब रुकती नहीं थी"
+    },
+    {
+     "text": "भाई शमसुद्दीन को, अख़बार बाँटने में मदद चाहिए थी।",
+     "show": "भाई शमसुद्दीन को\nमदद चाहिए थी"
+    },
+    {
+     "text": "और इसी काम से, कलाम को मिली, ज़िंदगी की पहली कमाई।",
+     "show": "ज़िंदगी की\nपहली कमाई!",
+     "pre": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "classroom",
+   "time": "day",
+   "cam": "left",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "a simple village school classroom in Tamil Nadu with a blackboard showing a chalk drawing of a bird with wings, {TEACHER} pointing at the drawing, {KALAMBOY} sitting at a wooden bench looking confused, daylight from the window",
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 330,
+     "cloth": [
+      240,
+      240,
+      235
+     ],
+     "pose": "think",
+     "expr": "surprised"
+    },
+    {
+     "kind": "man",
+     "x": 680,
+     "cloth": [
+      235,
+      220,
+      180
+     ],
+     "pose": "point",
+     "expr": "neutral",
+     "mustache": false
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "आठवीं कक्षा में, शिवसुब्रमण्य अय्यर सर ने, पढ़ाया कि पक्षी कैसे उड़ते हैं।",
+     "show": "आठवीं कक्षा…\nपक्षी कैसे उड़ते हैं?"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "river",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds",
+    "clouds"
+   ],
+   "ai": "sunset on the Rameswaram seashore, gentle waves, a flock of seabirds flying over the sea, {TEACHER} pointing up at the birds, {KALAMBOY} looking up in wonder with shining eyes, orange and pink sky",
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 380,
+     "cloth": [
+      240,
+      240,
+      235
+     ],
+     "pose": "point",
+     "expr": "joy"
+    },
+    {
+     "kind": "man",
+     "x": 680,
+     "cloth": [
+      235,
+      220,
+      180
+     ],
+     "pose": "raise",
+     "expr": "happy",
+     "mustache": false
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "उसी शाम, सर बच्चों को समंदर किनारे ले गए, और उड़ते पक्षी दिखाए।",
+     "show": "शाम को समंदर किनारे…\nउड़ते पक्षी"
+    },
+    {
+     "text": "उस शाम ने, कलाम की ज़िंदगी बदल दी।",
+     "show": "उस शाम ने…\nज़िंदगी बदल दी"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.5
+    }
+   ],
+   "mood": "hopeful"
+  },
+  {
+   "bg": "village",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "stars",
+    "fireflies"
+   ],
+   "ai": "night in a small Tamil fishing town, {KALAMBOY} sitting alone on the steps of his home under a starry sky, looking up at the stars and dreaming, a lantern beside him",
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 540,
+     "cloth": [
+      240,
+      240,
+      235
+     ],
+     "pose": "think",
+     "expr": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "lantern",
+     "x": 330,
+     "y": 1740,
+     "s": 60
+    }
+   ],
+   "lines": [
+    {
+     "text": "पर क्या, अख़बार बाँटने वाला ये लड़का, कभी उड़ पाएगा?",
+     "show": "अख़बार बाँटने वाला लड़का…\nक्या कभी उड़ पाएगा?",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 1.5
+    }
+   ],
+   "mood": "tense",
+   "lights": [
+    [
+     330,
+     1700,
+     260
+    ]
+   ]
+  }
+ ]
+}
