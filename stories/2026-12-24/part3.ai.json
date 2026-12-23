@@ -1,0 +1,265 @@
+{
+ "title": "मिसाइल मैन कलाम",
+ "file": "Missile Man Kalam",
+ "part": 3,
+ "parts": 4,
+ "true_story": true,
+ "mood": "tense",
+ "hook": "सालों की मेहनत समंदर में!",
+ "cast": {
+  "KALAMBOY": "Kalam as an 8-to-13-year-old thin Tamil boy with dark skin, short wavy black hair, big curious eyes and a bright smile, wearing a white half-sleeve cotton shirt and navy blue shorts, barefoot",
+  "SAMSUDDIN": "Samsuddin, a friendly Tamil man about 25 years old with short black hair and a thin moustache, wearing a green half-sleeve shirt and a white veshti folded at the knees",
+  "TEACHER": "Sivasubramania Iyer, a kind Tamil school teacher about 45 years old with short grey-black hair and round spectacles, wearing a cream full-sleeve shirt and a white veshti, a cloth bag on his shoulder",
+  "KALAM": "Kalam as a lean Indian scientist about 45 years old with dark skin and thick wavy black hair with a side parting, gentle eyes, wearing a plain white half-sleeve shirt and grey trousers",
+  "DHAWAN": "Professor Satish Dhawan, a tall Indian scientist about 60 years old with grey hair combed back, thick black-rimmed glasses, wearing a dark grey suit, white shirt and no tie",
+  "OLDKALAM": "Kalam as a 75-year-old Indian man with dark skin and long straight silver-white hair parted in the middle falling to his ears, a warm smile, wearing a navy blue high-collar bandhgala jacket and trousers"
+ },
+ "scenes": [
+  {
+   "bg": "office",
+   "time": "day",
+   "cam": "still",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "inside a rocket launch control room with old computer panels in 1979, {KALAM} sitting with his head in his hands, heartbroken, {DHAWAN} standing beside him with a hand on his shoulder, dim light",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 380,
+     "cloth": [
+      248,
+      248,
+      248
+     ],
+     "pose": "facepalm",
+     "expr": "sad",
+     "mustache": false
+    },
+    {
+     "kind": "man",
+     "x": 680,
+     "cloth": [
+      85,
+      90,
+      105
+     ],
+     "pose": "stand",
+     "expr": "sad",
+     "mustache": false
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "सालों की मेहनत, समंदर में डूब चुकी थी।",
+     "show": "सालों की मेहनत…\nसमंदर में डूब गई"
+    },
+    {
+     "text": "कलाम पूरी तरह टूट गए थे। बाहर, पत्रकार सवाल लेकर खड़े थे।",
+     "show": "कलाम टूट गए…\nबाहर पत्रकार खड़े"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 0.5
+    }
+   ],
+   "mood": "sad",
+   "image": "aicache/p3s0.jpg"
+  },
+  {
+   "bg": "stage",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "a press conference hall in 1979, {DHAWAN} standing calmly at a microphone facing reporters with cameras, {KALAM} standing behind him looking surprised and moved, camera flashes",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 360,
+     "cloth": [
+      248,
+      248,
+      248
+     ],
+     "pose": "stand",
+     "expr": "surprised",
+     "mustache": false
+    },
+    {
+     "kind": "man",
+     "x": 660,
+     "cloth": [
+      85,
+      90,
+      105
+     ],
+     "pose": "raise",
+     "expr": "neutral",
+     "mustache": false
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "तब इसरो के अध्यक्ष, प्रोफ़ेसर सतीश धवन, ख़ुद पत्रकारों के सामने गए।",
+     "show": "इसरो अध्यक्ष\nप्रो. सतीश धवन"
+    },
+    {
+     "text": "उन्होंने कहा, हम आज असफल हुए हैं। पर अगले साल ज़रूर सफल होंगे।",
+     "show": "\"हम आज असफल हुए…\nअगले साल सफल होंगे\""
+    },
+    {
+     "text": "हार की पूरी ज़िम्मेदारी, उन्होंने अपने सिर ले ली।",
+     "show": "हार की ज़िम्मेदारी…\nख़ुद ले ली"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "snap",
+     "at": 0.6
+    }
+   ],
+   "mood": "emotional",
+   "image": "aicache/p3s1.jpg"
+  },
+  {
+   "bg": "office",
+   "time": "night",
+   "cam": "right",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "late night in a rocket workshop, {KALAM} and his team of engineers examining a rocket part on a big table with drawings, tired but determined, bright work lamps",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 300,
+     "cloth": [
+      248,
+      248,
+      248
+     ],
+     "pose": "point",
+     "expr": "neutral",
+     "mustache": false
+    },
+    {
+     "kind": "woman",
+     "x": 760,
+     "cloth": [
+      150,
+      80,
+      130
+     ],
+     "pose": "think",
+     "expr": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "x": 550,
+     "y": 1720,
+     "s": 90,
+     "front": true
+    }
+   ],
+   "lines": [
+    {
+     "text": "कलाम और उनकी टीम, फिर से जुट गई। दिन-रात, हर एक ग़लती ढूँढी गई।",
+     "show": "टीम फिर जुट गई…\nदिन-रात मेहनत"
+    },
+    {
+     "text": "एक साल तक, किसी ने हार नहीं मानी।",
+     "show": "एक साल…\nकिसी ने हार नहीं मानी"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "knock",
+     "at": 1.0
+    }
+   ],
+   "mood": "hopeful",
+   "lights": [
+    [
+     550,
+     1000,
+     300
+    ]
+   ],
+   "image": "aicache/p3s2.jpg"
+  },
+  {
+   "bg": "field",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "clouds",
+    "birds"
+   ],
+   "ai": "morning at the Sriharikota launch pad by the sea in 1980, a tall white rocket ready on the launch tower, {KALAM} watching with folded hands and tense face, {DHAWAN} beside him, the countdown about to end",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 380,
+     "cloth": [
+      248,
+      248,
+      248
+     ],
+     "pose": "pray",
+     "expr": "neutral",
+     "mustache": false
+    },
+    {
+     "kind": "man",
+     "x": 680,
+     "cloth": [
+      85,
+      90,
+      105
+     ],
+     "pose": "stand",
+     "expr": "neutral",
+     "mustache": false
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "अठारह जुलाई, उन्नीस सौ अस्सी। एस एल वी तीन, फिर से तैयार खड़ा था।",
+     "show": "18 जुलाई 1980…\nSLV-3 फिर तैयार"
+    },
+    {
+     "text": "पूरे देश की साँसें थमी थीं। क्या इस बार, रॉकेट अंतरिक्ष तक पहुँचेगा?",
+     "show": "क्या इस बार रॉकेट\nअंतरिक्ष पहुँचेगा…?",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 2.0
+    }
+   ],
+   "mood": "tense",
+   "image": "aicache/p3s3.jpg"
+  }
+ ]
+}

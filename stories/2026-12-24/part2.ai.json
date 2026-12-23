@@ -1,0 +1,237 @@
+{
+ "title": "मिसाइल मैन कलाम",
+ "file": "Missile Man Kalam",
+ "part": 2,
+ "parts": 4,
+ "true_story": true,
+ "mood": "emotional",
+ "hook": "9वाँ नंबर, सीटें सिर्फ़ 8!",
+ "cast": {
+  "KALAMBOY": "Kalam as an 8-to-13-year-old thin Tamil boy with dark skin, short wavy black hair, big curious eyes and a bright smile, wearing a white half-sleeve cotton shirt and navy blue shorts, barefoot",
+  "SAMSUDDIN": "Samsuddin, a friendly Tamil man about 25 years old with short black hair and a thin moustache, wearing a green half-sleeve shirt and a white veshti folded at the knees",
+  "TEACHER": "Sivasubramania Iyer, a kind Tamil school teacher about 45 years old with short grey-black hair and round spectacles, wearing a cream full-sleeve shirt and a white veshti, a cloth bag on his shoulder",
+  "KALAM": "Kalam as a lean Indian scientist about 45 years old with dark skin and thick wavy black hair with a side parting, gentle eyes, wearing a plain white half-sleeve shirt and grey trousers",
+  "DHAWAN": "Professor Satish Dhawan, a tall Indian scientist about 60 years old with grey hair combed back, thick black-rimmed glasses, wearing a dark grey suit, white shirt and no tie",
+  "OLDKALAM": "Kalam as a 75-year-old Indian man with dark skin and long straight silver-white hair parted in the middle falling to his ears, a warm smile, wearing a navy blue high-collar bandhgala jacket and trousers"
+ },
+ "scenes": [
+  {
+   "bg": "office",
+   "time": "day",
+   "cam": "still",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "an Indian Air Force selection board office in Dehradun in the 1950s, a notice board with a typed result list, {KALAM} as a young man looking at the list with a shocked sad face, daylight",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 540,
+     "cloth": [
+      248,
+      248,
+      248
+     ],
+     "pose": "think",
+     "expr": "sad",
+     "mustache": false
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "नौवाँ नंबर, और सीटें सिर्फ़ आठ!",
+     "show": "9वाँ नंबर…\nसीटें सिर्फ़ 8!"
+    },
+    {
+     "text": "कलाम ने, हवाई जहाज़ों की इंजीनियरिंग पढ़ी थी।",
+     "show": "एरोनॉटिकल\nइंजीनियरिंग पढ़ी"
+    },
+    {
+     "text": "वायुसेना में, पच्चीस में से आठ पायलट चुने गए। कलाम रह गए।",
+     "show": "25 में से 8 चुने गए…\nकलाम रह गए"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 0.5
+    }
+   ],
+   "mood": "sad",
+   "image": "aicache/p2s0.jpg"
+  },
+  {
+   "bg": "hill",
+   "time": "sunset",
+   "cam": "out",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds"
+   ],
+   "ai": "sunset on a quiet hill near Dehradun, {KALAM} as a young man standing alone at the edge of a cliff, head down, hands in pockets, orange sky and long shadows",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 540,
+     "cloth": [
+      248,
+      248,
+      248
+     ],
+     "pose": "stand",
+     "expr": "sad",
+     "mustache": false,
+     "back": true
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "बचपन का सपना टूट गया था। उदास कलाम, घूमते-घूमते, एक पहाड़ी के किनारे जा पहुँचे।",
+     "show": "सपना टूट गया…\nपहाड़ी का किनारा"
+    },
+    {
+     "text": "फिर वो ऋषिकेश गए, एक नया रास्ता ढूँढने।",
+     "show": "ऋषिकेश…\nनया रास्ता ढूँढने"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.4
+    }
+   ],
+   "mood": "emotional",
+   "image": "aicache/p2s1.jpg"
+  },
+  {
+   "bg": "office",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "night in a simple government research office, {KALAM} working at a desk full of drawings and rocket diagrams under a desk lamp, focused and determined",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 560,
+     "cloth": [
+      248,
+      248,
+      248
+     ],
+     "pose": "hold",
+     "expr": "neutral",
+     "mustache": false
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "x": 560,
+     "y": 1720,
+     "s": 90,
+     "front": true
+    }
+   ],
+   "lines": [
+    {
+     "text": "हार मानने के बजाय, वो रक्षा मंत्रालय में, वैज्ञानिक बन गए। फिर पहुँचे इसरो।",
+     "show": "हार नहीं मानी…\nवैज्ञानिक बने, फिर इसरो"
+    },
+    {
+     "text": "उन्हें भारत का पहला उपग्रह यान, एस एल वी तीन, बनाने का ज़िम्मा मिला।",
+     "show": "भारत का पहला\nउपग्रह यान: SLV-3"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "snap",
+     "at": 0.5
+    }
+   ],
+   "mood": "hopeful",
+   "lights": [
+    [
+     560,
+     1000,
+     280
+    ]
+   ],
+   "image": "aicache/p2s2.jpg"
+  },
+  {
+   "bg": "field",
+   "time": "morning",
+   "cam": "shake",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "clouds"
+   ],
+   "ai": "morning at the Sriharikota launch pad by the sea in 1979, a tall white rocket lifting off with fire and smoke, {KALAM} and {DHAWAN} watching from far away, looking up hopefully",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 380,
+     "cloth": [
+      248,
+      248,
+      248
+     ],
+     "pose": "pray",
+     "expr": "surprised",
+     "mustache": false
+    },
+    {
+     "kind": "man",
+     "x": 680,
+     "cloth": [
+      85,
+      90,
+      105
+     ],
+     "pose": "stand",
+     "expr": "neutral",
+     "mustache": false
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "दस अगस्त, उन्नीस सौ उन्यासी। श्रीहरिकोटा से रॉकेट ने उड़ान भरी।",
+     "show": "10 अगस्त 1979…\nश्रीहरिकोटा"
+    },
+    {
+     "text": "पर कुछ ही मिनटों में, रॉकेट, बंगाल की खाड़ी में जा गिरा!",
+     "show": "कुछ ही मिनटों में…\nरॉकेट समंदर में गिरा!",
+     "pre": 0.3
+    },
+    {
+     "text": "अब कलाम का क्या होगा?",
+     "show": "पूरा देश देख रहा था…\nअब क्या होगा?",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "thunder",
+     "at": 3.5
+    }
+   ],
+   "mood": "tense",
+   "image": "aicache/p2s3.jpg"
+  }
+ ]
+}
