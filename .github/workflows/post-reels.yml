@@ -1,10 +1,10 @@
 name: Post reel to Facebook + Instagram
 on:
   schedule:
-    - cron: '47 3 * * *'     # 09:17 IST backup for part 1 (main trigger: Claude task 08:17)
-    - cron: '47 7 * * *'     # 13:17 IST backup for part 2 (main: 12:17)
-    - cron: '47 11 * * *'    # 17:17 IST backup for part 3 (main: 16:17)
-    - cron: '47 14 * * *'    # 20:17 IST backup for part 4 (main: 19:17)
+    - cron: '47 4 * * *'     # 10:17 IST backup for part 1 (main trigger: Claude task 09:17)
+    - cron: '17 8 * * *'     # 13:47 IST backup for part 2 (main: 13:17)
+    - cron: '17 13 * * *'    # 18:47 IST backup for part 3 (main: 18:17)
+    - cron: '17 16 * * *'    # 21:47 IST backup for part 4 (main: 21:17)
   workflow_dispatch:
     inputs:
       part: {description: 'Part 1-4', required: true, default: '1'}
@@ -27,13 +27,13 @@ jobs:
       - name: Which part
         run: |
           case "${{ github.event.schedule }}" in
-            '47 3 * * *') P=1;; '47 7 * * *') P=2;; '47 11 * * *') P=3;; '47 14 * * *') P=4;; *) P="${{ github.event.inputs.part }}";;
+            '47 4 * * *') P=1;; '17 8 * * *') P=2;; '17 13 * * *') P=3;; '17 16 * * *') P=4;; *) P="${{ github.event.inputs.part }}";;
           esac
           D="${{ github.event.inputs.date }}"; [ -n "$D" ] || D=$(TZ=Asia/Kolkata date +%F)
           if [ "${{ github.event_name }}" = "schedule" ]; then
             # GitHub often starts scheduled runs hours late. If this run starts after midnight IST,
             # it still belongs to the story of the day it was scheduled for.
-            case "$P" in 1) SLOT=517;; 2) SLOT=757;; 3) SLOT=1057;; 4) SLOT=1237;; esac   # 08:37 12:37 17:37 20:37 IST in minutes
+            case "$P" in 1) SLOT=557;; 2) SLOT=797;; 3) SLOT=1097;; 4) SLOT=1277;; esac   # 09:17 13:17 18:17 21:17 IST in minutes
             NOW=$(( $(TZ=Asia/Kolkata date +%-H) * 60 + $(TZ=Asia/Kolkata date +%-M) ))
             if [ "$NOW" -lt "$((SLOT - 60))" ]; then D=$(TZ=Asia/Kolkata date -d yesterday +%F); echo "late run: using $D"; fi
             # Keep the parts in order: post the first part of that day not yet posted (up to this slot's part).
@@ -93,7 +93,7 @@ jobs:
           CAP=$(python3 -c "
           import json,sys; d=json.load(open('dl/captions.json')); p=int('$PART')
           c=(d.get('captions') or ['']*4)[p-1]; t=d.get('title','')
-          print(f'{t} | भाग {p}/4\n\n{c}\n\n{d.get(\"hashtags\",\"#RozanaEkKahani\")}')")
+          print(f'{c}\n\n{t} | भाग {p}/4\n\n{d.get(\"hashtags\",\"#RozanaEkKahani\")}')")
           python3 tools/post.py dl/*Part?${PART}.mp4 "$CAP"
       - name: Delete temporary video
         if: always() && env.MEDIA_RELEASE_ID != ''

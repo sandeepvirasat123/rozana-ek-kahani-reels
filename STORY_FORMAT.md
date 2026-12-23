@@ -14,6 +14,14 @@ Run `sh setup.sh` once per fresh workspace.
 ```
 Parts 1–3 automatically end with a "आगे क्या हुआ…? देखिए भाग N+1" card; part 1 shows the title + "भाग 1/4" (+ "सच्ची घटना पर आधारित" when true_story).
 
+## Reach rules (from the reel analytics, Dec 2026: most viewers swiped away within 3 seconds; 40-second parts got about 3.5× more plays than 70–85-second ones)
+1. **Hook first.** The first spoken line of every part is under 10 words and is the most gripping moment: a shock, a conflict or a question. Never open with a place or "एक गाँव में…" introduction; put background later, in half a line.
+2. **`"hook"`** (part field): 3–6 Hindi words shown big on screen from the first frame, e.g. `"पापा ने दीये फेंक दिए!"`. The title then shows small under it.
+3. **Short:** 4–5 scenes, 2–3 short lines each, 350–500 characters of speech per part (35–45 s). `validate.py` warns above 560.
+4. Parts 2–4 start right inside the tension the previous part ended on (no recap).
+5. Parts 1–3 end on a sharp cliffhanger question; the end card adds when the next part comes.
+6. Captions (`captions.json`): the first line is a hook question under 12 words; 4–6 hashtags only.
+
 ## 3D picture style (used every day when Cloudflare is set up)
 Add to the part file:
 - `"cast": {"KISHAN": "Kishan, a 12-year-old Indian village boy with short black hair, big brown eyes, orange t-shirt and khaki shorts", ...}`

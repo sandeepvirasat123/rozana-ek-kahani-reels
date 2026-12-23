@@ -6,7 +6,7 @@ import gfx as G
 from gfx import W,H,BW,BH,OX,OY
 HERE=os.path.dirname(os.path.abspath(__file__)); FPS=30; SR=44100
 FB='/usr/share/fonts/truetype/freefont/FreeSansBold.ttf'
-VOICES={'narrator':('hf_beta',0.9),'girl':('hf_alpha',1.0),'woman':('hf_alpha',0.92),'oldwoman':('hf_alpha',0.8),'boy':('hm_psi',1.02),'man':('hm_psi',0.88),'oldman':('hm_omega',0.8),'man2':('hm_omega',0.92)}
+VOICES={'narrator':('hf_beta',1.0),'girl':('hf_alpha',1.06),'woman':('hf_alpha',1.0),'oldwoman':('hf_alpha',0.9),'boy':('hm_psi',1.08),'man':('hm_psi',0.97),'oldman':('hm_omega',0.9),'man2':('hm_omega',1.0)}
 # ---------------- text overlays
 def F(s): return ImageFont.truetype(FB,s,layout_engine=ImageFont.Layout.RAQM)
 def crop(im):
@@ -295,21 +295,25 @@ def make_cover(video,out,title,part,parts,true_story=False,cover_t=3.0,image=Non
     bf=F(60); d.text((W/2,H-150),'Rozana Ek Kahani',font=bf,anchor='mm',fill=(255,225,160,255),stroke_width=4,stroke_fill=(60,20,20,255))
     im.convert('RGB').save(out,quality=92)
 # ---------------- main
+# next-part times shown on end cards (keep in sync with the posting schedule: 09:17 13:17 18:17 21:17 IST)
+NEXT_SHOW={2:'आज दोपहर 1 बजे',3:'आज शाम 6 बजे',4:'आज रात 9 बजे'}
+NEXT_SPOKEN={2:'आज दोपहर एक बजे',3:'आज शाम छह बजे',4:'आज रात नौ बजे'}
+NUMW={2:'दो',3:'तीन',4:'चार'}
 def main(path,outdir):
     S=json.load(open(path)); os.makedirs(outdir,exist_ok=True)
     from kokoro_onnx import Kokoro
     kk=Kokoro(os.path.join(HERE,'models','kokoro-v1.0.onnx'),os.path.join(HERE,'models','voices-v1.0.bin'))
     part,parts=S.get('part',1),S.get('parts',4); title=S['title']; scenes=list(S['scenes'])
     last=part>=parts
-    endsc=dict(bg='bokeh',cam='still',fx=['motes'],lines=[dict(voice='narrator',text=(S.get('moral_spoken') or S.get('moral','')) if last else 'आगे क्या हुआ? जानने के लिए देखिए, अगला भाग।',
-            show=S.get('moral','') if last else f'आगे क्या हुआ…?\nदेखिए भाग {part+1}',style='end',y=720,pre=0.4)],end=True,mood=S.get('end_mood','hopeful'))
+    endsc=dict(bg='bokeh',cam='still',fx=['motes'],lines=[dict(voice='narrator',text=(S.get('moral_spoken') or S.get('moral','')) if last else f'आगे क्या हुआ? भाग {NUMW.get(part+1,part+1)}, {NEXT_SPOKEN.get(part+1,"जल्द ही")}।',
+            show=S.get('moral','') if last else f'आगे क्या हुआ…?\nभाग {part+1} {NEXT_SHOW.get(part+1,"जल्द")}',style='end',y=720,pre=0.4)],end=True,mood=S.get('end_mood','hopeful'))
     scenes.append(endsc)
     voice=[]; plans=[]; ta=0; regions=[]; events=[]; rains=[]
     for si,sc in enumerate(scenes):
         t=0; texts=[]; lips=[]
         for li,L in enumerate(sc.get('lines',[])):
             who=L.get('who'); vk=L.get('voice') or (sc['chars'][who]['kind'] if who is not None else 'narrator')
-            v,sp=VOICES.get(vk,VOICES['narrator']); pre=L.get('pre',1.4 if (si==0 and li==0) else 0.4); t+=pre
+            v,sp=VOICES.get(vk,VOICES['narrator']); pre=L.get('pre',0.15 if (si==0 and li==0) else 0.3); t+=pre
             a,_=kk.create(L['text'],voice=v,speed=L.get('speed',sp),lang='hi'); d=len(a)/24000
             voice.append((ta+t,a)); st=L.get('style','sub'); y=L.get('y',(1450 if sc.get('image') else 720) if st=='note' else 330)
             if L.get('show',L['text']): texts.append([max(0,t-0.15),t+d+0.4,L.get('show',L['text']),st,y])
@@ -320,7 +324,7 @@ def main(path,outdir):
         t+=sc.get('tail',0.7)
         if sc.get('end'):
             texts+=[[1.0,0,'HEART','heart',930]] if last else []
-            texts+=[[1.3,0,'Rozana Ek Kahani','brand',1060],[1.7,0,'ऐसी कहानियों के लिए Follow करें','small',1140]]; t+=2.4
+            texts+=[[1.0,0,'Rozana Ek Kahani','brand',1060],[1.3,0,('ऐसी कहानियों के लिए Follow करें' if last else 'Follow करें, ताकि अगला भाग छूटे नहीं'),'small',1140]]; t+=1.6
         dur=round(max(t,sc.get('min',0))*FPS)/FPS
         for x in texts:
             if x[3] in('end','brand','small','heart'): x[1]=dur
@@ -331,7 +335,9 @@ def main(path,outdir):
         if si==0:
             te=min([dur,4.2]+[x[0]-0.05 for x in texts if x[3]=='note'])
             ty=1430 if sc.get('image') else 560
-            texts+=[[0.0,te,title,'title',ty],[0.0,te,f'भाग {part} / {parts}','part',ty+130]]
+            hook=S.get('hook')
+            if hook: texts+=[[0.0,te,hook,'title',ty],[0.0,te,f'{title} · भाग {part}/{parts}','part',ty+130]]
+            else: texts+=[[0.0,te,title,'title',ty],[0.0,te,f'भाग {part} / {parts}','part',ty+130]]
             if S.get('true_story'): texts.append([0.0,te,'सच्ची घटना पर आधारित','tag',ty+220])
         if not sc.get('end'): texts.append([0,dur,f'भाग {part}/{parts}','badge',170])
         regions.append((ta,ta+dur,sc.get('mood',S.get('mood','hopeful'))))

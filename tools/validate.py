@@ -28,6 +28,8 @@ def fix_part(P,part,parts=4):
     P['part']=part; P['parts']=parts; P['title']=clean(P.get('title','कहानी'))[:40]
     P['file']=re.sub(r'[^A-Za-z0-9 _-]','',P.get('file') or 'Kahani').strip()[:50] or 'Kahani'
     P['mood']=P.get('mood') if P.get('mood') in MOODS else 'hopeful'; P['true_story']=bool(P.get('true_story'))
+    if P.get('hook'): P['hook']=clean(P['hook'])[:34]
+    else: P.pop('hook',None)
     if isinstance(P.get('cast'),dict): P['cast']={re.sub(r'[^A-Z0-9_]','',str(k).upper())[:20]:str(val)[:300] for k,val in list(P['cast'].items())[:6] if str(k).strip()}
     scenes=[]
     for sc in P.get('scenes',[])[:7]:
@@ -86,6 +88,10 @@ def fix_part(P,part,parts=4):
         if isinstance(sc.get('min'),(int,float)): s['min']=float(min(10,sc['min']))
         scenes.append(s)
     if len(scenes)<2: raise ValueError(f'part {part}: too few usable scenes')
+    scenes=scenes[:6]
+    for s in scenes: s['lines']=s['lines'][:3]
+    n=sum(len(L['text']) for s in scenes for L in s['lines'])
+    if n>560: print(f'WARNING part {part}: {n} characters of speech (aim for 350-500 so the reel stays 35-45 s)')
     P['scenes']=scenes
     if part==parts:
         P['moral']=wrap(clean(P.get('moral','')) or 'हिम्मत रखो… सब मुमकिन है'); P['moral_spoken']=clean(P.get('moral_spoken') or P['moral'].replace('\n',' '))
