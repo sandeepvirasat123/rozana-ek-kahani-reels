@@ -1,0 +1,293 @@
+{
+ "title": "पाले वाली रात",
+ "file": "Paale Wali Raat",
+ "part": 1,
+ "parts": 4,
+ "true_story": false,
+ "mood": "tense",
+ "hook": "आज रात पाला पड़ेगा!",
+ "cast": {
+  "RAMU": "Ramu, an Indian village farmer from Rajasthan about 45 years old, thin, with short black hair and a thick black moustache, wearing a maroon woollen sweater over a white kurta, a white dhoti and a grey muffler around his neck",
+  "KAMLA": "Kamla, an Indian village woman about 40 years old with her hair in a bun and a small red bindi, wearing an orange cotton saree with a brown woollen shawl",
+  "SONU": "Sonu, a 12-year-old Indian village girl with two black braids, bright eyes and a determined face, wearing a navy blue school sweater over a white shirt and a grey skirt",
+  "BHOLA": "Bhola, an 8-year-old Indian village boy with short messy black hair and chubby cheeks, wearing a yellow woollen sweater and brown trousers",
+  "MASTERJI": "Masterji, an Indian village school science teacher about 50 years old with neat grey hair, rectangular glasses and a clean-shaven face, wearing a grey woollen coat over a white shirt and black trousers",
+  "GOPAL": "Gopal kaka, an Indian village farmer about 62 years old with white hair, a big white moustache and a red Rajasthani turban, wearing a cream kurta, a white dhoti and a dark brown shawl"
+ },
+ "scenes": [
+  {
+   "bg": "field",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds"
+   ],
+   "ai": "winter sunset over a wide field of yellow flowering mustard plants in a Rajasthan village, {RAMU} standing alone in the middle of the field holding a mobile phone to his ear with a shocked face, orange sky, cold evening air",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 540,
+     "cloth": [
+      130,
+      30,
+      50
+     ],
+     "pose": "hold",
+     "expr": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "phone",
+     "on": 0,
+     "hand": "r"
+    }
+   ],
+   "lines": [
+    {
+     "text": "फ़ोन पर संदेश आया… आज रात भारी पाला पड़ेगा!",
+     "show": "आज रात…\nभारी पाला पड़ेगा!"
+    },
+    {
+     "text": "पाला? मेरी पूरी सरसों जल जाएगी!",
+     "show": "\"पाला? मेरी पूरी सरसों\nजल जाएगी!\"",
+     "who": 0
+    },
+    {
+     "text": "राजस्थान का किसान रामू। खेत में पीले फूल अभी-अभी खिले थे।",
+     "show": "रामू की सरसों में…\nअभी-अभी फूल खिले थे"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "phone",
+     "at": 0.2
+    }
+   ],
+   "mood": "tense",
+   "image": "aicache/p1s0.jpg"
+  },
+  {
+   "bg": "kitchen",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "night in a small village kitchen lit by the fire of a clay stove, {RAMU} sitting on a low stool with his head in his hands, {KAMLA} standing beside him with a worried face, a steel pot on the stove",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 340,
+     "cloth": [
+      220,
+      120,
+      40
+     ],
+     "pose": "stand",
+     "expr": "sad"
+    },
+    {
+     "kind": "man",
+     "x": 680,
+     "cloth": [
+      130,
+      30,
+      50
+     ],
+     "pose": "facepalm",
+     "expr": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "pot",
+     "x": 160,
+     "y": 1700,
+     "s": 60
+    }
+   ],
+   "lines": [
+    {
+     "text": "पिछली बार पाले ने आधी फसल जला दी थी।",
+     "show": "\"पिछली बार पाले ने\nआधी फसल जला दी थी…\"",
+     "who": 1
+    },
+    {
+     "text": "इस बार फसल गई, तो कर्ज़ कैसे चुकाऊँगा?",
+     "show": "\"कर्ज़ कैसे चुकाऊँगा?\"",
+     "who": 1
+    },
+    {
+     "text": "हिम्मत रखो… कोई रास्ता ज़रूर होगा।",
+     "show": "\"हिम्मत रखो…\"",
+     "who": 0
+    }
+   ],
+   "sfx": [],
+   "mood": "sad",
+   "lights": [
+    [
+     160,
+     1600,
+     300
+    ]
+   ],
+   "image": "aicache/p1s1.jpg"
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "night in a small village room, {SONU} sitting on a mat reading her school science notebook by lantern light with wide excited eyes, her little brother {BHOLA} wrapped in a blanket beside her looking at the notebook",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 400,
+     "cloth": [
+      40,
+      60,
+      140
+     ],
+     "pose": "hold",
+     "expr": "surprised"
+    },
+    {
+     "kind": "boy",
+     "x": 650,
+     "cloth": [
+      230,
+      190,
+      40
+     ],
+     "pose": "think",
+     "expr": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "book",
+     "on": 0
+    },
+    {
+     "type": "lantern",
+     "x": 860,
+     "y": 1500,
+     "s": 55
+    }
+   ],
+   "lines": [
+    {
+     "text": "दरवाज़े के पीछे, बारह साल की सोनू ने झट से विज्ञान की कॉपी खोली।",
+     "show": "12 साल की सोनू…\nविज्ञान की कॉपी"
+    },
+    {
+     "text": "मास्टरजी ने पढ़ाया था… पाले से फसल कैसे बचाएँ!",
+     "show": "\"पाले से फसल\nकैसे बचाएँ!\"",
+     "who": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.3
+    }
+   ],
+   "mood": "hopeful",
+   "lights": [
+    [
+     860,
+     1450,
+     300
+    ]
+   ],
+   "image": "aicache/p1s2.jpg"
+  },
+  {
+   "bg": "field",
+   "time": "night",
+   "cam": "still",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "stars"
+   ],
+   "ai": "cold night at the mustard field under a starry sky, thin white mist on the ground, {SONU} pointing at the field and talking eagerly, {RAMU} holding a lantern with an angry, doubtful face",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 370,
+     "cloth": [
+      40,
+      60,
+      140
+     ],
+     "pose": "point",
+     "expr": "happy"
+    },
+    {
+     "kind": "man",
+     "x": 660,
+     "cloth": [
+      130,
+      30,
+      50
+     ],
+     "pose": "hold",
+     "expr": "angry"
+    }
+   ],
+   "props": [
+    {
+     "type": "lantern",
+     "on": 1
+    }
+   ],
+   "lines": [
+    {
+     "text": "पापा, खेत में हल्का पानी दो, और मेड़ पर धुआँ करो!",
+     "show": "\"खेत में हल्का पानी दो…\nमेड़ पर धुआँ करो!\"",
+     "who": 0
+    },
+    {
+     "text": "ये किताबी बातें हैं, सोनू! खेती किताब से नहीं होती!",
+     "show": "\"ये किताबी बातें हैं!\"",
+     "who": 1
+    },
+    {
+     "text": "पारा तेज़ी से गिर रहा था… क्या पापा, बेटी की बात मानेंगे?",
+     "show": "पारा गिर रहा था…\nक्या पापा मानेंगे?",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 3
+    }
+   ],
+   "mood": "tense",
+   "lights": [
+    [
+     700,
+     1350,
+     300
+    ]
+   ],
+   "image": "aicache/p1s3.jpg"
+  }
+ ]
+}

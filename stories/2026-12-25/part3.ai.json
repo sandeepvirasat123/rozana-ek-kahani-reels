@@ -1,0 +1,346 @@
+{
+ "title": "पाले वाली रात",
+ "file": "Paale Wali Raat",
+ "part": 3,
+ "parts": 4,
+ "true_story": false,
+ "mood": "tense",
+ "hook": "मोटर बंद, पारा गिरता गया!",
+ "cast": {
+  "RAMU": "Ramu, an Indian village farmer from Rajasthan about 45 years old, thin, with short black hair and a thick black moustache, wearing a maroon woollen sweater over a white kurta, a white dhoti and a grey muffler around his neck",
+  "KAMLA": "Kamla, an Indian village woman about 40 years old with her hair in a bun and a small red bindi, wearing an orange cotton saree with a brown woollen shawl",
+  "SONU": "Sonu, a 12-year-old Indian village girl with two black braids, bright eyes and a determined face, wearing a navy blue school sweater over a white shirt and a grey skirt",
+  "BHOLA": "Bhola, an 8-year-old Indian village boy with short messy black hair and chubby cheeks, wearing a yellow woollen sweater and brown trousers",
+  "MASTERJI": "Masterji, an Indian village school science teacher about 50 years old with neat grey hair, rectangular glasses and a clean-shaven face, wearing a grey woollen coat over a white shirt and black trousers",
+  "GOPAL": "Gopal kaka, an Indian village farmer about 62 years old with white hair, a big white moustache and a red Rajasthani turban, wearing a cream kurta, a white dhoti and a dark brown shawl"
+ },
+ "scenes": [
+  {
+   "bg": "field",
+   "time": "night",
+   "cam": "shake",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "stars"
+   ],
+   "ai": "night at a small brick pump room by the field, {RAMU} holding his head in despair beside the dead water pump, {MASTERJI} looking at a small thermometer in his hand with a serious face",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 380,
+     "cloth": [
+      130,
+      30,
+      50
+     ],
+     "pose": "facepalm",
+     "expr": "cry"
+    },
+    {
+     "kind": "man",
+     "x": 680,
+     "cloth": [
+      110,
+      110,
+      120
+     ],
+     "pose": "hold",
+     "expr": "neutral",
+     "mustache": false
+    }
+   ],
+   "props": [
+    {
+     "type": "lantern",
+     "x": 860,
+     "y": 1720,
+     "s": 55
+    }
+   ],
+   "lines": [
+    {
+     "text": "मोटर जल गई! अब सब ख़त्म!",
+     "show": "\"मोटर जल गई!\"",
+     "who": 0
+    },
+    {
+     "text": "हिम्मत मत हारो! पहले धुआँ करो, हर खेत में।",
+     "show": "\"पहले धुआँ करो…\nहर खेत में!\"",
+     "who": 1,
+     "voice": "man2"
+    }
+   ],
+   "sfx": [],
+   "mood": "tense",
+   "lights": [
+    [
+     860,
+     1650,
+     280
+    ]
+   ],
+   "image": "aicache/p3s0.jpg"
+  },
+  {
+   "bg": "village",
+   "time": "night",
+   "cam": "right",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "night in the village lanes, {SONU} running from door to door calling the neighbours, {KAMLA} following her with a lantern, doors of mud houses opening with warm light",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 360,
+     "cloth": [
+      40,
+      60,
+      140
+     ],
+     "pose": "wave",
+     "expr": "happy"
+    },
+    {
+     "kind": "woman",
+     "x": 640,
+     "cloth": [
+      220,
+      120,
+      40
+     ],
+     "pose": "hold",
+     "expr": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "lantern",
+     "on": 1
+    }
+   ],
+   "lines": [
+    {
+     "text": "सोनू पूरे गाँव में दौड़ी। हर दरवाज़ा खटखटाया।",
+     "show": "सोनू ने हर दरवाज़ा\nखटखटाया"
+    },
+    {
+     "text": "पाला सबके खेत में पड़ेगा! सब मिलकर धुआँ करो!",
+     "show": "\"सब मिलकर\nधुआँ करो!\"",
+     "who": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "knock",
+     "at": 0.3
+    }
+   ],
+   "mood": "hopeful",
+   "lights": [
+    [
+     670,
+     1350,
+     300
+    ]
+   ],
+   "image": "aicache/p3s1.jpg"
+  },
+  {
+   "bg": "field",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "motes"
+   ],
+   "ai": "night at the edge of the mustard fields, small fires of dry leaves burning along the field boundaries sending grey smoke over the yellow flowers, {KAMLA}, {BHOLA} and {RAMU} piling dry leaves on a fire, more fires glowing in neighbouring fields in the distance",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 300,
+     "cloth": [
+      220,
+      120,
+      40
+     ],
+     "pose": "hold",
+     "expr": "neutral"
+    },
+    {
+     "kind": "boy",
+     "x": 520,
+     "cloth": [
+      230,
+      190,
+      40
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    },
+    {
+     "kind": "man",
+     "x": 760,
+     "cloth": [
+      130,
+      30,
+      50
+     ],
+     "pose": "hold",
+     "expr": "neutral"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "आधे घंटे में, हर मेड़ पर छोटी-छोटी आग जल उठी। धुएँ की चादर फैल गई।",
+     "show": "हर मेड़ पर आग…\nधुएँ की चादर"
+    },
+    {
+     "text": "पर पानी के बिना, सरसों अब भी ख़तरे में थी।",
+     "show": "पर पानी के बिना…\nफसल ख़तरे में"
+    }
+   ],
+   "sfx": [],
+   "mood": "tense",
+   "lights": [
+    [
+     160,
+     1650,
+     280
+    ],
+    [
+     920,
+     1650,
+     280
+    ]
+   ],
+   "image": "aicache/p3s2.jpg"
+  },
+  {
+   "bg": "field",
+   "time": "night",
+   "cam": "still",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "stars"
+   ],
+   "ai": "night, {RAMU} and {SONU} standing on a field boundary looking towards a neighbour's farmhouse in the distance where a water pump is running, {RAMU} hesitant and sad, smoke in the air",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 380,
+     "cloth": [
+      40,
+      60,
+      140
+     ],
+     "pose": "point",
+     "expr": "neutral"
+    },
+    {
+     "kind": "man",
+     "x": 660,
+     "cloth": [
+      130,
+      30,
+      50
+     ],
+     "pose": "think",
+     "expr": "sad"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "पास में बस एक ट्यूबवेल चल रहा था… गोपाल काका का।",
+     "show": "बस एक ट्यूबवेल चल रहा था…\nगोपाल काका का"
+    },
+    {
+     "text": "पर ज़मीन के झगड़े में, दोनों घरों की दो साल से बात बंद थी।",
+     "show": "पर 2 साल से…\nबात बंद थी"
+    }
+   ],
+   "sfx": [],
+   "mood": "emotional",
+   "image": "aicache/p3s3.jpg"
+  },
+  {
+   "bg": "village",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "midnight at the wooden door of an old farmhouse, {GOPAL} opening the door with a stern face, wrapped in his shawl, {SONU} standing alone in front of him with folded hands, lantern light",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 380,
+     "cloth": [
+      40,
+      60,
+      140
+     ],
+     "pose": "pray",
+     "expr": "sad"
+    },
+    {
+     "kind": "oldman",
+     "x": 660,
+     "cloth": [
+      235,
+      225,
+      200
+     ],
+     "pose": "stand",
+     "expr": "angry"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "आधी रात। सोनू ने अकेले जाकर, काका का दरवाज़ा खटखटाया।",
+     "show": "आधी रात…\nकाका का दरवाज़ा"
+    },
+    {
+     "text": "दरवाज़ा खुला… काका का चेहरा सख़्त था। क्या वो मदद करेंगे?",
+     "show": "क्या काका\nमदद करेंगे?",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "knock",
+     "at": 0.3
+    },
+    {
+     "type": "door",
+     "at": 3
+    }
+   ],
+   "mood": "tense",
+   "lights": [
+    [
+     760,
+     1250,
+     280
+    ]
+   ],
+   "image": "aicache/p3s4.jpg"
+  }
+ ]
+}
