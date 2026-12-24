@@ -1,0 +1,305 @@
+{
+ "title": "पाले वाली रात",
+ "file": "Paale Wali Raat",
+ "part": 4,
+ "parts": 4,
+ "true_story": false,
+ "mood": "happy",
+ "hook": "गोपाल काका का जवाब!",
+ "cast": {
+  "RAMU": "Ramu, an Indian village farmer from Rajasthan about 45 years old, thin, with short black hair and a thick black moustache, wearing a maroon woollen sweater over a white kurta, a white dhoti and a grey muffler around his neck",
+  "KAMLA": "Kamla, an Indian village woman about 40 years old with her hair in a bun and a small red bindi, wearing an orange cotton saree with a brown woollen shawl",
+  "SONU": "Sonu, a 12-year-old Indian village girl with two black braids, bright eyes and a determined face, wearing a navy blue school sweater over a white shirt and a grey skirt",
+  "BHOLA": "Bhola, an 8-year-old Indian village boy with short messy black hair and chubby cheeks, wearing a yellow woollen sweater and brown trousers",
+  "MASTERJI": "Masterji, an Indian village school science teacher about 50 years old with neat grey hair, rectangular glasses and a clean-shaven face, wearing a grey woollen coat over a white shirt and black trousers",
+  "GOPAL": "Gopal kaka, an Indian village farmer about 62 years old with white hair, a big white moustache and a red Rajasthani turban, wearing a cream kurta, a white dhoti and a dark brown shawl"
+ },
+ "moral": "किताब का ज्ञान और पड़ोसी का साथ…\nहर मुसीबत को हरा देते हैं",
+ "moral_spoken": "किताब का ज्ञान और पड़ोसी का साथ… हर मुसीबत को हरा देते हैं।",
+ "scenes": [
+  {
+   "bg": "village",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "midnight at the farmhouse door, {RAMU} with folded hands apologising, {SONU} beside him, {GOPAL} softening and stepping forward, lantern light, smoke in the cold air",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 280,
+     "cloth": [
+      40,
+      60,
+      140
+     ],
+     "pose": "pray",
+     "expr": "sad"
+    },
+    {
+     "kind": "man",
+     "x": 490,
+     "cloth": [
+      130,
+      30,
+      50
+     ],
+     "pose": "pray",
+     "expr": "sad"
+    },
+    {
+     "kind": "oldman",
+     "x": 750,
+     "cloth": [
+      235,
+      225,
+      200
+     ],
+     "pose": "stand",
+     "expr": "neutral"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "काका, बस एक रात पानी दे दीजिए। पापा की पूरी फसल है।",
+     "show": "\"बस एक रात\nपानी दे दीजिए…\"",
+     "who": 0
+    },
+    {
+     "text": "काका, झगड़े में ग़लती मेरी थी। माफ़ कर दो।",
+     "show": "\"ग़लती मेरी थी…\nमाफ़ कर दो\"",
+     "who": 1
+    },
+    {
+     "text": "पाला किसी की मेड़ नहीं देखता, रामू। चलो, पाइप जोड़ो!",
+     "show": "\"पाला किसी की मेड़\nनहीं देखता… चलो!\"",
+     "who": 2
+    }
+   ],
+   "sfx": [],
+   "mood": "emotional",
+   "lights": [
+    [
+     820,
+     1250,
+     280
+    ]
+   ]
+  },
+  {
+   "bg": "field",
+   "time": "night",
+   "cam": "right",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "stars",
+    "motes"
+   ],
+   "ai": "night in the mustard field, a long black water pipe carrying water from a neighbour's tubewell into the field, {RAMU} and {GOPAL} guiding the water together, {BHOLA} holding a lantern, thin smoke drifting, starry sky",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 320,
+     "cloth": [
+      130,
+      30,
+      50
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    },
+    {
+     "kind": "oldman",
+     "x": 580,
+     "cloth": [
+      235,
+      225,
+      200
+     ],
+     "pose": "point",
+     "expr": "happy"
+    },
+    {
+     "kind": "boy",
+     "x": 820,
+     "cloth": [
+      230,
+      190,
+      40
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "lantern",
+     "on": 2
+    }
+   ],
+   "lines": [
+    {
+     "text": "पूरी रात, दोनों पुराने पड़ोसी साथ काम करते रहे।",
+     "show": "पूरी रात…\nदोनों पड़ोसी साथ"
+    },
+    {
+     "text": "पहले रामू का खेत, फिर काका का भी। पानी, धुआँ, और साथ।",
+     "show": "पानी, धुआँ…\nऔर साथ"
+    }
+   ],
+   "sfx": [],
+   "mood": "hopeful",
+   "lights": [
+    [
+     850,
+     1350,
+     300
+    ]
+   ]
+  },
+  {
+   "bg": "field",
+   "time": "morning",
+   "cam": "out",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds",
+    "sparkles"
+   ],
+   "ai": "sunrise over the mustard field, white frost on the grass along the edges, but the yellow mustard flowers fresh and alive, {KAMLA}, {SONU}, {RAMU} and {GOPAL} standing together smiling with joy, soft golden light, the last smoke fading",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 220,
+     "cloth": [
+      220,
+      120,
+      40
+     ],
+     "pose": "stand",
+     "expr": "happy"
+    },
+    {
+     "kind": "girl",
+     "x": 420,
+     "cloth": [
+      40,
+      60,
+      140
+     ],
+     "pose": "raise",
+     "expr": "joy"
+    },
+    {
+     "kind": "man",
+     "x": 640,
+     "cloth": [
+      130,
+      30,
+      50
+     ],
+     "pose": "wave",
+     "expr": "joy"
+    },
+    {
+     "kind": "oldman",
+     "x": 860,
+     "cloth": [
+      235,
+      225,
+      200
+     ],
+     "pose": "stand",
+     "expr": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "सुबह घास पर सफ़ेद पाला जमा था… पर सरसों के फूल मुस्कुरा रहे थे!",
+     "show": "घास पर पाला…\nपर सरसों मुस्कुरा रही थी!"
+    },
+    {
+     "text": "मेरी बेटी की कॉपी ने, आज हमारी फसल बचा ली!",
+     "show": "\"बेटी की कॉपी ने\nफसल बचा ली!\"",
+     "who": 2
+    }
+   ],
+   "sfx": [
+    {
+     "type": "cheer",
+     "at": 1
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "bg": "classroom",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "confetti"
+   ],
+   "ai": "morning in a village school classroom, {MASTERJI} proudly pointing at {SONU} who stands in front of a blackboard with a chalk drawing of a plant and the sun, she smiles shyly, sunlight through the window",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 400,
+     "cloth": [
+      110,
+      110,
+      120
+     ],
+     "pose": "point",
+     "expr": "happy",
+     "mustache": false
+    },
+    {
+     "kind": "girl",
+     "x": 680,
+     "cloth": [
+      40,
+      60,
+      140
+     ],
+     "pose": "stand",
+     "expr": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "सोनू ने दिखाया, पढ़ाई सिर्फ़ परीक्षा के लिए नहीं, ज़िंदगी के लिए है!",
+     "show": "\"पढ़ाई ज़िंदगी\nके लिए है!\"",
+     "who": 0,
+     "voice": "man2"
+    },
+    {
+     "text": "और गोपाल काका? अब रोज़ शाम, रामू के आँगन में चाय पीने आते हैं।",
+     "show": "अब रोज़ शाम…\nएक साथ चाय"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell",
+     "at": 0.3
+    }
+   ],
+   "mood": "happy"
+  }
+ ]
+}

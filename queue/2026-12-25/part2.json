@@ -1,0 +1,330 @@
+{
+ "title": "पाले वाली रात",
+ "file": "Paale Wali Raat",
+ "part": 2,
+ "parts": 4,
+ "true_story": false,
+ "mood": "tense",
+ "hook": "आधी रात, मास्टरजी का दरवाज़ा!",
+ "cast": {
+  "RAMU": "Ramu, an Indian village farmer from Rajasthan about 45 years old, thin, with short black hair and a thick black moustache, wearing a maroon woollen sweater over a white kurta, a white dhoti and a grey muffler around his neck",
+  "KAMLA": "Kamla, an Indian village woman about 40 years old with her hair in a bun and a small red bindi, wearing an orange cotton saree with a brown woollen shawl",
+  "SONU": "Sonu, a 12-year-old Indian village girl with two black braids, bright eyes and a determined face, wearing a navy blue school sweater over a white shirt and a grey skirt",
+  "BHOLA": "Bhola, an 8-year-old Indian village boy with short messy black hair and chubby cheeks, wearing a yellow woollen sweater and brown trousers",
+  "MASTERJI": "Masterji, an Indian village school science teacher about 50 years old with neat grey hair, rectangular glasses and a clean-shaven face, wearing a grey woollen coat over a white shirt and black trousers",
+  "GOPAL": "Gopal kaka, an Indian village farmer about 62 years old with white hair, a big white moustache and a red Rajasthani turban, wearing a cream kurta, a white dhoti and a dark brown shawl"
+ },
+ "scenes": [
+  {
+   "bg": "field",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "stars"
+   ],
+   "ai": "night at the mustard field, {RAMU} walking away with his back turned, {SONU} with teary eyes holding her little brother {BHOLA}'s hand, starry sky, cold white mist",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 330,
+     "cloth": [
+      40,
+      60,
+      140
+     ],
+     "pose": "stand",
+     "expr": "cry"
+    },
+    {
+     "kind": "boy",
+     "x": 530,
+     "cloth": [
+      230,
+      190,
+      40
+     ],
+     "pose": "stand",
+     "expr": "sad"
+    },
+    {
+     "kind": "man",
+     "x": 790,
+     "cloth": [
+      130,
+      30,
+      50
+     ],
+     "pose": "stand",
+     "expr": "neutral",
+     "back": true
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "पापा मुड़े, और चुपचाप चले गए।",
+     "show": "पापा चुपचाप चले गए…"
+    },
+    {
+     "text": "भोला, चल! अब मास्टरजी ही पापा को समझा सकते हैं।",
+     "show": "\"भोला, चल!\nमास्टरजी समझाएँगे\"",
+     "who": 0
+    }
+   ],
+   "sfx": [],
+   "mood": "sad"
+  },
+  {
+   "bg": "village",
+   "time": "night",
+   "cam": "left",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "late night in a quiet village lane, {MASTERJI} opening a wooden door holding a lantern, surprised, {SONU} and {BHOLA} standing at the door shivering in the cold, a street lamp glowing",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 300,
+     "cloth": [
+      40,
+      60,
+      140
+     ],
+     "pose": "pray",
+     "expr": "sad"
+    },
+    {
+     "kind": "boy",
+     "x": 480,
+     "cloth": [
+      230,
+      190,
+      40
+     ],
+     "pose": "stand",
+     "expr": "sad"
+    },
+    {
+     "kind": "man",
+     "x": 730,
+     "cloth": [
+      110,
+      110,
+      120
+     ],
+     "pose": "hold",
+     "expr": "surprised",
+     "mustache": false
+    }
+   ],
+   "props": [
+    {
+     "type": "lantern",
+     "on": 2
+    }
+   ],
+   "lines": [
+    {
+     "text": "रात दस बजे, दोनों मास्टरजी के घर पहुँचे।",
+     "show": "रात 10 बजे…"
+    },
+    {
+     "text": "मास्टरजी, आज पाला पड़ेगा, और पापा मान नहीं रहे!",
+     "show": "\"आज पाला पड़ेगा…\nपापा मान नहीं रहे!\"",
+     "who": 0
+    },
+    {
+     "text": "चलो! फसल बचाने का यही वक़्त है।",
+     "show": "\"चलो! यही वक़्त है\"",
+     "who": 2,
+     "voice": "man2"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "knock",
+     "at": 0.2
+    },
+    {
+     "type": "door",
+     "at": 2
+    }
+   ],
+   "lights": [
+    [
+     760,
+     1350,
+     300
+    ]
+   ]
+  },
+  {
+   "bg": "field",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "stars"
+   ],
+   "ai": "night at the mustard field, {MASTERJI} explaining with one hand raised to {RAMU} who listens carefully, {SONU} standing hopeful beside them, lantern light, white mist over yellow flowers",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 300,
+     "cloth": [
+      130,
+      30,
+      50
+     ],
+     "pose": "think",
+     "expr": "neutral"
+    },
+    {
+     "kind": "man",
+     "x": 560,
+     "cloth": [
+      110,
+      110,
+      120
+     ],
+     "pose": "raise",
+     "expr": "happy",
+     "mustache": false
+    },
+    {
+     "kind": "girl",
+     "x": 800,
+     "cloth": [
+      40,
+      60,
+      140
+     ],
+     "pose": "stand",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "lantern",
+     "x": 900,
+     "y": 1720,
+     "s": 55
+    }
+   ],
+   "lines": [
+    {
+     "text": "रामू भाई, गीली मिट्टी रात भर गरमी पकड़े रहती है।",
+     "show": "\"गीली मिट्टी गरमी\nपकड़े रहती है\"",
+     "who": 1,
+     "voice": "man2"
+    },
+    {
+     "text": "और धुएँ की चादर, ठंड को फसल पर उतरने नहीं देती।",
+     "show": "\"धुएँ की चादर\nठंड को रोक लेती है\"",
+     "who": 1,
+     "voice": "man2"
+    },
+    {
+     "text": "ठीक है मास्टरजी… कोशिश करते हैं।",
+     "show": "\"ठीक है… कोशिश करते हैं\"",
+     "who": 0
+    }
+   ],
+   "sfx": [],
+   "mood": "hopeful",
+   "lights": [
+    [
+     900,
+     1650,
+     280
+    ]
+   ]
+  },
+  {
+   "bg": "field",
+   "time": "night",
+   "cam": "shake",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "stars"
+   ],
+   "ai": "night beside a small brick pump room at the edge of the field, {RAMU} pressing the switch of an old water pump but nothing happens, shocked face, {SONU} and {BHOLA} watching worried, frost forming on the grass",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 300,
+     "cloth": [
+      40,
+      60,
+      140
+     ],
+     "pose": "stand",
+     "expr": "surprised"
+    },
+    {
+     "kind": "man",
+     "x": 540,
+     "cloth": [
+      130,
+      30,
+      50
+     ],
+     "pose": "point",
+     "expr": "surprised"
+    },
+    {
+     "kind": "boy",
+     "x": 780,
+     "cloth": [
+      230,
+      190,
+      40
+     ],
+     "pose": "stand",
+     "expr": "sad"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "पापा ने दौड़कर ट्यूबवेल की मोटर चालू की…",
+     "show": "मोटर चालू की…"
+    },
+    {
+     "text": "पर मोटर से एक आवाज़ तक नहीं आई!",
+     "show": "पर मोटर नहीं चली!",
+     "pre": 0.5
+    },
+    {
+     "text": "पारा तीन डिग्री तक गिर चुका था। अब पानी कहाँ से आएगा?",
+     "show": "पारा 3 डिग्री…\nअब पानी कहाँ से?",
+     "pre": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "type": "snap",
+     "at": 1.5
+    },
+    {
+     "type": "heartbeat",
+     "at": 4
+    }
+   ],
+   "mood": "tense"
+  }
+ ]
+}
