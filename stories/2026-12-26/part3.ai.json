@@ -1,0 +1,280 @@
+{
+ "title": "जंगल की माँ तुलसी",
+ "file": "Jungle Ki Maa Tulsi",
+ "part": 3,
+ "parts": 4,
+ "true_story": true,
+ "mood": "hopeful",
+ "hook": "धूप हो या बारिश, रुकी नहीं!",
+ "cast": {
+  "TULSIGIRL": "little Tulsi, an 8-year-old Indian Halakki tribal girl from coastal Karnataka with dark skin, black hair tied in a small bun, big bright eyes, barefoot, wearing a dark green cotton saree draped in the Halakki style tied over one shoulder and several strings of colourful bead necklaces",
+  "MOTHER": "Tulsi's mother, an Indian Halakki tribal woman about 35 years old with dark skin, black hair in a bun, a kind tired face, barefoot, wearing a dark red cotton saree draped in the Halakki style tied over one shoulder and many strings of bead necklaces",
+  "TULSI": "Tulsi as a 30-year-old Indian Halakki tribal woman with dark skin, black hair in a bun, strong arms, barefoot, wearing a dark green cotton saree draped in the Halakki style tied over one shoulder and several layers of colourful bead necklaces",
+  "REDDY": "A. N. Yellappa Reddy, an Indian forest officer about 45 years old with short black hair, a black moustache and rectangular glasses, wearing a khaki forest department uniform shirt and khaki trousers",
+  "OLDTULSI": "Tulsi Gowda as a 75-year-old Indian Halakki tribal grandmother with wrinkled dark skin, silver-white hair in a small bun, a gentle smile, barefoot, wearing a dark green cotton saree draped in the Halakki style tied over one shoulder and many layers of colourful bead necklaces around her neck"
+ },
+ "scenes": [
+  {
+   "bg": "hill",
+   "time": "morning",
+   "cam": "right",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "clouds",
+    "birds"
+   ],
+   "ai": "morning on a bare hillside, {TULSI} digging small pits and planting tiny saplings in a long row, hundreds of saplings behind her, fresh morning light",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 560,
+     "cloth": [
+      40,
+      120,
+      70
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "plant",
+     "x": 250,
+     "y": 1740,
+     "s": 50
+    },
+    {
+     "type": "plant",
+     "x": 860,
+     "y": 1740,
+     "s": 55
+    }
+   ],
+   "lines": [
+    {
+     "text": "धूप हो या बारिश, तुलसी रुकी नहीं।",
+     "show": "धूप हो या बारिश…\nरुकी नहीं!"
+    },
+    {
+     "text": "एक पौधा, फिर दस, फिर सैकड़ों, फिर हज़ारों।",
+     "show": "एक… दस… सैकड़ों…\nहज़ारों पौधे!"
+    }
+   ],
+   "sfx": [],
+   "image": "aicache/p3s0.jpg"
+  },
+  {
+   "bg": "field",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "rain"
+   ],
+   "ai": "monsoon day in the nursery, light rain falling, {TULSI} gently holding a drooping sapling in both hands like a baby, smiling softly, wet green leaves around",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "cloth": [
+      40,
+      120,
+      70
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "plant",
+     "on": 0,
+     "s": 45
+    }
+   ],
+   "lines": [
+    {
+     "text": "कोई पौधा मुरझाता, तो वो उसे ऐसे सँभालतीं, जैसे माँ अपने बच्चे को।",
+     "show": "जैसे माँ\nअपने बच्चे को"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "thunder",
+     "at": 0.3
+    }
+   ],
+   "mood": "emotional",
+   "image": "aicache/p3s1.jpg"
+  },
+  {
+   "bg": "field",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "morning in the forest nursery, {REDDY} in khaki uniform watching in amazement as {TULSI} grafts a branch onto a young plant, rows of healthy saplings around them",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 380,
+     "cloth": [
+      170,
+      150,
+      100
+     ],
+     "pose": "think",
+     "expr": "surprised"
+    },
+    {
+     "kind": "woman",
+     "x": 680,
+     "cloth": [
+      40,
+      120,
+      70
+     ],
+     "pose": "hold",
+     "expr": "neutral"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "साल उन्नीस सौ तिरासी। वन अधिकारी, यल्लप्पा रेड्डी, नर्सरी पहुँचे।",
+     "show": "1983…\nवन अधिकारी यल्लप्पा रेड्डी"
+    },
+    {
+     "text": "तुलसी का काम देखकर, वो दंग रह गए।",
+     "show": "देखकर\nदंग रह गए!"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.4
+    }
+   ],
+   "image": "aicache/p3s2.jpg"
+  },
+  {
+   "bg": "office",
+   "time": "day",
+   "cam": "left",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "confetti"
+   ],
+   "ai": "a simple forest department office with files on a wooden table, {REDDY} speaking with admiration and gesturing towards {TULSI}, who stands shyly with folded hands, daylight through the window",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 380,
+     "cloth": [
+      170,
+      150,
+      100
+     ],
+     "pose": "point",
+     "expr": "happy"
+    },
+    {
+     "kind": "woman",
+     "x": 680,
+     "cloth": [
+      40,
+      120,
+      70
+     ],
+     "pose": "pray",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "x": 540,
+     "y": 1720,
+     "s": 80,
+     "front": false
+    }
+   ],
+   "lines": [
+    {
+     "text": "बाद में रेड्डी ने कहा, उसके हाथों में, कुछ जादू था।",
+     "show": "\"उसके हाथों में\nजादू था\""
+    },
+    {
+     "text": "उन्नीस सौ छियासी में, तुलसी को, इंदिरा प्रियदर्शिनी वृक्षमित्र पुरस्कार मिला।",
+     "show": "1986…\nवृक्षमित्र पुरस्कार"
+    },
+    {
+     "text": "और दशकों की दिहाड़ी के बाद, पक्की नौकरी भी।",
+     "show": "आखिर…\nपक्की नौकरी!"
+    }
+   ],
+   "sfx": [],
+   "mood": "happy",
+   "image": "aicache/p3s3.jpg"
+  },
+  {
+   "bg": "village",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds"
+   ],
+   "ai": "sunset at the village, {TULSI} now older with a few grey hairs, standing at the edge of a lush green forest she planted, looking back thoughtfully, orange sky",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "cloth": [
+      40,
+      120,
+      70
+     ],
+     "pose": "think",
+     "expr": "neutral"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "फिर एक दिन, रिटायरमेंट आ गया।",
+     "show": "फिर आया…\nरिटायरमेंट"
+    },
+    {
+     "text": "तो क्या अब, जंगल की ये माँ, आराम करेगी?",
+     "show": "क्या अब जंगल की माँ\nआराम करेगी?",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 1.0
+    }
+   ],
+   "mood": "tense",
+   "image": "aicache/p3s4.jpg"
+  }
+ ]
+}
