@@ -1,0 +1,211 @@
+{
+ "title": "जंगल की माँ तुलसी",
+ "file": "Jungle Ki Maa Tulsi",
+ "part": 4,
+ "parts": 4,
+ "true_story": true,
+ "mood": "emotional",
+ "hook": "रिटायर हुईं, पर रुकी नहीं!",
+ "moral": "एक पेड़ लगाना…\nआने वाली पीढ़ियों को साँस देना है",
+ "moral_spoken": "एक पेड़ लगाना, आने वाली पीढ़ियों को साँस देना है।",
+ "cast": {
+  "TULSIGIRL": "little Tulsi, an 8-year-old Indian Halakki tribal girl from coastal Karnataka with dark skin, black hair tied in a small bun, big bright eyes, barefoot, wearing a dark green cotton saree draped in the Halakki style tied over one shoulder and several strings of colourful bead necklaces",
+  "MOTHER": "Tulsi's mother, an Indian Halakki tribal woman about 35 years old with dark skin, black hair in a bun, a kind tired face, barefoot, wearing a dark red cotton saree draped in the Halakki style tied over one shoulder and many strings of bead necklaces",
+  "TULSI": "Tulsi as a 30-year-old Indian Halakki tribal woman with dark skin, black hair in a bun, strong arms, barefoot, wearing a dark green cotton saree draped in the Halakki style tied over one shoulder and several layers of colourful bead necklaces",
+  "REDDY": "A. N. Yellappa Reddy, an Indian forest officer about 45 years old with short black hair, a black moustache and rectangular glasses, wearing a khaki forest department uniform shirt and khaki trousers",
+  "OLDTULSI": "Tulsi Gowda as a 75-year-old Indian Halakki tribal grandmother with wrinkled dark skin, silver-white hair in a small bun, a gentle smile, barefoot, wearing a dark green cotton saree draped in the Halakki style tied over one shoulder and many layers of colourful bead necklaces around her neck"
+ },
+ "scenes": [
+  {
+   "bg": "hill",
+   "time": "morning",
+   "cam": "right",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds",
+    "motes"
+   ],
+   "ai": "misty morning in a lush green forest, {OLDTULSI} walking barefoot with a cloth bag of seeds on her shoulder, picking up seeds from the forest floor, birds in the trees",
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "x": 560,
+     "cloth": [
+      40,
+      120,
+      70
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "bag",
+     "on": 0,
+     "s": 45
+    }
+   ],
+   "lines": [
+    {
+     "text": "रिटायर होकर भी, तुलसी, रोज़ जंगल जातीं।",
+     "show": "रिटायर होकर भी…\nरोज़ जंगल!"
+    },
+    {
+     "text": "नंगे पाँव, बीज बटोरतीं, और पौधे लगातीं।",
+     "show": "नंगे पाँव…\nबीज और पौधे"
+    }
+   ],
+   "sfx": [],
+   "mood": "hopeful"
+  },
+  {
+   "bg": "field",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "sparkles"
+   ],
+   "ai": "bright day in a big green nursery, {OLDTULSI} sitting among hundreds of young saplings, touching a leaf and smiling, sunlight",
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "x": 540,
+     "cloth": [
+      40,
+      120,
+      70
+     ],
+     "pose": "point",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "plant",
+     "x": 260,
+     "y": 1740,
+     "s": 70
+    },
+    {
+     "type": "plant",
+     "x": 830,
+     "y": 1740,
+     "s": 65
+    }
+   ],
+   "lines": [
+    {
+     "text": "तीन सौ से ज़्यादा पौधों की पहचान, और तीस हज़ार से ज़्यादा पौधे, अपने हाथों से।",
+     "show": "300+ पौधों की पहचान\n30,000+ पौधे लगाए"
+    },
+    {
+     "text": "लोग उन्हें कहने लगे, जंगल का विश्वकोश।",
+     "show": "\"जंगल का\nविश्वकोश\""
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "stage",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "confetti"
+   ],
+   "ai": "a grand ceremonial hall with a red carpet and chandeliers, {OLDTULSI} barefoot in her green Halakki saree and bead necklaces, holding a medal with folded hands, guests in the blurred background clapping, warm golden light",
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "x": 540,
+     "cloth": [
+      40,
+      120,
+      70
+     ],
+     "pose": "pray",
+     "expr": "joy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "आठ नवंबर, दो हज़ार इक्कीस। राष्ट्रपति भवन।",
+     "show": "8 नवंबर 2021…\nराष्ट्रपति भवन"
+    },
+    {
+     "text": "पद्मश्री लेने वो वैसे ही पहुँचीं, नंगे पाँव, अपने पारंपरिक लिबास में।",
+     "show": "पद्मश्री…\nनंगे पाँव!"
+    },
+    {
+     "text": "पूरे देश ने, वो तस्वीर, सलाम के साथ देखी।",
+     "show": "पूरे देश का\nसलाम"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "cheer",
+     "at": 0.5
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "bg": "hill",
+   "time": "sunset",
+   "cam": "out",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "leaves",
+    "birds"
+   ],
+   "ai": "peaceful sunset in a vast green forest of tall trees, {OLDTULSI} sitting in the shade of a huge old tree with wide branches, eyes gently closed with a serene smile, golden light through leaves",
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "x": 540,
+     "cloth": [
+      40,
+      120,
+      70
+     ],
+     "pose": "pray",
+     "expr": "closed"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "सोलह दिसंबर, दो हज़ार चौबीस को, छियासी साल की उम्र में, वो विदा हो गईं।",
+     "show": "16 दिसंबर 2024…\n86 साल की उम्र में विदा"
+    },
+    {
+     "text": "पर उनके लगाए पेड़, आज भी, हर साँस में, ज़िंदा हैं।",
+     "show": "उनके पेड़…\nआज भी ज़िंदा हैं",
+     "pre": 0.3
+    }
+   ],
+   "sfx": [],
+   "mood": "emotional"
+  }
+ ]
+}

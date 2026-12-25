@@ -1,0 +1,271 @@
+{
+ "title": "जंगल की माँ तुलसी",
+ "file": "Jungle Ki Maa Tulsi",
+ "part": 1,
+ "parts": 4,
+ "true_story": true,
+ "mood": "hopeful",
+ "hook": "नंगे पाँव राष्ट्रपति भवन में!",
+ "cast": {
+  "TULSIGIRL": "little Tulsi, an 8-year-old Indian Halakki tribal girl from coastal Karnataka with dark skin, black hair tied in a small bun, big bright eyes, barefoot, wearing a dark green cotton saree draped in the Halakki style tied over one shoulder and several strings of colourful bead necklaces",
+  "MOTHER": "Tulsi's mother, an Indian Halakki tribal woman about 35 years old with dark skin, black hair in a bun, a kind tired face, barefoot, wearing a dark red cotton saree draped in the Halakki style tied over one shoulder and many strings of bead necklaces",
+  "TULSI": "Tulsi as a 30-year-old Indian Halakki tribal woman with dark skin, black hair in a bun, strong arms, barefoot, wearing a dark green cotton saree draped in the Halakki style tied over one shoulder and several layers of colourful bead necklaces",
+  "REDDY": "A. N. Yellappa Reddy, an Indian forest officer about 45 years old with short black hair, a black moustache and rectangular glasses, wearing a khaki forest department uniform shirt and khaki trousers",
+  "OLDTULSI": "Tulsi Gowda as a 75-year-old Indian Halakki tribal grandmother with wrinkled dark skin, silver-white hair in a small bun, a gentle smile, barefoot, wearing a dark green cotton saree draped in the Halakki style tied over one shoulder and many layers of colourful bead necklaces around her neck"
+ },
+ "scenes": [
+  {
+   "bg": "stage",
+   "time": "day",
+   "cam": "shake",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "sparkles"
+   ],
+   "ai": "a grand ceremonial hall with a long red carpet and chandeliers, {OLDTULSI} walking barefoot down the red carpet with folded hands and a calm smile, well-dressed guests in the blurred background looking at her in surprise, warm bright light",
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "x": 540,
+     "cloth": [
+      40,
+      120,
+      70
+     ],
+     "pose": "pray",
+     "expr": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "राष्ट्रपति भवन में, एक दादी, नंगे पाँव चल रही थीं!",
+     "show": "राष्ट्रपति भवन…\nनंगे पाँव दादी!"
+    },
+    {
+     "text": "न जूते, न चप्पल। गले में बस, मोतियों की मालाएँ।",
+     "show": "न जूते, न चप्पल…"
+    },
+    {
+     "text": "ये थीं, कर्नाटक की तुलसी गौड़ा।",
+     "show": "कर्नाटक की\nतुलसी गौड़ा"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.2
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "bg": "village",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds"
+   ],
+   "ai": "morning in Honnalli, a small tribal village in Uttara Kannada, Karnataka, mud houses with tiled roofs among coconut and areca palms, {MOTHER} holding the hand of a sad {TULSIGIRL} outside their hut, soft misty light",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 400,
+     "cloth": [
+      150,
+      40,
+      40
+     ],
+     "pose": "hold",
+     "expr": "sad"
+    },
+    {
+     "kind": "girl",
+     "x": 650,
+     "cloth": [
+      40,
+      120,
+      70
+     ],
+     "pose": "stand",
+     "expr": "sad"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "कहानी शुरू होती है, उत्तर कन्नड़ के होन्नल्ली गाँव से।",
+     "show": "होन्नल्ली गाँव\nउत्तर कन्नड़"
+    },
+    {
+     "text": "हलक्की आदिवासी परिवार की तुलसी, बहुत छोटी थीं, जब पिता चल बसे।",
+     "show": "बहुत छोटी उम्र में…\nपिता चल बसे"
+    }
+   ],
+   "sfx": [],
+   "mood": "sad"
+  },
+  {
+   "bg": "hill",
+   "time": "day",
+   "cam": "right",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "leaves"
+   ],
+   "ai": "daytime in a thick green rainforest of the Western Ghats, {MOTHER} and {TULSIGIRL} walking barefoot on a forest path carrying bundles of dry firewood on their heads, sunlight through tall trees",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 380,
+     "cloth": [
+      150,
+      40,
+      40
+     ],
+     "pose": "hold",
+     "expr": "neutral"
+    },
+    {
+     "kind": "girl",
+     "x": 640,
+     "cloth": [
+      40,
+      120,
+      70
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "स्कूल कभी नहीं गईं। माँ के साथ, रोज़ जंगल में लकड़ियाँ बीनने जातीं।",
+     "show": "स्कूल कभी नहीं गईं…\nरोज़ जंगल"
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "bg": "field",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "motes"
+   ],
+   "ai": "sunset under a huge old banyan-like tree at the edge of the forest, {MOTHER} kneeling and showing big seeds in her open palm to {TULSIGIRL}, who looks at them with wonder, golden orange light",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 400,
+     "cloth": [
+      150,
+      40,
+      40
+     ],
+     "pose": "point",
+     "expr": "happy"
+    },
+    {
+     "kind": "girl",
+     "x": 650,
+     "cloth": [
+      40,
+      120,
+      70
+     ],
+     "pose": "think",
+     "expr": "surprised"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "माँ ने सिखाया, बीज हमेशा, बड़े और तंदुरुस्त पेड़ से लो।",
+     "show": "बीज हमेशा…\nबड़े, तंदुरुस्त पेड़ से!"
+    },
+    {
+     "text": "नन्ही तुलसी ने, ये बात, दिल में बाँध ली।",
+     "show": "ये बात\nदिल में बाँध ली"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "village",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "stars",
+    "fireflies"
+   ],
+   "ai": "night in the tribal village, {TULSIGIRL} sitting alone on the doorstep of her mud hut beside a small oil lantern, looking at the dark hills, stars in the sky, slightly worried face",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 580,
+     "cloth": [
+      40,
+      120,
+      70
+     ],
+     "pose": "think",
+     "expr": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "lantern",
+     "x": 360,
+     "y": 1740,
+     "s": 60
+    }
+   ],
+   "lines": [
+    {
+     "text": "पर आगे, ज़िंदगी, एक और बड़ा दुख लाने वाली थी…",
+     "show": "पर आगे…\nएक और बड़ा दुख!",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 1.2
+    }
+   ],
+   "mood": "tense",
+   "lights": [
+    [
+     360,
+     1700,
+     260
+    ]
+   ]
+  }
+ ]
+}
