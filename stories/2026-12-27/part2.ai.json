@@ -1,0 +1,294 @@
+{
+ "title": "अम्मा की सिलाई मशीन",
+ "file": "Amma Ki Silai Machine",
+ "part": 2,
+ "parts": 4,
+ "true_story": false,
+ "mood": "tense",
+ "hook": "मशीन टूट गई!",
+ "cast": {
+  "SHANTI": "Shanti, an Indian small-town tailor woman about 42 years old with her black hair in a long plait and a small red bindi, wearing a green cotton saree with a yellow border and a yellow measuring tape hanging around her neck",
+  "ARJUN": "Arjun, a 14-year-old Indian boy with short neatly combed black hair and thin face, wearing a light blue school shirt and dark navy blue trousers",
+  "PRINCIPAL": "the school principal, an Indian man about 55 years old with short grey hair and thin metal glasses, wearing a beige kurta with a dark brown Nehru jacket",
+  "ROHIT": "Rohit, a 14-year-old Indian boy with spiky black hair and a round face, wearing a red t-shirt and blue jeans",
+  "MEENA": "Meena, a 14-year-old Indian girl with two long black braids tied with red ribbons, wearing a yellow salwar kameez with a white dupatta",
+  "SALIM": "Salim chacha, an Indian sewing-machine mechanic about 65 years old with a short white beard and round glasses, wearing a grey kurta pajama"
+ },
+ "scenes": [
+  {
+   "bg": "room",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "motes"
+   ],
+   "ai": "early morning in the tailor's room, {SHANTI} with tired red eyes still trying to fix the broken sewing machine with a small screwdriver, {ARJUN} just woken up, standing and watching her with a guilty face",
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 300,
+     "cloth": [
+      120,
+      170,
+      230
+     ],
+     "pose": "stand",
+     "expr": "sad"
+    },
+    {
+     "kind": "woman",
+     "x": 600,
+     "cloth": [
+      40,
+      140,
+      80
+     ],
+     "pose": "hold",
+     "expr": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "x": 820,
+     "y": 1720,
+     "s": 90,
+     "front": true
+    }
+   ],
+   "lines": [
+    {
+     "text": "सुबह तक अम्मा सोई ही नहीं थीं।",
+     "show": "अम्मा सोई ही नहीं…"
+    },
+    {
+     "text": "अम्मा… आप रात भर जागीं? मेरे लिए?",
+     "show": "\"आप रात भर जागीं?\"",
+     "who": 0
+    },
+    {
+     "text": "जलसा तेरे स्कूल का है, बेटा। पोशाकें तो बनेंगी।",
+     "show": "\"पोशाकें तो बनेंगी।\"",
+     "who": 1
+    }
+   ],
+   "sfx": [],
+   "mood": "emotional",
+   "image": "aicache/p2s0.jpg"
+  },
+  {
+   "bg": "street",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "daytime on a small-town market street at a tiny sewing machine repair shop, {ARJUN} holding the broken machine head, {SALIM} behind the shop counter shaking his head with a sorry face",
+   "chars": [
+    {
+     "kind": "oldman",
+     "x": 330,
+     "cloth": [
+      140,
+      140,
+      140
+     ],
+     "pose": "think",
+     "expr": "sad",
+     "y": 1720
+    },
+    {
+     "kind": "boy",
+     "x": 700,
+     "cloth": [
+      120,
+      170,
+      230
+     ],
+     "pose": "hold",
+     "expr": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "stall",
+     "x": 330,
+     "s": 110,
+     "color": [
+      60,
+      110,
+      170
+     ]
+    },
+    {
+     "type": "sign",
+     "x": 760,
+     "y": 1130,
+     "s": 80,
+     "w": 2.2,
+     "h": 1.2,
+     "text": "सलीम\nमशीन रिपेयर",
+     "fs": 46
+    }
+   ],
+   "lines": [
+    {
+     "text": "पुर्ज़ा शहर से आएगा, बेटा। दो दिन लगेंगे।",
+     "show": "\"दो दिन लगेंगे…\"",
+     "who": 0
+    },
+    {
+     "text": "दो दिन? पर जलसा तो परसों है!",
+     "show": "\"जलसा तो परसों है!\"",
+     "who": 1
+    }
+   ],
+   "sfx": [
+    {
+     "type": "horn",
+     "at": 0.5
+    }
+   ],
+   "image": "aicache/p2s1.jpg"
+  },
+  {
+   "bg": "street",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "the repair shop, {SALIM} smiling and pointing to an old black foot-pedal sewing machine with an iron stand, {ARJUN} looking at it with hope and determination",
+   "chars": [
+    {
+     "kind": "oldman",
+     "x": 330,
+     "cloth": [
+      140,
+      140,
+      140
+     ],
+     "pose": "point",
+     "expr": "happy",
+     "y": 1720
+    },
+    {
+     "kind": "boy",
+     "x": 680,
+     "cloth": [
+      120,
+      170,
+      230
+     ],
+     "pose": "raise",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "stall",
+     "x": 330,
+     "s": 110,
+     "color": [
+      60,
+      110,
+      170
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "text": "एक रास्ता है… मेरी पुरानी पैर वाली मशीन ले जा।",
+     "show": "\"मेरी पुरानी मशीन\nले जा!\"",
+     "who": 0
+    },
+    {
+     "text": "मैं चलाऊँगा, चाचा! अम्मा से सीखूँगा।",
+     "show": "\"मैं चलाऊँगा, चाचा!\"",
+     "who": 1
+    }
+   ],
+   "sfx": [],
+   "mood": "hopeful",
+   "image": "aicache/p2s2.jpg"
+  },
+  {
+   "bg": "room",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "motes"
+   ],
+   "ai": "sunset light through the window of the tailor's room, {SHANTI} standing behind {ARJUN} and guiding his hands as he sews on an old foot-pedal sewing machine, both concentrating, colourful costumes piled up",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 340,
+     "cloth": [
+      40,
+      140,
+      80
+     ],
+     "pose": "point",
+     "expr": "happy"
+    },
+    {
+     "kind": "boy",
+     "x": 620,
+     "cloth": [
+      120,
+      170,
+      230
+     ],
+     "pose": "hold",
+     "expr": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "x": 820,
+     "y": 1720,
+     "s": 90,
+     "front": true
+    }
+   ],
+   "lines": [
+    {
+     "text": "जिस काम पर अर्जुन शर्माता था, आज वही सीख रहा था।",
+     "show": "जिस काम पर शर्माता था…\nआज वही सीख रहा था"
+    },
+    {
+     "text": "अम्मा, सिर्फ़ बारह बनीं… अट्ठाईस बाक़ी हैं!",
+     "show": "\"सिर्फ़ 12 बनीं…\n28 बाक़ी!\"",
+     "who": 1
+    },
+    {
+     "text": "और कल आखिरी दिन था… क्या दो लोग इतनी पोशाकें सिल पाएँगे?",
+     "show": "कल आखिरी दिन…\nक्या सिल पाएँगे?",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 3
+    }
+   ],
+   "mood": "tense",
+   "image": "aicache/p2s3.jpg"
+  }
+ ]
+}
