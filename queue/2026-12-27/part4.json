@@ -1,0 +1,285 @@
+{
+ "title": "अम्मा की सिलाई मशीन",
+ "file": "Amma Ki Silai Machine",
+ "part": 4,
+ "parts": 4,
+ "true_story": false,
+ "mood": "emotional",
+ "hook": "चालीसवीं पोशाक कहाँ से?",
+ "moral": "कोई काम छोटा नहीं होता…\nछोटी होती है सोच",
+ "moral_spoken": "कोई काम छोटा नहीं होता… छोटी होती है सोच।",
+ "cast": {
+  "SHANTI": "Shanti, an Indian small-town tailor woman about 42 years old with her black hair in a long plait and a small red bindi, wearing a green cotton saree with a yellow border and a yellow measuring tape hanging around her neck",
+  "ARJUN": "Arjun, a 14-year-old Indian boy with short neatly combed black hair and thin face, wearing a light blue school shirt and dark navy blue trousers",
+  "PRINCIPAL": "the school principal, an Indian man about 55 years old with short grey hair and thin metal glasses, wearing a beige kurta with a dark brown Nehru jacket",
+  "ROHIT": "Rohit, a 14-year-old Indian boy with spiky black hair and a round face, wearing a red t-shirt and blue jeans",
+  "MEENA": "Meena, a 14-year-old Indian girl with two long black braids tied with red ribbons, wearing a yellow salwar kameez with a white dupatta",
+  "SALIM": "Salim chacha, an Indian sewing-machine mechanic about 65 years old with a short white beard and round glasses, wearing a grey kurta pajama"
+ },
+ "scenes": [
+  {
+   "bg": "room",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "sparkles"
+   ],
+   "ai": "morning in the tailor's room, {SHANTI} lifting a beautiful red silk wedding dupatta with golden border from an old tin trunk, {ARJUN} beside her shocked and emotional",
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 320,
+     "cloth": [
+      120,
+      170,
+      230
+     ],
+     "pose": "stand",
+     "expr": "surprised"
+    },
+    {
+     "kind": "woman",
+     "x": 620,
+     "cloth": [
+      40,
+      140,
+      80
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "अम्मा ने पुराना संदूक खोला, और अपनी शादी की लाल चुनरी निकाली।",
+     "show": "शादी की लाल चुनरी…"
+    },
+    {
+     "text": "अम्मा, ये तो आपकी सबसे प्यारी चीज़ है!",
+     "show": "\"ये तो आपकी\nसबसे प्यारी चीज़ है!\"",
+     "who": 0
+    },
+    {
+     "text": "बच्चों की मुस्कान से प्यारी नहीं, बेटा।",
+     "show": "\"बच्चों की मुस्कान\nसे प्यारी नहीं।\"",
+     "who": 1
+    }
+   ],
+   "sfx": [],
+   "mood": "emotional"
+  },
+  {
+   "bg": "stage",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "confetti"
+   ],
+   "ai": "a school annual function on a decorated stage, exactly three children in bright colourful costumes dancing happily, one girl wearing a shining red costume with a golden border, confetti in the air, {ARJUN} watching proudly",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 300,
+     "cloth": [
+      230,
+      190,
+      40
+     ],
+     "pose": "wave",
+     "expr": "joy"
+    },
+    {
+     "kind": "boy",
+     "x": 540,
+     "cloth": [
+      200,
+      40,
+      40
+     ],
+     "pose": "raise",
+     "expr": "joy"
+    },
+    {
+     "kind": "boy",
+     "x": 780,
+     "cloth": [
+      120,
+      170,
+      230
+     ],
+     "pose": "stand",
+     "expr": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "जलसे में चालीसों बच्चे रंग-बिरंगी पोशाकों में चमक रहे थे।",
+     "show": "40 बच्चे…\nरंग-बिरंगी पोशाकें!"
+    },
+    {
+     "text": "और सबसे सुंदर थी, लाल चुनरी वाली पोशाक।",
+     "show": "सबसे सुंदर…\nलाल चुनरी वाली!"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "cheer",
+     "at": 0.5
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "bg": "stage",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "sparkles"
+   ],
+   "ai": "on the school stage holding a microphone, {PRINCIPAL} pointing proudly at {SHANTI}, who stands shyly with folded hands, {ARJUN} beside her smiling proudly with his hand on his chest",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 250,
+     "cloth": [
+      120,
+      80,
+      40
+     ],
+     "pose": "point",
+     "expr": "happy",
+     "mustache": true
+    },
+    {
+     "kind": "woman",
+     "x": 520,
+     "cloth": [
+      40,
+      140,
+      80
+     ],
+     "pose": "pray",
+     "expr": "happy"
+    },
+    {
+     "kind": "boy",
+     "x": 780,
+     "cloth": [
+      120,
+      170,
+      230
+     ],
+     "pose": "raise",
+     "expr": "joy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "ये सारी पोशाकें शांति जी ने बनाई हैं!",
+     "show": "\"ये पोशाकें\nशांति जी ने बनाई हैं!\"",
+     "who": 0
+    },
+    {
+     "text": "मेरी अम्मा दर्ज़ी हैं… और मुझे उन पर गर्व है!",
+     "show": "\"मेरी अम्मा दर्ज़ी हैं…\nमुझे गर्व है!\"",
+     "who": 2
+    }
+   ],
+   "sfx": [
+    {
+     "type": "cheer",
+     "at": 2.5
+    }
+   ],
+   "mood": "emotional"
+  },
+  {
+   "bg": "street",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds",
+    "leaves"
+   ],
+   "ai": "golden sunset on a small-town street, {SHANTI} hugging {ARJUN} warmly, {MEENA} and {ROHIT} smiling beside them, everyone happy",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 230,
+     "cloth": [
+      230,
+      190,
+      40
+     ],
+     "pose": "wave",
+     "expr": "happy"
+    },
+    {
+     "kind": "woman",
+     "x": 450,
+     "cloth": [
+      40,
+      140,
+      80
+     ],
+     "pose": "hold",
+     "expr": "joy"
+    },
+    {
+     "kind": "boy",
+     "x": 650,
+     "cloth": [
+      120,
+      170,
+      230
+     ],
+     "pose": "stand",
+     "expr": "joy"
+    },
+    {
+     "kind": "boy",
+     "x": 860,
+     "cloth": [
+      200,
+      40,
+      40
+     ],
+     "pose": "wave",
+     "expr": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "उस दिन रोहित ने भी सिर झुकाकर कहा, शुक्रिया आंटी।",
+     "show": "\"शुक्रिया, आंटी!\""
+    },
+    {
+     "text": "और अर्जुन ने सीखा… कोई काम छोटा नहीं होता।",
+     "show": "कोई काम\nछोटा नहीं होता"
+    }
+   ],
+   "sfx": [],
+   "mood": "hopeful"
+  }
+ ]
+}

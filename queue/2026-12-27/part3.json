@@ -1,0 +1,309 @@
+{
+ "title": "अम्मा की सिलाई मशीन",
+ "file": "Amma Ki Silai Machine",
+ "part": 3,
+ "parts": 4,
+ "true_story": false,
+ "mood": "tense",
+ "hook": "बिजली गुल… 28 पोशाकें बाक़ी!",
+ "cast": {
+  "SHANTI": "Shanti, an Indian small-town tailor woman about 42 years old with her black hair in a long plait and a small red bindi, wearing a green cotton saree with a yellow border and a yellow measuring tape hanging around her neck",
+  "ARJUN": "Arjun, a 14-year-old Indian boy with short neatly combed black hair and thin face, wearing a light blue school shirt and dark navy blue trousers",
+  "PRINCIPAL": "the school principal, an Indian man about 55 years old with short grey hair and thin metal glasses, wearing a beige kurta with a dark brown Nehru jacket",
+  "ROHIT": "Rohit, a 14-year-old Indian boy with spiky black hair and a round face, wearing a red t-shirt and blue jeans",
+  "MEENA": "Meena, a 14-year-old Indian girl with two long black braids tied with red ribbons, wearing a yellow salwar kameez with a white dupatta",
+  "SALIM": "Salim chacha, an Indian sewing-machine mechanic about 65 years old with a short white beard and round glasses, wearing a grey kurta pajama"
+ },
+ "scenes": [
+  {
+   "bg": "room",
+   "time": "night",
+   "cam": "shake",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "rain"
+   ],
+   "ai": "stormy rainy night, the power has gone out in the tailor's room, {ARJUN} lighting a lantern, {SHANTI} sitting with an unfinished costume and a worried face, rain at the window",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 320,
+     "cloth": [
+      40,
+      140,
+      80
+     ],
+     "pose": "hold",
+     "expr": "sad"
+    },
+    {
+     "kind": "boy",
+     "x": 640,
+     "cloth": [
+      120,
+      170,
+      230
+     ],
+     "pose": "hold",
+     "expr": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "lantern",
+     "on": 1
+    }
+   ],
+   "lines": [
+    {
+     "text": "आखिरी रात… तेज़ बारिश, और बिजली चली गई!",
+     "show": "आखिरी रात…\nबिजली चली गई!"
+    },
+    {
+     "text": "अँधेरे में सुई कैसे दिखेगी, बेटा?",
+     "show": "\"सुई कैसे दिखेगी?\"",
+     "who": 0
+    },
+    {
+     "text": "लालटेन है न, अम्मा। हम रुकेंगे नहीं।",
+     "show": "\"हम रुकेंगे नहीं!\"",
+     "who": 1
+    }
+   ],
+   "sfx": [
+    {
+     "type": "thunder",
+     "at": 0.3
+    }
+   ],
+   "lights": [
+    [
+     680,
+     1350,
+     300
+    ]
+   ]
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "rain"
+   ],
+   "ai": "rainy night at the open door of the tailor's house, {MEENA} and {ROHIT} standing wet in the rain holding a small sewing box, {ARJUN} surprised at the door",
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 280,
+     "cloth": [
+      120,
+      170,
+      230
+     ],
+     "pose": "stand",
+     "expr": "surprised"
+    },
+    {
+     "kind": "girl",
+     "x": 540,
+     "cloth": [
+      230,
+      190,
+      40
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    },
+    {
+     "kind": "boy",
+     "x": 790,
+     "cloth": [
+      200,
+      40,
+      40
+     ],
+     "pose": "stand",
+     "expr": "sad"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "तभी दरवाज़े पर दस्तक हुई। मीना और रोहित खड़े थे!",
+     "show": "दरवाज़े पर…\nमीना और रोहित!"
+    },
+    {
+     "text": "सलीम चाचा ने बताया। हम मदद करने आए हैं!",
+     "show": "\"हम मदद करने आए हैं!\"",
+     "who": 1
+    },
+    {
+     "text": "मुझे माफ़ कर दे, यार। बटन तो मैं भी टाँक सकता हूँ।",
+     "show": "\"मुझे माफ़ कर दे, यार।\"",
+     "who": 2
+    }
+   ],
+   "sfx": [
+    {
+     "type": "knock",
+     "at": 0.2
+    }
+   ],
+   "mood": "emotional"
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "motes"
+   ],
+   "ai": "late night in the lantern-lit tailor's room, {SHANTI} sewing, {MEENA} cutting cloth and {ROHIT} stitching buttons, {ARJUN} pressing a costume, exactly four people working together and smiling, bright costumes everywhere",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 230,
+     "cloth": [
+      40,
+      140,
+      80
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    },
+    {
+     "kind": "girl",
+     "x": 440,
+     "cloth": [
+      230,
+      190,
+      40
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    },
+    {
+     "kind": "boy",
+     "x": 640,
+     "cloth": [
+      200,
+      40,
+      40
+     ],
+     "pose": "hold",
+     "expr": "joy"
+    },
+    {
+     "kind": "boy",
+     "x": 850,
+     "cloth": [
+      120,
+      170,
+      230
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "lantern",
+     "x": 540,
+     "y": 1050,
+     "s": 55
+    }
+   ],
+   "lines": [
+    {
+     "text": "लालटेन की रोशनी में आठ हाथ चलते रहे। कोई थका नहीं।",
+     "show": "आठ हाथ…\nकोई थका नहीं"
+    },
+    {
+     "text": "आंटी, ये बटन ठीक है न?",
+     "show": "\"ये बटन ठीक है न?\"",
+     "who": 2
+    }
+   ],
+   "sfx": [],
+   "mood": "hopeful",
+   "lights": [
+    [
+     540,
+     1000,
+     320
+    ]
+   ]
+  },
+  {
+   "bg": "room",
+   "time": "morning",
+   "cam": "still",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "dawn light in the tailor's room, {MEENA} counting a big pile of finished colourful costumes, {SHANTI} holding an empty cloth roll with a shocked face",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 340,
+     "cloth": [
+      230,
+      190,
+      40
+     ],
+     "pose": "point",
+     "expr": "surprised"
+    },
+    {
+     "kind": "woman",
+     "x": 640,
+     "cloth": [
+      40,
+      140,
+      80
+     ],
+     "pose": "hold",
+     "expr": "surprised"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "सैंतीस, अड़तीस, उनतालीस… एक कम है!",
+     "show": "\"39…\nएक कम है!\"",
+     "who": 0
+    },
+    {
+     "text": "कपड़ा तो ख़त्म हो गया!",
+     "show": "\"कपड़ा ख़त्म!\"",
+     "who": 1
+    },
+    {
+     "text": "जलसा तीन घंटे में था… चालीसवीं पोशाक कहाँ से आएगी?",
+     "show": "3 घंटे बाक़ी…\n40वीं पोशाक कहाँ से?",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 3
+    }
+   ]
+  }
+ ]
+}

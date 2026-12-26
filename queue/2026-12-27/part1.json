@@ -1,0 +1,286 @@
+{
+ "title": "अम्मा की सिलाई मशीन",
+ "file": "Amma Ki Silai Machine",
+ "part": 1,
+ "parts": 4,
+ "true_story": false,
+ "mood": "tense",
+ "hook": "40 पोशाकें… सिर्फ़ 3 दिन!",
+ "cast": {
+  "SHANTI": "Shanti, an Indian small-town tailor woman about 42 years old with her black hair in a long plait and a small red bindi, wearing a green cotton saree with a yellow border and a yellow measuring tape hanging around her neck",
+  "ARJUN": "Arjun, a 14-year-old Indian boy with short neatly combed black hair and thin face, wearing a light blue school shirt and dark navy blue trousers",
+  "PRINCIPAL": "the school principal, an Indian man about 55 years old with short grey hair and thin metal glasses, wearing a beige kurta with a dark brown Nehru jacket",
+  "ROHIT": "Rohit, a 14-year-old Indian boy with spiky black hair and a round face, wearing a red t-shirt and blue jeans",
+  "MEENA": "Meena, a 14-year-old Indian girl with two long black braids tied with red ribbons, wearing a yellow salwar kameez with a white dupatta",
+  "SALIM": "Salim chacha, an Indian sewing-machine mechanic about 65 years old with a short white beard and round glasses, wearing a grey kurta pajama"
+ },
+ "scenes": [
+  {
+   "bg": "office",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "daytime in a small-town school principal's office with a wooden desk and files, {PRINCIPAL} standing and handing a paper order list to {SHANTI}, who smiles confidently, {ARJUN} standing behind her looking down at the floor, embarrassed",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 300,
+     "cloth": [
+      40,
+      140,
+      80
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    },
+    {
+     "kind": "boy",
+     "x": 520,
+     "cloth": [
+      120,
+      170,
+      230
+     ],
+     "pose": "stand",
+     "expr": "sad"
+    },
+    {
+     "kind": "man",
+     "x": 760,
+     "cloth": [
+      120,
+      80,
+      40
+     ],
+     "pose": "point",
+     "expr": "neutral",
+     "mustache": true
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "on": 0
+    }
+   ],
+   "lines": [
+    {
+     "text": "तीन दिन में चालीस पोशाकें चाहिए, शांति जी!",
+     "show": "\"3 दिन में\n40 पोशाकें चाहिए!\"",
+     "who": 2
+    },
+    {
+     "text": "बन जाएँगी, सर। मेरी मशीन कभी धोखा नहीं देती।",
+     "show": "\"बन जाएँगी, सर!\"",
+     "who": 0
+    },
+    {
+     "text": "स्कूल का सालाना जलसा था। पर अर्जुन सिर झुकाए खड़ा था।",
+     "show": "सालाना जलसा…\nपर अर्जुन चुप था"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "street",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds"
+   ],
+   "ai": "sunset on a busy small-town street outside a school gate, {ROHIT} laughing and pointing at {ARJUN}, who clutches his school bag strap with an angry, hurt face",
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 360,
+     "cloth": [
+      200,
+      40,
+      40
+     ],
+     "pose": "point",
+     "expr": "happy"
+    },
+    {
+     "kind": "boy",
+     "x": 660,
+     "cloth": [
+      120,
+      170,
+      230
+     ],
+     "pose": "stand",
+     "expr": "angry"
+    }
+   ],
+   "props": [
+    {
+     "type": "bag",
+     "on": 1,
+     "hand": "l"
+    }
+   ],
+   "lines": [
+    {
+     "text": "अरे वाह! दर्ज़ी का बेटा अब हमारे कपड़े सिलवाएगा!",
+     "show": "\"दर्ज़ी का बेटा!\"",
+     "who": 0
+    },
+    {
+     "text": "सब बच्चे हँस पड़े। अर्जुन का चेहरा लाल हो गया।",
+     "show": "सब हँस पड़े…"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.3
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "night in a small tailor's home room full of folded colourful cloth, {SHANTI} sitting at an old black sewing machine on a table, tears in her eyes, {ARJUN} standing near the door with his arms crossed, upset, warm bulb light",
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 280,
+     "cloth": [
+      120,
+      170,
+      230
+     ],
+     "pose": "stand",
+     "expr": "angry"
+    },
+    {
+     "kind": "woman",
+     "x": 600,
+     "cloth": [
+      40,
+      140,
+      80
+     ],
+     "pose": "hold",
+     "expr": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "x": 820,
+     "y": 1720,
+     "s": 90,
+     "front": true
+    }
+   ],
+   "lines": [
+    {
+     "text": "अम्मा, आप मेरे स्कूल मत आया करो। सब हँसते हैं।",
+     "show": "\"आप मेरे स्कूल\nमत आया करो!\"",
+     "who": 0
+    },
+    {
+     "text": "शांति कुछ नहीं बोली… बस चुपचाप मशीन चलाती रही।",
+     "show": "शांति कुछ नहीं बोली…"
+    }
+   ],
+   "sfx": [],
+   "mood": "emotional",
+   "lights": [
+    [
+     820,
+     1500,
+     280
+    ]
+   ]
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "cam": "shake",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "late night in the tailor's room, the old sewing machine on the table is broken with its needle snapped and belt torn, {SHANTI} holding the broken belt in shock, piles of unfinished costumes around her",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 480,
+     "cloth": [
+      40,
+      140,
+      80
+     ],
+     "pose": "hold",
+     "expr": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "x": 820,
+     "y": 1720,
+     "s": 90,
+     "front": true
+    }
+   ],
+   "lines": [
+    {
+     "text": "आधी रात को… खट! मशीन का पट्टा टूट गया, पहिया अटक गया।",
+     "show": "खट!\nमशीन टूट गई!"
+    },
+    {
+     "text": "अब चालीस पोशाकें कैसे बनेंगी?",
+     "show": "\"अब कैसे बनेंगी?\"",
+     "who": 0
+    },
+    {
+     "text": "बचे थे सिर्फ़ तीन दिन… अब क्या करेगी शांति?",
+     "show": "सिर्फ़ 3 दिन बचे…\nअब क्या होगा?",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "snap",
+     "at": 0.6
+    },
+    {
+     "type": "heartbeat",
+     "at": 4
+    }
+   ],
+   "lights": [
+    [
+     820,
+     1500,
+     280
+    ]
+   ]
+  }
+ ]
+}
