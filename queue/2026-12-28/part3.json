@@ -1,0 +1,243 @@
+{
+ "title": "सुधा का पोस्टकार्ड",
+ "file": "Sudha Ka Postcard",
+ "parts": 4,
+ "true_story": true,
+ "part": 3,
+ "mood": "hopeful",
+ "hook": "हमने कभी लड़की नहीं रखी!",
+ "cast": {
+  "SUDHA": "Sudha, a 20-year-old Indian woman from Karnataka with a slim face, big bright intelligent eyes, long black hair in a single neat plait, a small red bindi, wearing a simple light blue cotton saree with a thin white border",
+  "FATHER": "Sudha's father, an Indian doctor and professor about 50 years old with short grey hair, a kind face, round black-framed glasses, wearing a white full-sleeve shirt and grey trousers",
+  "PRINCIPAL": "the college principal, a strict Indian man about 55 years old with thinning grey hair, a thick grey moustache and thick glasses, wearing a brown buttoned coat over a white shirt",
+  "OFFICER": "an elderly Indian interview panel member about 60 years old with white hair, gold-rimmed glasses and a serious face, wearing a dark grey suit and a plain tie",
+  "JRD": "a tall slim elderly Indian businessman about 70 years old with neatly combed-back white hair, a thin white moustache and a warm smile, wearing a light grey suit, white shirt and dark tie",
+  "OLDSUDHA": "Sudha as a 70-year-old Indian grandmother with grey hair tied in a small bun, a gentle smile, a small red bindi, simple glasses, wearing a plain light blue cotton saree with a thin white border"
+ },
+ "scenes": [
+  {
+   "bg": "office",
+   "time": "day",
+   "cam": "still",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "daytime in the interview room, {OFFICER} leaning forward across the table speaking seriously, {SUDHA} sitting straight and listening calmly, other panel men in the background",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 300,
+     "cloth": [
+      90,
+      140,
+      210
+     ],
+     "pose": "stand",
+     "expr": "neutral"
+    },
+    {
+     "kind": "oldman",
+     "x": 650,
+     "cloth": [
+      95,
+      95,
+      105
+     ],
+     "pose": "point",
+     "expr": "angry"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "एक बुज़ुर्ग अफ़सर ने साफ़ कहा।",
+     "show": "साफ़ जवाब…"
+    },
+    {
+     "text": "हमने आज तक, कारखाने के फ़र्श पर, किसी महिला को नहीं रखा।",
+     "show": "\"कारखाने में\nकभी महिला नहीं रखी\"",
+     "who": 1
+    }
+   ],
+   "sfx": [],
+   "mood": "tense"
+  },
+  {
+   "bg": "office",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "the same interview room, {SUDHA} answering the panel confidently with one hand raised while explaining, the panel men looking surprised and impressed",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 350,
+     "cloth": [
+      90,
+      140,
+      210
+     ],
+     "pose": "raise",
+     "expr": "neutral"
+    },
+    {
+     "kind": "oldman",
+     "x": 700,
+     "cloth": [
+      95,
+      95,
+      105
+     ],
+     "pose": "think",
+     "expr": "surprised"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "पर सुधा डरी नहीं। उन्होंने हर तकनीकी सवाल का, जवाब दिया।",
+     "show": "हर सवाल का\nजवाब!"
+    },
+    {
+     "text": "और कहा, शुरुआत तो कहीं से करनी ही होगी।",
+     "show": "\"शुरुआत तो\nकहीं से करनी होगी\""
+    }
+   ],
+   "sfx": [
+    {
+     "type": "snap",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "town",
+   "time": "morning",
+   "cam": "out",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "confetti",
+    "birds"
+   ],
+   "ai": "morning at the gate of a big factory in Pune with trucks in the background, {SUDHA} in her light blue saree walking in with a file in her hands, workers in blue overalls turning to look at her in surprise, sunny morning",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 230,
+     "cloth": [
+      60,
+      80,
+      140
+     ],
+     "pose": "stand",
+     "expr": "surprised"
+    },
+    {
+     "kind": "woman",
+     "x": 540,
+     "cloth": [
+      90,
+      140,
+      210
+     ],
+     "pose": "hold",
+     "expr": "joy"
+    },
+    {
+     "kind": "man",
+     "x": 840,
+     "cloth": [
+      60,
+      80,
+      140
+     ],
+     "pose": "wave",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "book",
+     "on": 1
+    }
+   ],
+   "lines": [
+    {
+     "text": "और नौकरी मिल गई!",
+     "show": "नौकरी मिल गई!"
+    },
+    {
+     "text": "सुधा बनीं, टेल्को के कारखाने में, काम करने वाली पहली महिला इंजीनियर।",
+     "show": "टेल्को की\nपहली महिला इंजीनियर!"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "cheer",
+     "at": 0.6
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "bg": "office",
+   "time": "day",
+   "cam": "shake",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "daytime in a grand old office in Bombay House, Mumbai, wood-panelled walls and a big desk, {SUDHA} standing near the door looking nervous and a little scared, holding her saree end",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "cloth": [
+      90,
+      140,
+      210
+     ],
+     "pose": "pray",
+     "expr": "surprised"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "कुछ समय बाद, मुंबई का बॉम्बे हाउस। सुधा, एक अफ़सर से मिलने आई थीं।",
+     "show": "मुंबई…\nबॉम्बे हाउस"
+    },
+    {
+     "text": "तभी दरवाज़ा खुला। अंदर आए, खुद जे आर डी टाटा!",
+     "show": "खुद…\nजे आर डी टाटा!"
+    },
+    {
+     "text": "सुधा का दिल धक से रह गया। क्या उन्हें, वो पोस्टकार्ड याद था?",
+     "show": "क्या उन्हें\nपोस्टकार्ड याद था?",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "door",
+     "at": 2.5
+    },
+    {
+     "type": "heartbeat",
+     "at": 5.0
+    }
+   ],
+   "mood": "tense"
+  }
+ ]
+}
