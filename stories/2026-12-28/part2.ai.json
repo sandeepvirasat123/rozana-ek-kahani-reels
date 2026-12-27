@@ -1,0 +1,290 @@
+{
+ "title": "सुधा का पोस्टकार्ड",
+ "file": "Sudha Ka Postcard",
+ "parts": 4,
+ "true_story": true,
+ "part": 2,
+ "mood": "hopeful",
+ "hook": "टाटा को पोस्टकार्ड!",
+ "cast": {
+  "SUDHA": "Sudha, a 20-year-old Indian woman from Karnataka with a slim face, big bright intelligent eyes, long black hair in a single neat plait, a small red bindi, wearing a simple light blue cotton saree with a thin white border",
+  "FATHER": "Sudha's father, an Indian doctor and professor about 50 years old with short grey hair, a kind face, round black-framed glasses, wearing a white full-sleeve shirt and grey trousers",
+  "PRINCIPAL": "the college principal, a strict Indian man about 55 years old with thinning grey hair, a thick grey moustache and thick glasses, wearing a brown buttoned coat over a white shirt",
+  "OFFICER": "an elderly Indian interview panel member about 60 years old with white hair, gold-rimmed glasses and a serious face, wearing a dark grey suit and a plain tie",
+  "JRD": "a tall slim elderly Indian businessman about 70 years old with neatly combed-back white hair, a thin white moustache and a warm smile, wearing a light grey suit, white shirt and dark tie",
+  "OLDSUDHA": "Sudha as a 70-year-old Indian grandmother with grey hair tied in a small bun, a gentle smile, a small red bindi, simple glasses, wearing a plain light blue cotton saree with a thin white border"
+ },
+ "scenes": [
+  {
+   "bg": "room",
+   "time": "night",
+   "cam": "still",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "night in a small hostel room, close view of {SUDHA} writing fast on a postcard with a fountain pen, lamp light on her determined face",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 560,
+     "cloth": [
+      90,
+      140,
+      210
+     ],
+     "pose": "hold",
+     "expr": "angry"
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "on": 0
+    }
+   ],
+   "lines": [
+    {
+     "text": "पोस्टकार्ड पर सुधा ने, टाटा की तारीफ़ भी की, और सवाल भी।",
+     "show": "तारीफ़ भी…\nसवाल भी!"
+    },
+    {
+     "text": "लिखा, हैरानी है, टेल्को जैसी कंपनी, लड़का लड़की में भेदभाव करती है!",
+     "show": "\"टेल्को जैसी कंपनी\nभेदभाव करती है?\"",
+     "style": "note"
+    }
+   ],
+   "sfx": [],
+   "mood": "tense",
+   "lights": [
+    [
+     320,
+     1450,
+     260
+    ]
+   ],
+   "image": "aicache/p2s0.jpg"
+  },
+  {
+   "bg": "street",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds"
+   ],
+   "ai": "morning on a quiet Bangalore street in the 1970s, {SUDHA} dropping the postcard into a red pillar post box, a little nervous smile",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 600,
+     "cloth": [
+      90,
+      140,
+      210
+     ],
+     "pose": "hold",
+     "expr": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "x": 320,
+     "y": 1500,
+     "s": 60,
+     "w": 1.0,
+     "h": 1.6,
+     "fs": 30,
+     "color": [
+      200,
+      40,
+      40
+     ],
+     "text": "डाक"
+    }
+   ],
+   "lines": [
+    {
+     "text": "सुबह, पोस्टकार्ड डाक में डाल दिया।",
+     "show": "पोस्टकार्ड…\nडाक में!"
+    },
+    {
+     "text": "सोचा, इतने बड़े आदमी, कहाँ पढ़ेंगे?",
+     "show": "\"कहाँ पढ़ेंगे?\""
+    }
+   ],
+   "sfx": [],
+   "image": "aicache/p2s1.jpg"
+  },
+  {
+   "bg": "school",
+   "time": "day",
+   "cam": "shake",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "daytime outside the hostel building at the institute, {SUDHA} holding an opened telegram paper with both hands, shocked and very happy, other girls in saris peeking behind her",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "cloth": [
+      90,
+      140,
+      210
+     ],
+     "pose": "hold",
+     "expr": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "on": 0
+    }
+   ],
+   "lines": [
+    {
+     "text": "दस दिन बाद, एक तार आया!",
+     "show": "दस दिन बाद…\nतार आया!"
+    },
+    {
+     "text": "पुणे में टेल्को का इंटरव्यू। आने जाने का किराया, कंपनी देगी!",
+     "show": "\"इंटरव्यू, पुणे\nकिराया कंपनी देगी\"",
+     "style": "note"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell",
+     "at": 0.2
+    }
+   ],
+   "mood": "happy",
+   "image": "aicache/p2s2.jpg"
+  },
+  {
+   "bg": "station",
+   "time": "sunset",
+   "cam": "left",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "motes"
+   ],
+   "ai": "sunset at an old Indian railway station platform, {SUDHA} with a small cloth bag on her shoulder about to board a train to Pune, smiling with excitement and some nervousness, warm orange light",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 560,
+     "cloth": [
+      90,
+      140,
+      210
+     ],
+     "pose": "wave",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "bag",
+     "on": 0,
+     "s": 45
+    }
+   ],
+   "lines": [
+    {
+     "text": "हॉस्टल की सहेलियाँ बोलीं, पुणे से हमारे लिए साड़ियाँ लाना!",
+     "show": "\"हमारे लिए\nपुणे की साड़ियाँ!\""
+    },
+    {
+     "text": "सुधा हँसते हुए, ट्रेन में बैठ गईं।",
+     "show": "ट्रेन… पुणे की ओर"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "horn",
+     "at": 0.6
+    }
+   ],
+   "image": "aicache/p2s3.jpg"
+  },
+  {
+   "bg": "office",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "daytime in a 1970s company interview room in Pune, {SUDHA} sitting on a chair facing a long table with a panel of exactly six serious men in suits, {OFFICER} in the middle frowning, tense atmosphere",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 260,
+     "cloth": [
+      90,
+      140,
+      210
+     ],
+     "pose": "stand",
+     "expr": "neutral"
+    },
+    {
+     "kind": "oldman",
+     "x": 560,
+     "cloth": [
+      95,
+      95,
+      105
+     ],
+     "pose": "think",
+     "expr": "angry"
+    },
+    {
+     "kind": "man",
+     "x": 820,
+     "cloth": [
+      170,
+      170,
+      175
+     ],
+     "pose": "stand",
+     "expr": "neutral"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "पुणे का दफ़्तर। सामने, छह अफ़सर बैठे थे।",
+     "show": "सामने…\nछह अफ़सर!"
+    },
+    {
+     "text": "सबको पता था, यही वो लड़की है, जिसने चिट्ठी लिखी थी!",
+     "show": "\"यही है वो लड़की!\"",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 1.0
+    }
+   ],
+   "mood": "tense",
+   "image": "aicache/p2s4.jpg"
+  }
+ ]
+}

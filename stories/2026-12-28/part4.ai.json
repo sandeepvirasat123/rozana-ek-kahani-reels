@@ -1,0 +1,242 @@
+{
+ "title": "सुधा का पोस्टकार्ड",
+ "file": "Sudha Ka Postcard",
+ "parts": 4,
+ "true_story": true,
+ "part": 4,
+ "mood": "emotional",
+ "hook": "टाटा मुस्कुरा दिए!",
+ "moral": "चुप मत रहो…\nसही बात के लिए आवाज़ उठाओ",
+ "moral_spoken": "चुप मत रहो, सही बात के लिए, हिम्मत से आवाज़ उठाओ।",
+ "cast": {
+  "SUDHA": "Sudha, a 20-year-old Indian woman from Karnataka with a slim face, big bright intelligent eyes, long black hair in a single neat plait, a small red bindi, wearing a simple light blue cotton saree with a thin white border",
+  "FATHER": "Sudha's father, an Indian doctor and professor about 50 years old with short grey hair, a kind face, round black-framed glasses, wearing a white full-sleeve shirt and grey trousers",
+  "PRINCIPAL": "the college principal, a strict Indian man about 55 years old with thinning grey hair, a thick grey moustache and thick glasses, wearing a brown buttoned coat over a white shirt",
+  "OFFICER": "an elderly Indian interview panel member about 60 years old with white hair, gold-rimmed glasses and a serious face, wearing a dark grey suit and a plain tie",
+  "JRD": "a tall slim elderly Indian businessman about 70 years old with neatly combed-back white hair, a thin white moustache and a warm smile, wearing a light grey suit, white shirt and dark tie",
+  "OLDSUDHA": "Sudha as a 70-year-old Indian grandmother with grey hair tied in a small bun, a gentle smile, a small red bindi, simple glasses, wearing a plain light blue cotton saree with a thin white border"
+ },
+ "scenes": [
+  {
+   "bg": "office",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "motes"
+   ],
+   "ai": "daytime in the wood-panelled Bombay House office, {JRD} smiling warmly at {SUDHA}, who stands with folded hands, relieved and shy",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "cloth": [
+      90,
+      140,
+      210
+     ],
+     "pose": "pray",
+     "expr": "happy"
+    },
+    {
+     "kind": "oldman",
+     "x": 700,
+     "cloth": [
+      170,
+      170,
+      175
+     ],
+     "pose": "wave",
+     "expr": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "जे आर डी टाटा ने, मुस्कुराकर कहा।",
+     "show": "टाटा मुस्कुराए…"
+    },
+    {
+     "text": "अच्छा लगता है, हमारे देश में लड़कियाँ इंजीनियर बन रही हैं।",
+     "show": "\"लड़कियाँ इंजीनियर\nबन रही हैं\"",
+     "who": 1,
+     "voice": "oldman"
+    }
+   ],
+   "sfx": [],
+   "mood": "happy",
+   "image": "aicache/p4s0.jpg"
+  },
+  {
+   "bg": "street",
+   "time": "sunset",
+   "cam": "right",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds"
+   ],
+   "ai": "sunset on the stone steps outside a grand old office building in Mumbai, {JRD} standing on the steps giving gentle advice to {SUDHA}, who listens carefully, golden evening light",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "cloth": [
+      90,
+      140,
+      210
+     ],
+     "pose": "stand",
+     "expr": "neutral"
+    },
+    {
+     "kind": "oldman",
+     "x": 680,
+     "cloth": [
+      170,
+      170,
+      175
+     ],
+     "pose": "point",
+     "expr": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "सन उन्नीस सौ बयासी में, सुधा ने टेल्को छोड़ी। पति, नई कंपनी इंफ़ोसिस शुरू कर रहे थे।",
+     "show": "1982…\nइंफ़ोसिस की शुरुआत"
+    },
+    {
+     "text": "सीढ़ियों पर, टाटा ने सीख दी। हमेशा आत्मविश्वास से शुरू करना।",
+     "show": "\"हमेशा\nआत्मविश्वास से\""
+    },
+    {
+     "text": "और सफल हो जाओ, तो समाज को लौटाना।",
+     "show": "\"समाज को लौटाना\""
+    }
+   ],
+   "sfx": [],
+   "mood": "emotional",
+   "image": "aicache/p4s1.jpg"
+  },
+  {
+   "bg": "village",
+   "time": "morning",
+   "cam": "out",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds",
+    "clouds"
+   ],
+   "ai": "morning in a Karnataka village, {OLDSUDHA} standing beside a newly built clean small school building, happy village children in uniforms around her, bright morning light",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 250,
+     "cloth": [
+      220,
+      120,
+      60
+     ],
+     "pose": "wave",
+     "expr": "joy"
+    },
+    {
+     "kind": "oldwoman",
+     "x": 540,
+     "cloth": [
+      90,
+      140,
+      210
+     ],
+     "pose": "wave",
+     "expr": "happy"
+    },
+    {
+     "kind": "boy",
+     "x": 820,
+     "cloth": [
+      90,
+      160,
+      90
+     ],
+     "pose": "raise",
+     "expr": "joy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "सुधा ने वो सीख, कभी नहीं भूली।",
+     "show": "वो सीख…\nकभी नहीं भूलीं"
+    },
+    {
+     "text": "इंफ़ोसिस फ़ाउंडेशन से, स्कूल, अस्पताल, और तेरह हज़ार से ज़्यादा शौचालय बनवाए।",
+     "show": "13,000 से ज़्यादा\nशौचालय!"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "cheer",
+     "at": 0.8
+    }
+   ],
+   "mood": "happy",
+   "image": "aicache/p4s2.jpg"
+  },
+  {
+   "bg": "stage",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "sparkles"
+   ],
+   "ai": "a grand award ceremony hall, {OLDSUDHA} in her simple light blue cotton saree with folded hands receiving an award, smiling humbly, warm golden stage lights",
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "x": 540,
+     "cloth": [
+      90,
+      140,
+      210
+     ],
+     "pose": "pray",
+     "expr": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "देश ने उन्हें, पद्म श्री और पद्म भूषण से सम्मानित किया।",
+     "show": "पद्म श्री\nपद्म भूषण"
+    },
+    {
+     "text": "सब शुरू हुआ था, एक छोटे से पोस्टकार्ड से।",
+     "show": "एक छोटा सा\nपोस्टकार्ड…"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell",
+     "at": 0.4
+    }
+   ],
+   "mood": "emotional",
+   "image": "aicache/p4s3.jpg"
+  }
+ ]
+}

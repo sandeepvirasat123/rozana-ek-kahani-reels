@@ -1,0 +1,317 @@
+{
+ "title": "सुधा का पोस्टकार्ड",
+ "file": "Sudha Ka Postcard",
+ "parts": 4,
+ "true_story": true,
+ "part": 1,
+ "mood": "tense",
+ "hook": "लड़कियाँ आवेदन न करें!",
+ "cast": {
+  "SUDHA": "Sudha, a 20-year-old Indian woman from Karnataka with a slim face, big bright intelligent eyes, long black hair in a single neat plait, a small red bindi, wearing a simple light blue cotton saree with a thin white border",
+  "FATHER": "Sudha's father, an Indian doctor and professor about 50 years old with short grey hair, a kind face, round black-framed glasses, wearing a white full-sleeve shirt and grey trousers",
+  "PRINCIPAL": "the college principal, a strict Indian man about 55 years old with thinning grey hair, a thick grey moustache and thick glasses, wearing a brown buttoned coat over a white shirt",
+  "OFFICER": "an elderly Indian interview panel member about 60 years old with white hair, gold-rimmed glasses and a serious face, wearing a dark grey suit and a plain tie",
+  "JRD": "a tall slim elderly Indian businessman about 70 years old with neatly combed-back white hair, a thin white moustache and a warm smile, wearing a light grey suit, white shirt and dark tie",
+  "OLDSUDHA": "Sudha as a 70-year-old Indian grandmother with grey hair tied in a small bun, a gentle smile, a small red bindi, simple glasses, wearing a plain light blue cotton saree with a thin white border"
+ },
+ "scenes": [
+  {
+   "bg": "school",
+   "time": "day",
+   "cam": "shake",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "daytime 1974 at the Indian Institute of Science campus in Bangalore, old stone building with arches, {SUDHA} standing in front of a wooden notice board, reading a printed job advertisement with a shocked angry face, bright sunlight",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 620,
+     "cloth": [
+      90,
+      140,
+      210
+     ],
+     "pose": "think",
+     "expr": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "x": 330,
+     "y": 1150,
+     "s": 80,
+     "w": 2.0,
+     "h": 1.4,
+     "fs": 34,
+     "text": "TELCO\nनौकरी\nइंजीनियर"
+    }
+   ],
+   "lines": [
+    {
+     "text": "नौकरी के विज्ञापन में लिखा था, महिलाएँ आवेदन न करें!",
+     "show": "\"महिला उम्मीदवार\nआवेदन न करें!\"",
+     "style": "note"
+    },
+    {
+     "text": "उन्नीस सौ चौहत्तर, बैंगलोर। पढ़ने वाली थीं, सुधा कुलकर्णी, आज की सुधा मूर्ति।",
+     "show": "1974… बैंगलोर\nआज की सुधा मूर्ति"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.2
+    }
+   ],
+   "image": "aicache/p1s0.jpg"
+  },
+  {
+   "bg": "office",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "motes"
+   ],
+   "ai": "morning in 1968 in a college principal's office in Hubli, Karnataka, wooden desk with files, {PRINCIPAL} sitting behind the desk with a doubtful face talking to {FATHER}, {SUDHA} standing quietly beside her father, soft morning light from the window",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 270,
+     "cloth": [
+      130,
+      85,
+      50
+     ],
+     "pose": "point",
+     "expr": "angry"
+    },
+    {
+     "kind": "man",
+     "x": 560,
+     "cloth": [
+      235,
+      235,
+      230
+     ],
+     "pose": "stand",
+     "expr": "neutral"
+    },
+    {
+     "kind": "woman",
+     "x": 800,
+     "cloth": [
+      90,
+      140,
+      210
+     ],
+     "pose": "stand",
+     "expr": "neutral"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "छह साल पहले, हुबली। सुधा, इंजीनियरिंग पढ़ना चाहती थीं।",
+     "show": "1968… हुबली"
+    },
+    {
+     "text": "प्रिंसिपल ने पिता से कहा, पूरे कॉलेज में, ये अकेली लड़की होगी।",
+     "show": "पूरे कॉलेज में…\nअकेली लड़की!"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "door",
+     "at": 0.3
+    }
+   ],
+   "mood": "tense",
+   "image": "aicache/p1s1.jpg"
+  },
+  {
+   "bg": "classroom",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "daytime in an old engineering college classroom full of young men in shirts, {SUDHA} sitting alone on the front bench taking notes calmly, some boys behind her whispering and laughing",
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 230,
+     "cloth": [
+      200,
+      180,
+      120
+     ],
+     "pose": "point",
+     "expr": "happy"
+    },
+    {
+     "kind": "woman",
+     "x": 540,
+     "cloth": [
+      90,
+      140,
+      210
+     ],
+     "pose": "hold",
+     "expr": "neutral"
+    },
+    {
+     "kind": "boy",
+     "x": 850,
+     "cloth": [
+      120,
+      160,
+      120
+     ],
+     "pose": "facepalm",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "book",
+     "on": 1
+    }
+   ],
+   "lines": [
+    {
+     "text": "शर्त थी, साड़ी पहनो, लड़कों से बेवजह बात मत करो।",
+     "show": "शर्तें: साड़ी पहनो…\nबेवजह बात नहीं"
+    },
+    {
+     "text": "लड़के मज़ाक उड़ाते। लड़कियों के लिए, शौचालय तक नहीं था।",
+     "show": "लड़कियों के लिए…\nशौचालय तक नहीं!"
+    }
+   ],
+   "sfx": [],
+   "mood": "sad",
+   "image": "aicache/p1s2.jpg"
+  },
+  {
+   "bg": "stage",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "confetti"
+   ],
+   "ai": "a college function hall with a small stage, {SUDHA} smiling with pride receiving a certificate, clapping audience in the blurred background, warm stage light",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "cloth": [
+      90,
+      140,
+      210
+     ],
+     "pose": "raise",
+     "expr": "joy"
+    }
+   ],
+   "props": [
+    {
+     "type": "medal",
+     "on": 0
+    }
+   ],
+   "lines": [
+    {
+     "text": "पर सुधा, लड़कों से आगे निकलीं। यूनिवर्सिटी में पहला स्थान!",
+     "show": "यूनिवर्सिटी में\nपहला स्थान!"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "cheer",
+     "at": 0.5
+    }
+   ],
+   "mood": "happy",
+   "image": "aicache/p1s3.jpg"
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "motes"
+   ],
+   "ai": "night in a small hostel room, {SUDHA} sitting at a wooden table under a table lamp, holding a pen over a blank postcard, angry and determined face, dark window behind",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 600,
+     "cloth": [
+      90,
+      140,
+      210
+     ],
+     "pose": "think",
+     "expr": "angry"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "x": 330,
+     "y": 1720,
+     "s": 90
+    },
+    {
+     "type": "lamp",
+     "x": 300,
+     "y": 1560,
+     "s": 60
+    }
+   ],
+   "lines": [
+    {
+     "text": "और अब, ये विज्ञापन! सुधा का खून खौल उठा।",
+     "show": "सुधा का\nखून खौल उठा!"
+    },
+    {
+     "text": "उन्होंने कलम उठाई। पर चिट्ठी किसे? सीधे जे आर डी टाटा को!",
+     "show": "सीधे\nजे आर डी टाटा को?",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 1.0
+    }
+   ],
+   "mood": "tense",
+   "lights": [
+    [
+     300,
+     1500,
+     260
+    ]
+   ],
+   "image": "aicache/p1s4.jpg"
+  }
+ ]
+}
