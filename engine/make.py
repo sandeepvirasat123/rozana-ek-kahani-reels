@@ -315,7 +315,7 @@ def main(path,outdir):
             who=L.get('who'); vk=L.get('voice') or (sc['chars'][who]['kind'] if who is not None else 'narrator')
             v,sp=VOICES.get(vk,VOICES['narrator']); pre=L.get('pre',0.15 if (si==0 and li==0) else 0.3); t+=pre
             a,_=kk.create(L['text'],voice=v,speed=L.get('speed',sp),lang='hi'); d=len(a)/24000
-            voice.append((ta+t,a)); st=L.get('style','sub'); y=L.get('y',(1450 if sc.get('image') else 720) if st=='note' else 330)
+            voice.append((ta+t,a)); st=L.get('style','sub'); y=L.get('y',(1250 if sc.get('image') else 720) if st=='note' else (1560 if sc.get('image') else 330))
             if L.get('show',L['text']): texts.append([max(0,t-0.15),t+d+0.4,L.get('show',L['text']),st,y])
             if who is not None:
                 hop=24000//FPS; env=np.array([np.abs(a[j:j+hop]).mean() for j in range(0,len(a),hop)]); env=np.clip(env/(env.max()+1e-6)*1.4,0,1); env[env<0.12]=0
@@ -325,7 +325,7 @@ def main(path,outdir):
         if sc.get('end'):
             texts+=[[1.0,0,'HEART','heart',930]] if last else []
             texts+=[[1.0,0,'Rozana Ek Kahani','brand',1060],[1.3,0,'Facebook और Instagram पर Follow करें','small',1140]]
-            if S.get('ask'): texts+=[[1.8,0,S['ask']+'\nकमेंट में बताइए','small',1260]]
+            if S.get('ask'): texts+=[[1.8,0,S['ask'],'part',1290],[2.1,0,'कमेंट में बताइए','small',1390]]
             t+=1.6
         dur=round(max(t,sc.get('min',0))*FPS)/FPS
         for x in texts:
@@ -336,7 +336,7 @@ def main(path,outdir):
         elif texts: texts[-1][1]=min(dur,max(texts[-1][1],dur-0.3))
         if si==0:
             te=min([dur,4.2]+[x[0]-0.05 for x in texts if x[3]=='note'])
-            ty=1430 if sc.get('image') else 560
+            ty=330 if sc.get('image') else 560
             hook=S.get('hook')
             if hook: texts+=[[0.0,te,hook,'title',ty],[0.0,te,f'{title} · भाग {part}/{parts}','part',ty+130]]
             else: texts+=[[0.0,te,title,'title',ty],[0.0,te,f'भाग {part} / {parts}','part',ty+130]]

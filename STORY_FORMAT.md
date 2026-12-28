@@ -32,7 +32,7 @@ Dec 2026 numbers: 40-second parts with a hook first line keep ~85% of viewers pa
 7. **`"ask"`** (part field): a short question that makes people comment, shown on the end card with "कमेंट में बताइए", e.g. `"आप होते तो क्या करते?"`, `"क्या पापा ने सही किया?"`, `"आपकी माँ ने भी ऐसा किया?"`.
 8. The end card asks people to follow on Facebook and Instagram. Never say when the next part comes.
 
-**Pictures (`ai`)**: show the emotion. Name the shot (close-up of a face for strong feelings, medium shot for two people talking, wide shot only to set the place), the expression (tears in eyes, shocked open mouth, angry frown, proud smile) and the light that fits the mood (harsh noon, dim night tube light, warm diya light, rain at night). Use everyday Indian homes, shops and streets that viewers recognise.
+**Pictures (`ai`)**: show the emotion. Name the shot (close-up of a face for strong feelings, medium shot for two people talking, wide shot only to set the place), the expression (tears in eyes, shocked open mouth, angry frown, proud smile) and the light that fits the mood (harsh noon, dim night tube light, warm diya light, rain at night). Use everyday Indian homes, shops and streets that viewers recognise. Describe only what is visible: the picture model cannot draw something missing (write "a bare wall with an empty bicycle stand", not "the bicycle is gone").
 
 **Captions (`captions.json`)**: line 1 = hook (under 12 words, can end with an emoji); line 2 = the comment question with 👇; line 3 = "Follow करें ❤️ रोज़ एक नई कहानी". 5–7 hashtags, e.g. #RozanaEkKahani #HindiKahani #EmotionalStory #HindiStory #Kahani #MoralStory #ReelsIndia.
 
