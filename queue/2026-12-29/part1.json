@@ -1,0 +1,349 @@
+{
+ "title": "ऑटो वाले पापा",
+ "file": "Auto Wale Papa",
+ "part": 1,
+ "parts": 4,
+ "true_story": false,
+ "mood": "tense",
+ "hook": "कल तक पैसे… वरना ऑटो मेरा!",
+ "ask": "आप रमेश होते तो क्या करते?",
+ "cast": {
+  "RAMESH": "Ramesh, an Indian auto-rickshaw driver about 45 years old with a thin face, a black moustache and short black hair greying at the sides, wearing a khaki uniform shirt and khaki trousers",
+  "PRIYA": "Priya, a 17-year-old Indian girl with long black hair in a neat ponytail, wearing a white salwar kameez with a light pink dupatta",
+  "SUNITA": "Sunita, an Indian woman about 42 years old with her black hair in a bun and a small red bindi, wearing a maroon cotton saree with a thin golden border",
+  "BANSAL": "Bansal seth, a plump Indian moneylender about 55 years old with a bald head, grey sideburns and a thick grey moustache, wearing a cream silk kurta, white pajama and a thick gold chain",
+  "DADAJI": "Dadaji, a thin Indian old man about 78 years old with white hair and a short white beard, wearing a white kurta pajama and a grey woollen shawl",
+  "GUARD": "a security guard, an Indian man about 40 years old with a black moustache, wearing a navy blue uniform and a navy blue cap"
+ },
+ "scenes": [
+  {
+   "bg": "street",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "medium shot, harsh noon light in a narrow Indian town lane beside a parked green and yellow auto-rickshaw, {BANSAL} angrily pointing his finger at {RAMESH}, who stands with folded hands and a worried face",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 330,
+     "cloth": [
+      190,
+      160,
+      100
+     ],
+     "pose": "pray",
+     "expr": "sad"
+    },
+    {
+     "kind": "man",
+     "x": 700,
+     "cloth": [
+      235,
+      220,
+      180
+     ],
+     "pose": "point",
+     "expr": "angry"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "कल सुबह तक बारह हज़ार नहीं दिए… तो ये ऑटो मेरा!",
+     "show": "\"कल तक रु. 12000…\nवरना ऑटो मेरा!\"",
+     "who": 1,
+     "voice": "man2"
+    },
+    {
+     "text": "रमेश की तीन किस्तें बाक़ी थीं। और कल ही बेटी की डॉक्टरी की परीक्षा थी।",
+     "show": "3 किस्तें बाक़ी…\nकल बेटी की परीक्षा!"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "horn",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "night in a small simple Indian home lit by a single warm bulb, {RAMESH} sitting on a cot counting a few rupee notes with a tense face, {SUNITA} holding out her gold bangles to him with tears in her eyes, {PRIYA} studying a thick book at a small table in the background",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 300,
+     "cloth": [
+      130,
+      30,
+      50
+     ],
+     "pose": "hold",
+     "expr": "sad"
+    },
+    {
+     "kind": "man",
+     "x": 600,
+     "cloth": [
+      190,
+      160,
+      100
+     ],
+     "pose": "think",
+     "expr": "sad"
+    },
+    {
+     "kind": "girl",
+     "x": 850,
+     "cloth": [
+      235,
+      200,
+      210
+     ],
+     "pose": "hold",
+     "expr": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "book",
+     "on": 2
+    }
+   ],
+   "lines": [
+    {
+     "text": "रात को रमेश ने पैसे गिने… सिर्फ़ पाँच हज़ार।",
+     "show": "सिर्फ़ रु. 5000…"
+    },
+    {
+     "text": "ये मेरी चूड़ियाँ बेच दो जी।",
+     "show": "\"मेरी चूड़ियाँ\nबेच दो जी।\"",
+     "who": 0
+    },
+    {
+     "text": "नहीं। मैं रात भर ऑटो चलाऊँगा।",
+     "show": "\"मैं रात भर\nऑटो चलाऊँगा!\"",
+     "who": 1
+    }
+   ],
+   "sfx": [],
+   "mood": "emotional",
+   "lights": [
+    [
+     600,
+     1300,
+     300
+    ]
+   ]
+  },
+  {
+   "bg": "street",
+   "time": "night",
+   "cam": "shake",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "rain"
+   ],
+   "ai": "heavy rain at midnight on an empty Indian city road under a yellow street lamp, {DADAJI} lying collapsed on the wet footpath, {RAMESH} kneeling beside him holding his shoulders, shocked and worried, an auto-rickshaw with headlights on behind them",
+   "chars": [
+    {
+     "kind": "oldman",
+     "x": 400,
+     "cloth": [
+      205,
+      205,
+      205
+     ],
+     "pose": "stand",
+     "expr": "closed"
+    },
+    {
+     "kind": "man",
+     "x": 680,
+     "cloth": [
+      190,
+      160,
+      100
+     ],
+     "pose": "hold",
+     "expr": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "lamp",
+     "x": 860,
+     "y": 1760,
+     "s": 110
+    }
+   ],
+   "lines": [
+    {
+     "text": "आधी रात, तेज़ बारिश… सड़क किनारे एक बूढ़े बाबा गिरे पड़े थे।",
+     "show": "आधी रात… बारिश…\nसड़क पर गिरे बाबा!"
+    },
+    {
+     "text": "बाबा! आँखें खोलिए! मैं अस्पताल ले चलता हूँ!",
+     "show": "\"बाबा! आँखें खोलिए!\"",
+     "who": 1
+    }
+   ],
+   "sfx": [
+    {
+     "type": "thunder",
+     "at": 0.3
+    }
+   ],
+   "mood": "tense",
+   "lights": [
+    [
+     955,
+     1080,
+     320
+    ]
+   ]
+  },
+  {
+   "bg": "hospital",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "night in a government hospital ward with a dim tube light, {DADAJI} asleep on a hospital bed with a drip, {RAMESH} in wet clothes standing beside the bed holding an empty wallet, tired but relieved",
+   "chars": [
+    {
+     "kind": "oldman",
+     "x": 360,
+     "cloth": [
+      205,
+      205,
+      205
+     ],
+     "pose": "stand",
+     "expr": "closed"
+    },
+    {
+     "kind": "man",
+     "x": 680,
+     "cloth": [
+      190,
+      160,
+      100
+     ],
+     "pose": "hold",
+     "expr": "sad"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "दवाइयों में रमेश के सारे पाँच हज़ार ख़र्च हो गए।",
+     "show": "सारे रु. 5000\nदवा में ख़र्च!"
+    },
+    {
+     "text": "बाबा को होश आने से पहले ही वो चुपचाप घर लौट आया।",
+     "show": "बिना नाम बताए\nलौट आया…"
+    }
+   ],
+   "sfx": [],
+   "mood": "sad"
+  },
+  {
+   "bg": "street",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "early morning outside a small house in an Indian lane, {BANSAL} snatching an auto-rickshaw key from the hand of {RAMESH}, {PRIYA} holding a blue exam file and crying, close to the green and yellow auto-rickshaw",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 260,
+     "cloth": [
+      235,
+      200,
+      210
+     ],
+     "pose": "hold",
+     "expr": "cry"
+    },
+    {
+     "kind": "man",
+     "x": 520,
+     "cloth": [
+      190,
+      160,
+      100
+     ],
+     "pose": "raise",
+     "expr": "surprised"
+    },
+    {
+     "kind": "man",
+     "x": 790,
+     "cloth": [
+      235,
+      220,
+      180
+     ],
+     "pose": "hold",
+     "expr": "angry"
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "on": 0
+    }
+   ],
+   "lines": [
+    {
+     "text": "सुबह दरवाज़े पर बंसल सेठ खड़ा था।",
+     "show": "सुबह… दरवाज़े पर सेठ!"
+    },
+    {
+     "text": "चाबी दो! पैसे नहीं, तो ऑटो नहीं!",
+     "show": "\"चाबी दो!\nपैसे नहीं, तो ऑटो नहीं!\"",
+     "who": 2,
+     "voice": "man2"
+    },
+    {
+     "text": "परीक्षा में बस एक घंटा बाक़ी था… अब प्रिया कैसे पहुँचेगी?",
+     "show": "1 घंटा बाक़ी…\nअब कैसे पहुँचेगी?",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "door",
+     "at": 0.2
+    },
+    {
+     "type": "heartbeat",
+     "at": 5
+    }
+   ],
+   "mood": "tense"
+  }
+ ]
+}

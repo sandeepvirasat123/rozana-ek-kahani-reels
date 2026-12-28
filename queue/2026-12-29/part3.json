@@ -1,0 +1,260 @@
+{
+ "title": "ऑटो वाले पापा",
+ "file": "Auto Wale Papa",
+ "part": 3,
+ "parts": 4,
+ "true_story": false,
+ "mood": "tense",
+ "hook": "गेट बंद… बस 2 मिनट!",
+ "ask": "सेठ यहाँ क्यों आया होगा?",
+ "cast": {
+  "RAMESH": "Ramesh, an Indian auto-rickshaw driver about 45 years old with a thin face, a black moustache and short black hair greying at the sides, wearing a khaki uniform shirt and khaki trousers",
+  "PRIYA": "Priya, a 17-year-old Indian girl with long black hair in a neat ponytail, wearing a white salwar kameez with a light pink dupatta",
+  "SUNITA": "Sunita, an Indian woman about 42 years old with her black hair in a bun and a small red bindi, wearing a maroon cotton saree with a thin golden border",
+  "BANSAL": "Bansal seth, a plump Indian moneylender about 55 years old with a bald head, grey sideburns and a thick grey moustache, wearing a cream silk kurta, white pajama and a thick gold chain",
+  "DADAJI": "Dadaji, a thin Indian old man about 78 years old with white hair and a short white beard, wearing a white kurta pajama and a grey woollen shawl",
+  "GUARD": "a security guard, an Indian man about 40 years old with a black moustache, wearing a navy blue uniform and a navy blue cap"
+ },
+ "scenes": [
+  {
+   "bg": "school",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "medium shot at a half-closed iron school gate, {RAMESH} pleading with {GUARD} and pointing at his wrist watch, {PRIYA} standing beside him with tears in her eyes, harsh midday sun",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 250,
+     "cloth": [
+      235,
+      200,
+      210
+     ],
+     "pose": "hold",
+     "expr": "cry"
+    },
+    {
+     "kind": "man",
+     "x": 500,
+     "cloth": [
+      190,
+      160,
+      100
+     ],
+     "pose": "point",
+     "expr": "sad"
+    },
+    {
+     "kind": "man",
+     "x": 780,
+     "cloth": [
+      30,
+      40,
+      90
+     ],
+     "pose": "think",
+     "expr": "neutral"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "ऑटो छिन गया, पैदल दौड़े… और अब परीक्षा का गेट बंद हो रहा था!",
+     "show": "ऑटो छिना…\nअब गेट बंद!"
+    },
+    {
+     "text": "भैया, घड़ी देखिए… अभी दो मिनट बाक़ी हैं!",
+     "show": "\"अभी 2 मिनट\nबाक़ी हैं!\"",
+     "who": 1
+    },
+    {
+     "text": "ठीक है… जल्दी अंदर जाओ!",
+     "show": "\"जल्दी अंदर जाओ!\"",
+     "who": 2,
+     "voice": "man2"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "school",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "leaves"
+   ],
+   "ai": "inside an exam centre school gate, {PRIYA} looking back with her blue file, emotional, while outside the gate {RAMESH} in dusty khaki clothes and broken slippers waves and smiles to encourage her",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 330,
+     "cloth": [
+      235,
+      200,
+      210
+     ],
+     "pose": "hold",
+     "expr": "cry"
+    },
+    {
+     "kind": "man",
+     "x": 680,
+     "cloth": [
+      190,
+      160,
+      100
+     ],
+     "pose": "wave",
+     "expr": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "पापा, आपकी चप्पल तक टूट गई…",
+     "show": "\"पापा, आपकी चप्पल\nतक टूट गई…\"",
+     "who": 0
+    },
+    {
+     "text": "तू पेपर पर ध्यान दे, बेटा। जा!",
+     "show": "\"तू पेपर पर\nध्यान दे, बेटा!\"",
+     "who": 1
+    },
+    {
+     "text": "प्रिया अंदर चली गई। रमेश वहीं फ़ुटपाथ पर बैठ गया।",
+     "show": "रमेश फ़ुटपाथ पर\nबैठ गया…"
+    }
+   ],
+   "sfx": [],
+   "mood": "emotional"
+  },
+  {
+   "bg": "street",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds"
+   ],
+   "ai": "close-up of {RAMESH} sitting alone on a footpath outside a school wall at sunset, holding an old mobile phone to his ear, tired face with tears in his eyes",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 540,
+     "cloth": [
+      190,
+      160,
+      100
+     ],
+     "pose": "hold",
+     "expr": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "phone",
+     "on": 0
+    }
+   ],
+   "lines": [
+    {
+     "text": "सुनो जी… सेठ कल ऑटो बेच देगा।",
+     "show": "\"सेठ कल ऑटो\nबेच देगा…\"",
+     "voice": "woman"
+    },
+    {
+     "text": "बिना ऑटो के घर कैसे चलेगा? और बेटी की पढ़ाई?",
+     "show": "ऑटो के बिना…\nघर कैसे चलेगा?"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "phone",
+     "at": 0.2
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "bg": "street",
+   "time": "sunset",
+   "cam": "shake",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "sunset outside a school wall, a big white car has stopped, {BANSAL} stepping out of the car and walking fast towards {RAMESH}, who stands up from the footpath, shocked and scared",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 330,
+     "cloth": [
+      190,
+      160,
+      100
+     ],
+     "pose": "stand",
+     "expr": "surprised"
+    },
+    {
+     "kind": "man",
+     "x": 720,
+     "cloth": [
+      235,
+      220,
+      180
+     ],
+     "pose": "point",
+     "expr": "surprised"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "तभी एक बड़ी गाड़ी आकर रुकी… उसमें से बंसल सेठ उतरा!",
+     "show": "बड़ी गाड़ी…\nबंसल सेठ!"
+    },
+    {
+     "text": "तुम ही हो वो ऑटो वाले… कल रात वाले?",
+     "show": "\"तुम ही हो…\nकल रात वाले?\"",
+     "who": 1,
+     "voice": "man2"
+    },
+    {
+     "text": "सेठ यहाँ क्यों आया था? क्या अब कुछ और छिनने वाला था?",
+     "show": "सेठ यहाँ\nक्यों आया?",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "horn",
+     "at": 0.2
+    },
+    {
+     "type": "heartbeat",
+     "at": 4
+    }
+   ],
+   "mood": "tense"
+  }
+ ]
+}
