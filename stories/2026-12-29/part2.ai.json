@@ -1,0 +1,302 @@
+{
+ "title": "ऑटो वाले पापा",
+ "file": "Auto Wale Papa",
+ "part": 2,
+ "parts": 4,
+ "true_story": false,
+ "mood": "tense",
+ "hook": "चाबी छिनी… परीक्षा 1 घंटे में!",
+ "ask": "क्या सेठ ने सही किया?",
+ "cast": {
+  "RAMESH": "Ramesh, an Indian auto-rickshaw driver about 45 years old with a thin face, a black moustache and short black hair greying at the sides, wearing a khaki uniform shirt and khaki trousers",
+  "PRIYA": "Priya, a 17-year-old Indian girl with long black hair in a neat ponytail, wearing a white salwar kameez with a light pink dupatta",
+  "SUNITA": "Sunita, an Indian woman about 42 years old with her black hair in a bun and a small red bindi, wearing a maroon cotton saree with a thin golden border",
+  "BANSAL": "Bansal seth, a plump Indian moneylender about 55 years old with a bald head, grey sideburns and a thick grey moustache, wearing a cream silk kurta, white pajama and a thick gold chain",
+  "DADAJI": "Dadaji, a thin Indian old man about 78 years old with white hair and a short white beard, wearing a white kurta pajama and a grey woollen shawl",
+  "GUARD": "a security guard, an Indian man about 40 years old with a black moustache, wearing a navy blue uniform and a navy blue cap"
+ },
+ "scenes": [
+  {
+   "bg": "street",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "close-up medium shot in a morning Indian lane, {BANSAL} laughing mockingly and dangling an auto-rickshaw key, {RAMESH} begging with folded hands, {PRIYA} with tears on her cheeks holding a blue file",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 260,
+     "cloth": [
+      235,
+      200,
+      210
+     ],
+     "pose": "hold",
+     "expr": "cry"
+    },
+    {
+     "kind": "man",
+     "x": 520,
+     "cloth": [
+      190,
+      160,
+      100
+     ],
+     "pose": "pray",
+     "expr": "sad"
+    },
+    {
+     "kind": "man",
+     "x": 790,
+     "cloth": [
+      235,
+      220,
+      180
+     ],
+     "pose": "point",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "on": 0
+    }
+   ],
+   "lines": [
+    {
+     "text": "बेटी की परीक्षा का दिन था… और सेठ ने ऑटो की चाबी छीन ली थी!",
+     "show": "परीक्षा का दिन…\nऔर चाबी छिन गई!"
+    },
+    {
+     "text": "सेठ जी, बस बेटी को छोड़ आने दीजिए।",
+     "show": "\"बस बेटी को\nछोड़ आने दीजिए!\"",
+     "who": 1
+    },
+    {
+     "text": "ऑटो वाले की बेटी डॉक्टर बनेगी? हा!",
+     "show": "\"ऑटो वाले की बेटी\nडॉक्टर बनेगी?\"",
+     "who": 2,
+     "voice": "man2"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.3
+    }
+   ],
+   "image": "aicache/p2s0.jpg"
+  },
+  {
+   "bg": "village",
+   "time": "morning",
+   "cam": "right",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds"
+   ],
+   "ai": "morning on a dusty road at the edge of town, {RAMESH} pedalling an old black bicycle with determination, {PRIYA} sitting on the back carrier holding her blue file, golden sunrise light",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 420,
+     "cloth": [
+      190,
+      160,
+      100
+     ],
+     "pose": "hold",
+     "expr": "angry"
+    },
+    {
+     "kind": "girl",
+     "x": 640,
+     "cloth": [
+      235,
+      200,
+      210
+     ],
+     "pose": "hold",
+     "expr": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "cycle",
+     "x": 540,
+     "y": 1745,
+     "s": 120,
+     "front": true
+    }
+   ],
+   "lines": [
+    {
+     "text": "रमेश ने पड़ोसी की पुरानी साइकिल उठाई।",
+     "show": "पड़ोसी की\nपुरानी साइकिल…"
+    },
+    {
+     "text": "बैठ जा बेटा। पापा पहुँचाएँगे!",
+     "show": "\"बैठ जा बेटा…\nपापा पहुँचाएँगे!\"",
+     "who": 0
+    },
+    {
+     "text": "बीस किलोमीटर… और सिर्फ़ एक घंटा।",
+     "show": "20 किलोमीटर…\nसिर्फ़ 1 घंटा!"
+    }
+   ],
+   "sfx": [],
+   "mood": "hopeful",
+   "image": "aicache/p2s1.jpg"
+  },
+  {
+   "bg": "town",
+   "time": "day",
+   "cam": "shake",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "busy town road in bright daylight, an old black bicycle lying on the ground with its chain broken, {RAMESH} sitting beside it holding the broken chain in shock, {PRIYA} standing with her hand on her mouth, worried",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 380,
+     "cloth": [
+      190,
+      160,
+      100
+     ],
+     "pose": "hold",
+     "expr": "surprised"
+    },
+    {
+     "kind": "girl",
+     "x": 680,
+     "cloth": [
+      235,
+      200,
+      210
+     ],
+     "pose": "facepalm",
+     "expr": "cry"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "आधे रास्ते में… खट! साइकिल की चेन टूट गई।",
+     "show": "खट!\nचेन टूट गई!"
+    },
+    {
+     "text": "पापा, अब मैं नहीं पहुँच पाऊँगी!",
+     "show": "\"पापा, अब नहीं\nपहुँच पाऊँगी!\"",
+     "who": 1
+    },
+    {
+     "text": "भाग, बेटा! हम दौड़कर पहुँचेंगे!",
+     "show": "\"भाग बेटा!\nदौड़कर पहुँचेंगे!\"",
+     "who": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "snap",
+     "at": 0.5
+    }
+   ],
+   "mood": "tense",
+   "image": "aicache/p2s2.jpg"
+  },
+  {
+   "bg": "school",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "wide shot of an exam centre school gate at noon, {GUARD} pulling the iron gate shut, {RAMESH} sweating and running towards it carrying a school bag, {PRIYA} running beside him with her blue file",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 250,
+     "cloth": [
+      235,
+      200,
+      210
+     ],
+     "pose": "hold",
+     "expr": "surprised"
+    },
+    {
+     "kind": "man",
+     "x": 480,
+     "cloth": [
+      190,
+      160,
+      100
+     ],
+     "pose": "raise",
+     "expr": "surprised"
+    },
+    {
+     "kind": "man",
+     "x": 780,
+     "cloth": [
+      30,
+      40,
+      90
+     ],
+     "pose": "point",
+     "expr": "angry"
+    }
+   ],
+   "props": [
+    {
+     "type": "bag",
+     "on": 1,
+     "hand": "r"
+    }
+   ],
+   "lines": [
+    {
+     "text": "पसीने से भीगा पिता, बेटी का बैग उठाए दौड़ रहा था।",
+     "show": "बेटी का बैग उठाए\nदौड़ता पिता…"
+    },
+    {
+     "text": "गेट बंद हो रहा है! अब कोई अंदर नहीं जाएगा!",
+     "show": "\"गेट बंद!\nअब कोई अंदर नहीं!\"",
+     "who": 2,
+     "voice": "man2"
+    },
+    {
+     "text": "क्या प्रिया की साल भर की मेहनत बेकार जाएगी?",
+     "show": "क्या मेहनत\nबेकार जाएगी?",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell",
+     "at": 0.3
+    },
+    {
+     "type": "heartbeat",
+     "at": 4
+    }
+   ],
+   "mood": "tense",
+   "image": "aicache/p2s3.jpg"
+  }
+ ]
+}

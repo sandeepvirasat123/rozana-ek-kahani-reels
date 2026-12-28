@@ -1,0 +1,276 @@
+{
+ "title": "ऑटो वाले पापा",
+ "file": "Auto Wale Papa",
+ "part": 4,
+ "parts": 4,
+ "true_story": false,
+ "mood": "emotional",
+ "hook": "सेठ ने जोड़े हाथ!",
+ "ask": "क्या आपके पापा ने भी ऐसा त्याग किया?",
+ "moral": "नेकी कभी बेकार नहीं जाती…\nवो लौटकर आती है",
+ "moral_spoken": "नेकी कभी बेकार नहीं जाती… वो लौटकर आती है।",
+ "cast": {
+  "RAMESH": "Ramesh, an Indian auto-rickshaw driver about 45 years old with a thin face, a black moustache and short black hair greying at the sides, wearing a khaki uniform shirt and khaki trousers",
+  "PRIYA": "Priya, a 17-year-old Indian girl with long black hair in a neat ponytail, wearing a white salwar kameez with a light pink dupatta",
+  "SUNITA": "Sunita, an Indian woman about 42 years old with her black hair in a bun and a small red bindi, wearing a maroon cotton saree with a thin golden border",
+  "BANSAL": "Bansal seth, a plump Indian moneylender about 55 years old with a bald head, grey sideburns and a thick grey moustache, wearing a cream silk kurta, white pajama and a thick gold chain",
+  "DADAJI": "Dadaji, a thin Indian old man about 78 years old with white hair and a short white beard, wearing a white kurta pajama and a grey woollen shawl",
+  "GUARD": "a security guard, an Indian man about 40 years old with a black moustache, wearing a navy blue uniform and a navy blue cap"
+ },
+ "scenes": [
+  {
+   "bg": "street",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "close-up at sunset outside a school wall, {BANSAL} standing with folded hands and tears in his eyes in front of {RAMESH}, who looks stunned",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 340,
+     "cloth": [
+      190,
+      160,
+      100
+     ],
+     "pose": "stand",
+     "expr": "surprised"
+    },
+    {
+     "kind": "man",
+     "x": 700,
+     "cloth": [
+      235,
+      220,
+      180
+     ],
+     "pose": "pray",
+     "expr": "cry"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "जिस सेठ ने सुबह ऑटो छीना था… वो अब हाथ जोड़े खड़ा था।",
+     "show": "ऑटो छीनने वाला…\nहाथ जोड़े खड़ा था!"
+    },
+    {
+     "text": "कल रात तुमने जिस बाबा को बचाया… वो मेरे पिताजी थे।",
+     "show": "\"वो बाबा…\nमेरे पिताजी थे!\"",
+     "who": 1,
+     "voice": "man2"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.3
+    }
+   ],
+   "image": "aicache/p4s0.jpg"
+  },
+  {
+   "bg": "hospital",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "motes"
+   ],
+   "ai": "bright daytime hospital room, {DADAJI} sitting up on the bed smiling gratefully and holding the hand of {RAMESH}, {BANSAL} standing beside them wiping his tears",
+   "chars": [
+    {
+     "kind": "oldman",
+     "x": 300,
+     "cloth": [
+      205,
+      205,
+      205
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    },
+    {
+     "kind": "man",
+     "x": 560,
+     "cloth": [
+      190,
+      160,
+      100
+     ],
+     "pose": "hold",
+     "expr": "joy"
+    },
+    {
+     "kind": "man",
+     "x": 820,
+     "cloth": [
+      235,
+      220,
+      180
+     ],
+     "pose": "facepalm",
+     "expr": "cry"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "डॉक्टर बोले, दस मिनट देर होती… तो मैं नहीं बचता।",
+     "show": "\"10 मिनट देर होती…\nतो मैं नहीं बचता\"",
+     "who": 0
+    },
+    {
+     "text": "बाबा को बस ख़ाकी कपड़े और ऑटो का नंबर याद था।",
+     "show": "याद था बस…\nऑटो का नंबर"
+    }
+   ],
+   "sfx": [],
+   "mood": "emotional",
+   "image": "aicache/p4s1.jpg"
+  },
+  {
+   "bg": "street",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "medium shot in an Indian lane beside a green and yellow auto-rickshaw, {BANSAL} placing the auto key back in the hand of {RAMESH}, {SUNITA} watching with joyful tears",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 250,
+     "cloth": [
+      130,
+      30,
+      50
+     ],
+     "pose": "pray",
+     "expr": "joy"
+    },
+    {
+     "kind": "man",
+     "x": 520,
+     "cloth": [
+      190,
+      160,
+      100
+     ],
+     "pose": "hold",
+     "expr": "joy"
+    },
+    {
+     "kind": "man",
+     "x": 790,
+     "cloth": [
+      235,
+      220,
+      180
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "ये लो चाबी। आज से कोई किस्त नहीं।",
+     "show": "\"ये लो चाबी…\nकोई किस्त नहीं!\"",
+     "who": 2,
+     "voice": "man2"
+    },
+    {
+     "text": "सेठ जी, मैंने तो बस इंसानियत निभाई।",
+     "show": "\"मैंने तो बस\nइंसानियत निभाई।\"",
+     "who": 1
+    }
+   ],
+   "sfx": [],
+   "mood": "hopeful",
+   "image": "aicache/p4s2.jpg"
+  },
+  {
+   "bg": "street",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds",
+    "confetti"
+   ],
+   "ai": "bright morning months later in the Indian lane, {PRIYA} in a white doctor's coat with a stethoscope sitting proudly in the back of the green and yellow auto-rickshaw, {RAMESH} in the driver seat smiling with pride, {SUNITA} waving goodbye happily",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 250,
+     "cloth": [
+      130,
+      30,
+      50
+     ],
+     "pose": "wave",
+     "expr": "happy"
+    },
+    {
+     "kind": "girl",
+     "x": 500,
+     "cloth": [
+      235,
+      200,
+      210
+     ],
+     "pose": "raise",
+     "expr": "joy"
+    },
+    {
+     "kind": "man",
+     "x": 760,
+     "cloth": [
+      190,
+      160,
+      100
+     ],
+     "pose": "stand",
+     "expr": "joy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "कुछ महीने बाद… प्रिया का नाम मेडिकल कॉलेज की लिस्ट में था!",
+     "show": "मेडिकल कॉलेज में\nप्रिया का चयन!"
+    },
+    {
+     "text": "पापा, पहले दिन मैं आपके ऑटो में ही जाऊँगी!",
+     "show": "\"पहले दिन…\nआपके ऑटो में!\"",
+     "who": 1
+    },
+    {
+     "text": "और ऑटो पर नया नाम लिखा था… डॉक्टर बेटी के पापा।",
+     "show": "\"डॉक्टर बेटी के पापा\""
+    }
+   ],
+   "sfx": [
+    {
+     "type": "cheer",
+     "at": 0.5
+    }
+   ],
+   "mood": "happy",
+   "image": "aicache/p4s3.jpg"
+  }
+ ]
+}
