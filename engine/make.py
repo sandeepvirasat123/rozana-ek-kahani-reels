@@ -305,8 +305,8 @@ def main(path,outdir):
     kk=Kokoro(os.path.join(HERE,'models','kokoro-v1.0.onnx'),os.path.join(HERE,'models','voices-v1.0.bin'))
     part,parts=S.get('part',1),S.get('parts',4); title=S['title']; scenes=list(S['scenes'])
     last=part>=parts
-    endsc=dict(bg='bokeh',cam='still',fx=['motes'],lines=[dict(voice='narrator',text=(S.get('moral_spoken') or S.get('moral','')) if last else f'आगे क्या हुआ? भाग {NUMW.get(part+1,part+1)}, {NEXT_SPOKEN.get(part+1,"जल्द ही")}।',
-            show=S.get('moral','') if last else f'आगे क्या हुआ…?\nभाग {part+1} {NEXT_SHOW.get(part+1,"जल्द")}',style='end',y=720,pre=0.4)],end=True,mood=S.get('end_mood','hopeful'))
+    endsc=dict(bg='bokeh',cam='still',fx=['motes'],lines=[dict(voice='narrator',text=((S.get('moral_spoken') or S.get('moral',''))+' ऐसी और कहानियों के लिए, रोज़ाना एक कहानी को फ़ॉलो कीजिए।') if last else 'आगे क्या होगा? जानने के लिए, रोज़ाना एक कहानी को फ़ॉलो कीजिए।',
+            show=S.get('moral','') if last else 'आगे क्या होगा…?',style='end',y=720,pre=0.4)],end=True,mood=S.get('end_mood','hopeful'))
     scenes.append(endsc)
     voice=[]; plans=[]; ta=0; regions=[]; events=[]; rains=[]
     for si,sc in enumerate(scenes):
@@ -324,7 +324,9 @@ def main(path,outdir):
         t+=sc.get('tail',0.7)
         if sc.get('end'):
             texts+=[[1.0,0,'HEART','heart',930]] if last else []
-            texts+=[[1.0,0,'Rozana Ek Kahani','brand',1060],[1.3,0,('ऐसी कहानियों के लिए Follow करें' if last else 'Follow करें, ताकि अगला भाग छूटे नहीं'),'small',1140]]; t+=1.6
+            texts+=[[1.0,0,'Rozana Ek Kahani','brand',1060],[1.3,0,'Facebook और Instagram पर Follow करें','small',1140]]
+            if S.get('ask'): texts+=[[1.8,0,S['ask']+'\nकमेंट में बताइए','small',1260]]
+            t+=1.6
         dur=round(max(t,sc.get('min',0))*FPS)/FPS
         for x in texts:
             if x[3] in('end','brand','small','heart'): x[1]=dur

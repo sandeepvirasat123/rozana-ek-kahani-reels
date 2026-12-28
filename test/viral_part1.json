@@ -1,0 +1,207 @@
+{
+ "title": "पापा की साइकिल",
+ "file": "Papa Ki Cycle",
+ "part": 1,
+ "parts": 4,
+ "true_story": false,
+ "mood": "emotional",
+ "hook": "पापा, गेट पर मत आना!",
+ "ask": "क्या रोहन ने सही किया?",
+ "cast": {
+  "PAPA": "Papa, a thin 45-year-old Indian man with short grey-black hair, grey stubble and tired kind eyes, wearing a faded navy-blue security guard uniform shirt and trousers",
+  "ROHAN": "Rohan, a 15-year-old Indian boy with neat black hair, wearing a white school shirt, grey trousers and a black school bag",
+  "MAA": "Maa, a 40-year-old Indian woman with her hair in a bun, small red bindi, wearing a simple green cotton saree"
+ },
+ "scenes": [
+  {
+   "bg": "school",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1300
+   ],
+   "fx": [],
+   "mood": "tense",
+   "ai": "medium close-up at a busy Indian school gate at noon, {ROHAN} turning away with an embarrassed angry frown while his friends watch, {PAPA} standing at the gate holding a steel tiffin box, his smile fading, harsh bright daylight",
+   "sfx": [],
+   "chars": [
+    {
+     "kind": "man",
+     "x": 360,
+     "pose": "hold",
+     "expr": "sad",
+     "cloth": [
+      40,
+      50,
+      90
+     ]
+    },
+    {
+     "kind": "boy",
+     "x": 700,
+     "pose": "stand",
+     "expr": "angry",
+     "cloth": [
+      240,
+      240,
+      240
+     ]
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "पापा, स्कूल के गेट पर मत आया करो… मुझे शर्म आती है!",
+     "show": "पापा, गेट पर मत आया करो…\nमुझे शर्म आती है!",
+     "who": 1
+    },
+    {
+     "text": "पापा के हाथ में रोहन का भूला हुआ टिफ़िन था। वो बस चुपचाप मुस्कुरा दिए।",
+     "show": "पापा के हाथ में रोहन का भूला\nहुआ टिफ़िन था। वो बस चुपचाप\nमुस्कुरा दिए।"
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1300
+   ],
+   "fx": [],
+   "mood": "sad",
+   "ai": "night inside a small one-room Indian home lit by a dim tube light, close-up of {PAPA} sitting on a charpai counting a few crumpled rupee notes from an old tin box, worried face, {MAA} standing beside him with an anxious look",
+   "sfx": [],
+   "chars": [
+    {
+     "kind": "man",
+     "x": 380,
+     "pose": "think",
+     "expr": "sad",
+     "cloth": [
+      40,
+      50,
+      90
+     ]
+    },
+    {
+     "kind": "woman",
+     "x": 680,
+     "pose": "stand",
+     "expr": "sad",
+     "cloth": [
+      60,
+      150,
+      90
+     ]
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "बोर्ड की फ़ीस की कल आख़िरी तारीख़ है… पैसे पूरे हैं?",
+     "show": "बोर्ड की फ़ीस की कल आख़िरी\nतारीख़ है… पैसे पूरे हैं?",
+     "who": 1
+    },
+    {
+     "text": "दो हज़ार कम हैं… पर रोहन को पता नहीं चलना चाहिए।",
+     "show": "दो हज़ार कम हैं… पर रोहन को\nपता नहीं चलना चाहिए।",
+     "who": 0
+    }
+   ]
+  },
+  {
+   "bg": "village",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1300
+   ],
+   "fx": [],
+   "mood": "tense",
+   "ai": "early morning in the small courtyard of a poor Indian house, an empty spot by the wall where a bicycle used to stand, {ROHAN} in school uniform looking at it confused, {MAA} in the doorway looking away with guilty wet eyes, soft cold morning light",
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 2.0
+    }
+   ],
+   "chars": [
+    {
+     "kind": "boy",
+     "x": 360,
+     "pose": "point",
+     "expr": "surprised",
+     "cloth": [
+      240,
+      240,
+      240
+     ]
+    },
+    {
+     "kind": "woman",
+     "x": 700,
+     "pose": "stand",
+     "expr": "sad",
+     "cloth": [
+      60,
+      150,
+      90
+     ]
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "अगली सुबह, पापा की पुरानी साइकिल आँगन से ग़ायब थी।",
+     "show": "अगली सुबह, पापा की पुरानी\nसाइकिल आँगन से ग़ायब थी।"
+    },
+    {
+     "text": "माँ, पापा की साइकिल कहाँ गई?",
+     "show": "माँ, पापा की साइकिल कहाँ गई?",
+     "who": 0
+    }
+   ]
+  },
+  {
+   "bg": "street",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1300
+   ],
+   "fx": [],
+   "mood": "emotional",
+   "ai": "night on a long Indian highway side road under orange street lights, view from inside a bus window: {ROHAN} with his hand on the glass and tears in his eyes, outside {PAPA} walking alone on foot in his guard uniform, tired, carrying a small bag",
+   "sfx": [],
+   "chars": [
+    {
+     "kind": "man",
+     "x": 540,
+     "pose": "stand",
+     "expr": "sad",
+     "cloth": [
+      40,
+      50,
+      90
+     ]
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "उस रात बस की खिड़की से रोहन ने देखा… पापा बारह किलोमीटर पैदल घर लौट रहे थे।",
+     "show": "उस रात बस की खिड़की से रोहन ने\nदेखा… पापा बारह किलोमीटर पैदल\nघर लौट रहे थे।"
+    },
+    {
+     "text": "आख़िर पापा की साइकिल गई कहाँ?",
+     "show": "आख़िर साइकिल गई कहाँ…?"
+    }
+   ]
+  }
+ ]
+}

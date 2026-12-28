@@ -30,6 +30,8 @@ def fix_part(P,part,parts=4):
     P['mood']=P.get('mood') if P.get('mood') in MOODS else 'hopeful'; P['true_story']=bool(P.get('true_story'))
     if P.get('hook'): P['hook']=clean(P['hook'])[:34]
     else: P.pop('hook',None)
+    if P.get('ask'): P['ask']=clean(P['ask'])[:40]
+    else: P.pop('ask',None)
     if isinstance(P.get('cast'),dict): P['cast']={re.sub(r'[^A-Z0-9_]','',str(k).upper())[:20]:str(val)[:300] for k,val in list(P['cast'].items())[:6] if str(k).strip()}
     scenes=[]
     for sc in P.get('scenes',[])[:7]:

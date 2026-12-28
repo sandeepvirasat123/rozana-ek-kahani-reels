@@ -52,7 +52,7 @@ def main(date):
         src=os.path.dirname(q[0]); os.makedirs(out,exist_ok=True)
         for f in os.listdir(src): os.replace(f'{src}/{f}',f'{out}/{f}')
         os.rmdir(src); print('used queued story',src); return out
-    titles,types=past(); true_day=(not types[-1]) if types else False
+    titles,types=past(); true_day=(len(types)>=2 and not types[-1] and not types[-2])
     if os.environ.get('STORY_TYPE') in('true','real'): true_day=os.environ['STORY_TYPE']=='true'
     fmt=open(f'{ROOT}/STORY_FORMAT.md').read()
     ex=json.load(open(sorted(glob.glob(f'{ROOT}/stories/*/part1.json'))[-1]))
@@ -68,7 +68,7 @@ def main(date):
     kind=('TRUE STORY about: '+topic+'\nVerified facts (use ONLY these facts, do not invent events, dates or quotes for real people; narrate instead of inventing dialogue for real people):\n'+facts) if true_day else \
         'REALISTIC everyday Indian life story (original, believable, no fantasy/ghosts). Pick a fresh theme: family, village, school, work, honesty, kindness, struggle and success, siblings, friendship, elders, farmers, small business, sports.'
     prompt=f'''You write daily Hindi story reels for the Facebook/Instagram page "Rozana Ek Kahani" (all ages).
-Write ONE story in 4 parts as JSON for the engine described below. Each part 4-5 scenes, 35-45 seconds (350-500 characters of speech in total, max 2-3 short lines per scene). HOOK FIRST: the first spoken line of every part (under 10 words) must be the most gripping moment, a shock, a question or a conflict; never start with 'एक गाँव में…' or a place description. Parts 2-4 start right inside the tension left by the previous part. Each part has "hook": 3-6 Hindi words shown big on screen in the first 2 seconds. Parts 1-3 end on a sharp cliffhanger question; part 4 resolves with a moral.
+Write ONE story in 4 parts as JSON for the engine described below. Each part 4-5 scenes, 35-45 seconds (350-500 characters of speech in total, max 2-3 short lines per scene). HOOK FIRST: the first spoken line of every part (under 10 words) must be the most gripping moment, a shock, a question or a conflict; never start with 'एक गाँव में…' or a place description. Parts 2-4 start right inside the tension left by the previous part. Each part has "hook": 3-6 Hindi words shown big on screen in the first 2 seconds. Parts 1-3 end on a sharp cliffhanger question; part 4 ends with an unexpected twist and a shareable moral. Choose a relatable emotional everyday Indian family story with a clear injustice or danger and suspense every 8-10 seconds; the first two lines of parts 2-4 explain the situation for a new viewer. Each part also has \"ask\": a short question that makes viewers comment (e.g. आप होते तो क्या करते?). In ai picture descriptions name the shot (close-up for emotion), the facial expression and mood lighting.
 {kind}
 
 Already used titles (never repeat): {', '.join(titles[-60:])}
@@ -84,7 +84,7 @@ Return ONLY a JSON object:
  "moral":"Hindi moral (2 short lines with \\n)","moral_spoken":"same, one line",
  "captions":["Instagram caption part 1 (Hindi, 1-2 lines, emojis ok)","part 2","part 3","part 4"],
  "hashtags":"#RozanaEkKahani #HindiStory ...(6-8 tags)",
- "parts":[{{"mood":"..","hook":"3-6 Hindi words","scenes":[...]}},{{...}},{{...}},{{...}}]}}
+ "parts":[{{"mood":"..","hook":"3-6 Hindi words","ask":"comment question","scenes":[...]}},{{...}},{{...}},{{...}}]}}
 Rules: every scene also has "ai": an English picture description using {{KEY}} for people (3D picture style). Hindi in Devanagari for text/show. Characters keep the same kind+cloth across parts. Use only listed bg/fx/sfx/props/poses/exprs. x between 150 and 950. No emoji or rupee sign inside text/show.'''
     for attempt in range(3):
         try:
@@ -92,7 +92,7 @@ Rules: every scene also has "ai": an English picture description using {{KEY}} f
             parts=S['parts']; assert len(parts)>=4
             os.makedirs(out,exist_ok=True)
             for i,p in enumerate(parts[:4],1):
-                P={'title':S['title'],'file':S.get('file'),'true_story':true_day,'mood':p.get('mood',S.get('mood')),'hook':p.get('hook'),'cast':S.get('cast',{}),'scenes':p['scenes']}
+                P={'title':S['title'],'file':S.get('file'),'true_story':true_day,'mood':p.get('mood',S.get('mood')),'hook':p.get('hook'),'ask':p.get('ask'),'cast':S.get('cast',{}),'scenes':p['scenes']}
                 if i==4: P['moral']=S.get('moral',''); P['moral_spoken']=S.get('moral_spoken','')
                 P=V.fix_part(P,i,4); json.dump(P,open(f'{out}/part{i}.json','w'),ensure_ascii=False,indent=1)
             caps=[V.BAD.sub('',c) if False else c for c in S.get('captions',[])][:4]

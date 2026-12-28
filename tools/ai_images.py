@@ -5,9 +5,11 @@ Env: CF_ACCOUNT_ID, CF_API_TOKEN, CF_MODEL (default @cf/black-forest-labs/flux-2
 import sys,os,json,time,base64,hashlib,re,requests
 ACC=os.environ.get('CF_ACCOUNT_ID'); TOK=os.environ.get('CF_API_TOKEN')
 MODEL=os.environ.get('CF_MODEL') or '@cf/black-forest-labs/flux-2-klein-4b'
-STYLE=('3D animated feature film still in the style of Pixar and Disney, cute stylised characters with big expressive eyes and '
-       'smooth skin, all characters fully clothed in modest traditional Indian clothes, soft cinematic lighting, rich colours, '
-       'detailed background, shallow depth of field, vertical 9:16 frame, characters in the middle of the frame, show only the characters described and no extra people, no text, no watermark')
+STYLE=('Cinematic 3D animated film still, high-end Pixar-quality render of an emotional Indian family drama. Natural, relatable Indian '
+       'people with realistic proportions and expressive faces showing clear emotion, ordinary everyday clothes, authentic everyday Indian '
+       'details (steel utensils, charpai, gas stove, school bags, scooters, small shops, mobile phones, calendars on the wall). Dramatic '
+       'cinematic lighting that matches the mood, film colour grading, shallow depth of field, vertical 9:16 frame, the main faces large '
+       'in the middle of the frame, everyone fully clothed and family friendly, show only the characters described and no extra people, no text, no watermark')
 W_,H_=864,1536
 def run(prompt,seed,refs=()):
     url=f'https://api.cloudflare.com/client/v4/accounts/{ACC}/ai/run/{MODEL}'
