@@ -9,7 +9,7 @@ STYLE=('Cinematic 3D animated film still, high-end Pixar-quality render of an em
        'people with realistic proportions and expressive faces showing clear emotion, ordinary everyday clothes, authentic everyday Indian '
        'details (steel utensils, charpai, gas stove, school bags, scooters, small shops, mobile phones, calendars on the wall). Dramatic '
        'cinematic lighting that matches the mood, film colour grading, shallow depth of field, vertical 9:16 frame, the main faces large '
-       'in the middle of the frame, everyone fully clothed and family friendly, show only the characters described and no extra people, no text, no watermark')
+       'in the middle of the frame, everyone fully clothed and family friendly, show only the characters described and no extra people, no text, no letters or writing on signs, no watermark')
 W_,H_=864,1536
 def run(prompt,seed,refs=()):
     url=f'https://api.cloudflare.com/client/v4/accounts/{ACC}/ai/run/{MODEL}'

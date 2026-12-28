@@ -329,7 +329,7 @@ def main(path,outdir):
             t+=1.6
         dur=round(max(t,sc.get('min',0))*FPS)/FPS
         for x in texts:
-            if x[3] in('end','brand','small','heart'): x[1]=dur
+            if x[3] in('end','brand','small','heart') or (sc.get('end') and x[3]=='part'): x[1]=dur
         for k in range(len(texts)-1):
             if texts[k][3]==texts[k+1][3]=='sub': texts[k][1]=min(texts[k][1],texts[k+1][0]-0.05)
         if texts and texts[-1][3]!='sub': texts[-1][1]=dur
