@@ -1,0 +1,277 @@
+{
+ "title": "कुँवर बाई की बकरियाँ",
+ "file": "Kunwar Bai Ki Bakriyan",
+ "parts": 4,
+ "true_story": true,
+ "cast": {
+  "KUNWAR": "Kunwar Bai, a very old thin Indian village grandmother over 100 years old from Chhattisgarh, deeply wrinkled dark face, kind tired eyes, thin white hair in a small bun, wearing a plain white cotton saree with a thin green border, silver bangles on both wrists",
+  "BAHU": "Kunwar Bai's daughter-in-law, a hard-working Indian village woman about 45 years old with a lean face, hair in a bun, small red bindi, wearing a faded dark green cotton saree with the end tucked at the waist",
+  "MASON": "a village mason, a lean Indian man about 35 years old with short black hair and a thin moustache, wearing a cream vest and a brown checked lungi, an orange cloth tied on his head",
+  "FARMER": "a village farmer, an Indian man about 45 years old with a grey-black moustache, wearing a white kurta and white dhoti with a red checked cloth on his shoulder",
+  "NEIGHBOUR": "a young Indian village woman about 30 years old with a round face, red bindi, wearing a bright yellow cotton saree with a red border"
+ },
+ "part": 3,
+ "mood": "hopeful",
+ "hook": "सौ साल की दादी, घर-घर दस्तक!",
+ "ask": "दादी को किसने बुलाया होगा?",
+ "scenes": [
+  {
+   "bg": "village",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds"
+   ],
+   "ai": "medium shot in soft morning light, curious villagers {FARMER} and {NEIGHBOUR} standing outside a mud hut looking with surprised faces at a small new brick toilet, {KUNWAR} pointing at it with a smile",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 270,
+     "cloth": [
+      238,
+      236,
+      226
+     ],
+     "pose": "stand",
+     "expr": "surprised"
+    },
+    {
+     "kind": "oldwoman",
+     "x": 540,
+     "cloth": [
+      240,
+      240,
+      228
+     ],
+     "pose": "point",
+     "expr": "happy"
+    },
+    {
+     "kind": "woman",
+     "x": 800,
+     "cloth": [
+      225,
+      185,
+      40
+     ],
+     "pose": "stand",
+     "expr": "surprised"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "बकरियाँ बेचकर, सौ साल की दादी ने, घर में शौचालय बनवा लिया था!",
+     "show": "बकरियाँ बेचकर…\nशौचालय बनवाया!"
+    },
+    {
+     "text": "पड़ोसी हैरान होकर, उसे देखने आने लगे।",
+     "show": "पड़ोसी हैरान!"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "street",
+   "time": "day",
+   "cam": "left",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "medium shot on a narrow village lane at noon, {KUNWAR} leaning on a walking stick and knocking on a wooden door of a mud house, {NEIGHBOUR} opening the door with a surprised face",
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "x": 380,
+     "cloth": [
+      240,
+      240,
+      228
+     ],
+     "pose": "wave",
+     "expr": "neutral"
+    },
+    {
+     "kind": "woman",
+     "x": 720,
+     "cloth": [
+      225,
+      185,
+      40
+     ],
+     "pose": "stand",
+     "expr": "surprised"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "अब दादी, लाठी टेककर, घर घर जाने लगीं।",
+     "show": "लाठी टेककर…\nघर-घर दस्तक"
+    },
+    {
+     "text": "सबसे कहतीं, घर में शौचालय बनाओ, बीमारी से बचो।",
+     "show": "शौचालय बनाओ…\nबीमारी से बचो!",
+     "pre": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "type": "knock",
+     "at": 0.4
+    }
+   ],
+   "mood": "hopeful"
+  },
+  {
+   "bg": "field",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "leaves"
+   ],
+   "ai": "wide shot at sunset of a village field edge, {FARMER} and {MASON} carrying bricks towards new small toilet rooms being built near huts, {KUNWAR} watching from the side with a proud smile",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 250,
+     "cloth": [
+      238,
+      236,
+      226
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    },
+    {
+     "kind": "oldwoman",
+     "x": 540,
+     "cloth": [
+      240,
+      240,
+      228
+     ],
+     "pose": "stand",
+     "expr": "happy"
+    },
+    {
+     "kind": "man",
+     "x": 820,
+     "cloth": [
+      150,
+      110,
+      80
+     ],
+     "pose": "wave",
+     "expr": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "कुछ ही हफ़्तों में, पड़ोसी और आसपास के गाँवों के किसान भी, शौचालय बनाने लगे।",
+     "show": "आसपास के गाँव भी…\nजाग उठे!"
+    },
+    {
+     "text": "प्रशासन ने भी, मदद का हाथ बढ़ाया।",
+     "show": "प्रशासन की मदद"
+    }
+   ],
+   "sfx": [],
+   "mood": "happy"
+  },
+  {
+   "bg": "village",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "confetti"
+   ],
+   "ai": "wide shot of a clean village square in bright daylight, a painted wall sign about a clean village, {KUNWAR} standing in the middle with villagers {FARMER} and {NEIGHBOUR} clapping around her",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 250,
+     "cloth": [
+      238,
+      236,
+      226
+     ],
+     "pose": "raise",
+     "expr": "joy"
+    },
+    {
+     "kind": "oldwoman",
+     "x": 540,
+     "cloth": [
+      240,
+      240,
+      228
+     ],
+     "pose": "pray",
+     "expr": "joy"
+    },
+    {
+     "kind": "woman",
+     "x": 820,
+     "cloth": [
+      225,
+      185,
+      40
+     ],
+     "pose": "raise",
+     "expr": "joy"
+    }
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "x": 540,
+     "y": 1060,
+     "s": 80,
+     "w": 2.4,
+     "h": 0.7,
+     "fs": 36,
+     "text": "स्वच्छ गाँव"
+    }
+   ],
+   "lines": [
+    {
+     "text": "एक साल के अंदर, कोटाभर्री के हर घर में, शौचालय था!",
+     "show": "हर घर में…\nशौचालय!"
+    },
+    {
+     "text": "तभी दादी के लिए, एक बुलावा आया… पर किसका?",
+     "show": "एक बुलावा…\nपर किसका?",
+     "pre": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "type": "phone",
+     "at": 3.5
+    }
+   ],
+   "mood": "tense"
+  }
+ ]
+}

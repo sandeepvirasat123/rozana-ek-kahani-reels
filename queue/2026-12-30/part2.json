@@ -1,0 +1,229 @@
+{
+ "title": "कुँवर बाई की बकरियाँ",
+ "file": "Kunwar Bai Ki Bakriyan",
+ "parts": 4,
+ "true_story": true,
+ "cast": {
+  "KUNWAR": "Kunwar Bai, a very old thin Indian village grandmother over 100 years old from Chhattisgarh, deeply wrinkled dark face, kind tired eyes, thin white hair in a small bun, wearing a plain white cotton saree with a thin green border, silver bangles on both wrists",
+  "BAHU": "Kunwar Bai's daughter-in-law, a hard-working Indian village woman about 45 years old with a lean face, hair in a bun, small red bindi, wearing a faded dark green cotton saree with the end tucked at the waist",
+  "MASON": "a village mason, a lean Indian man about 35 years old with short black hair and a thin moustache, wearing a cream vest and a brown checked lungi, an orange cloth tied on his head",
+  "FARMER": "a village farmer, an Indian man about 45 years old with a grey-black moustache, wearing a white kurta and white dhoti with a red checked cloth on his shoulder",
+  "NEIGHBOUR": "a young Indian village woman about 30 years old with a round face, red bindi, wearing a bright yellow cotton saree with a red border"
+ },
+ "part": 2,
+ "mood": "emotional",
+ "hook": "दादी ने बेच दीं अपनी बकरियाँ!",
+ "ask": "आप दादी की जगह होते तो क्या करते?",
+ "scenes": [
+  {
+   "bg": "village",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "close-up in early morning light outside a mud hut, {KUNWAR} gently stroking a small brown goat with tears in her eyes, a few more goats behind her",
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "x": 540,
+     "cloth": [
+      240,
+      240,
+      228
+     ],
+     "pose": "hold",
+     "expr": "cry"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "सौ साल की कुँवर बाई, शौचालय के लिए, अपनी बकरियाँ बेचने चलीं!",
+     "show": "शौचालय के लिए…\nबकरियाँ बेचेंगी!"
+    },
+    {
+     "text": "यही बकरियाँ, बरसों से उनका सहारा थीं।",
+     "show": "बरसों का सहारा…"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.2
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "bg": "street",
+   "time": "day",
+   "cam": "sway",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "medium shot at a dusty village market in harsh noon light, {KUNWAR} handing a rope tied to a goat to a buyer, her face sad but firm, other goats and stalls in the background",
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "x": 380,
+     "cloth": [
+      240,
+      240,
+      228
+     ],
+     "pose": "hold",
+     "expr": "sad"
+    },
+    {
+     "kind": "man",
+     "x": 700,
+     "cloth": [
+      238,
+      236,
+      226
+     ],
+     "pose": "stand",
+     "expr": "neutral"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "उन्होंने सात बकरियाँ बेचीं। हाथ आए, अठारह हज़ार रुपये।",
+     "show": "7 बकरियाँ बिकीं…\nरु. 18,000",
+     "style": "note"
+    },
+    {
+     "text": "पर शौचालय के लिए, अब भी चार हज़ार कम थे!",
+     "show": "अब भी…\nरु. 4,000 कम!",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 2.8
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "bg": "room",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "motes"
+   ],
+   "ai": "close-up inside a mud hut at sunset, {BAHU} pressing a small bundle of saved rupee notes into the hands of {KUNWAR}, both with emotional teary smiles, warm orange light from the doorway",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 380,
+     "cloth": [
+      40,
+      110,
+      60
+     ],
+     "pose": "hold",
+     "expr": "joy"
+    },
+    {
+     "kind": "oldwoman",
+     "x": 680,
+     "cloth": [
+      240,
+      240,
+      228
+     ],
+     "pose": "pray",
+     "expr": "joy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "तब बहू आगे आई। वो दिहाड़ी मज़दूरी करती थी।",
+     "show": "बहू आगे आई…"
+    },
+    {
+     "text": "अपनी मेहनत की कमाई से, उसने बाकी पैसे जुटाए।",
+     "show": "मेहनत की कमाई\nसास के लिए"
+    }
+   ],
+   "sfx": [],
+   "mood": "emotional"
+  },
+  {
+   "bg": "village",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "clouds"
+   ],
+   "ai": "medium shot in bright daylight beside a mud hut, {MASON} laying bricks for a small new toilet room, {KUNWAR} standing beside with folded hands watching proudly",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 380,
+     "cloth": [
+      150,
+      110,
+      80
+     ],
+     "pose": "wave",
+     "expr": "neutral"
+    },
+    {
+     "kind": "oldwoman",
+     "x": 700,
+     "cloth": [
+      240,
+      240,
+      228
+     ],
+     "pose": "pray",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "rocks",
+     "x": 560,
+     "y": 1740,
+     "s": 60
+    }
+   ],
+   "lines": [
+    {
+     "text": "चार मज़दूर लगे, पंद्रह दिन काम चला, और शौचालय बन गया!",
+     "show": "15 दिन में…\nशौचालय तैयार!"
+    },
+    {
+     "text": "पर कुँवर बाई का असली इरादा, अभी बाकी था…",
+     "show": "असली इरादा…\nअभी बाकी!",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "hammer",
+     "at": 0.5
+    }
+   ],
+   "mood": "hopeful"
+  }
+ ]
+}

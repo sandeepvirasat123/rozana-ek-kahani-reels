@@ -1,0 +1,221 @@
+{
+ "title": "कुँवर बाई की बकरियाँ",
+ "file": "Kunwar Bai Ki Bakriyan",
+ "parts": 4,
+ "true_story": true,
+ "cast": {
+  "KUNWAR": "Kunwar Bai, a very old thin Indian village grandmother over 100 years old from Chhattisgarh, deeply wrinkled dark face, kind tired eyes, thin white hair in a small bun, wearing a plain white cotton saree with a thin green border, silver bangles on both wrists",
+  "BAHU": "Kunwar Bai's daughter-in-law, a hard-working Indian village woman about 45 years old with a lean face, hair in a bun, small red bindi, wearing a faded dark green cotton saree with the end tucked at the waist",
+  "MASON": "a village mason, a lean Indian man about 35 years old with short black hair and a thin moustache, wearing a cream vest and a brown checked lungi, an orange cloth tied on his head",
+  "FARMER": "a village farmer, an Indian man about 45 years old with a grey-black moustache, wearing a white kurta and white dhoti with a red checked cloth on his shoulder",
+  "NEIGHBOUR": "a young Indian village woman about 30 years old with a round face, red bindi, wearing a bright yellow cotton saree with a red border"
+ },
+ "part": 1,
+ "mood": "tense",
+ "hook": "सौ साल की दादी… अंधेरे में गिरीं!",
+ "ask": "क्या दादी को बकरियाँ बेचनी चाहिए?",
+ "scenes": [
+  {
+   "bg": "field",
+   "time": "night",
+   "cam": "shake",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "close-up at dawn darkness on a rough forest path, {KUNWAR} has slipped and fallen on the stony ground, holding her knee in pain, a small lantern lying beside her, cold blue light",
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "x": 560,
+     "cloth": [
+      240,
+      240,
+      228
+     ],
+     "pose": "pray",
+     "expr": "cry"
+    }
+   ],
+   "props": [
+    {
+     "type": "lantern",
+     "x": 330,
+     "y": 1700,
+     "s": 60
+    }
+   ],
+   "lines": [
+    {
+     "text": "सौ साल से ज़्यादा की दादी… अंधेरे में, फिर गिर पड़ीं!",
+     "show": "सौ साल की दादी…\nफिर गिर पड़ीं!"
+    },
+    {
+     "text": "हर सुबह, शौच के लिए, उन्हें दूर जंगल जाना पड़ता था।",
+     "show": "हर सुबह…\nदूर जंगल तक"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 0.2
+    }
+   ],
+   "mood": "tense",
+   "lights": [
+    [
+     330,
+     1640,
+     260
+    ]
+   ]
+  },
+  {
+   "bg": "village",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds"
+   ],
+   "ai": "wide shot of a small poor village of mud houses with tiled roofs in Chhattisgarh in soft morning light, {KUNWAR} sitting on the doorstep of a mud hut with a few goats near her, smiling softly",
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "x": 560,
+     "cloth": [
+      240,
+      240,
+      228
+     ],
+     "pose": "stand",
+     "expr": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "ये हैं कुँवर बाई यादव, छत्तीसगढ़ के धमतरी ज़िले के, कोटाभर्री गाँव की।",
+     "show": "कुँवर बाई यादव\nकोटाभर्री, धमतरी"
+    },
+    {
+     "text": "घर बहुत ग़रीब था। उनकी पूँजी बस, बीस पच्चीस बकरियाँ थीं।",
+     "show": "पूँजी बस…\n20-25 बकरियाँ"
+    }
+   ],
+   "sfx": [],
+   "mood": "hopeful"
+  },
+  {
+   "bg": "school",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "medium shot of a village meeting in a school courtyard, {KUNWAR} sitting on a mat in the front row listening carefully with surprised eyes, a crowd of villagers blurred behind her, bright daylight",
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "x": 540,
+     "cloth": [
+      240,
+      240,
+      228
+     ],
+     "pose": "think",
+     "expr": "surprised"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "दो हज़ार पंद्रह में, गाँव की एक सभा में, उन्होंने सुना…",
+     "show": "2015…\nगाँव की सभा"
+    },
+    {
+     "text": "खुले में शौच से, बीमारियाँ फैलती हैं। दादी सोच में पड़ गईं।",
+     "show": "खुले में शौच =\nबीमारी!",
+     "pre": 0.3
+    }
+   ],
+   "sfx": [],
+   "mood": "tense"
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "close-up inside a dim mud hut at night, {KUNWAR} and {BAHU} sitting on the floor beside a small oil lamp, {BAHU} looking worried, {KUNWAR} looking determined",
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "x": 380,
+     "cloth": [
+      240,
+      240,
+      228
+     ],
+     "pose": "think",
+     "expr": "neutral"
+    },
+    {
+     "kind": "woman",
+     "x": 700,
+     "cloth": [
+      40,
+      110,
+      60
+     ],
+     "pose": "stand",
+     "expr": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "lamp",
+     "x": 540,
+     "y": 1560,
+     "s": 55
+    }
+   ],
+   "lines": [
+    {
+     "text": "उन्होंने ठान लिया, घर में ही शौचालय बनेगा। पर ख़र्च था, बाईस हज़ार रुपये!",
+     "show": "शौचालय का ख़र्च\nरु. 22,000",
+     "style": "note"
+    },
+    {
+     "text": "घर में दो वक़्त की रोटी मुश्किल थी… तभी दादी की नज़र, बकरियों पर पड़ी।",
+     "show": "दादी की नज़र…\nबकरियों पर!",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 2.5
+    }
+   ],
+   "mood": "tense",
+   "lights": [
+    [
+     540,
+     1500,
+     260
+    ]
+   ]
+  }
+ ]
+}
