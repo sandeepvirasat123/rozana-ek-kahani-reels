@@ -1,0 +1,227 @@
+{
+ "title": "कुँवर बाई की बकरियाँ",
+ "file": "Kunwar Bai Ki Bakriyan",
+ "parts": 4,
+ "true_story": true,
+ "cast": {
+  "KUNWAR": "Kunwar Bai, a very old thin Indian village grandmother over 100 years old from Chhattisgarh, deeply wrinkled dark face, kind tired eyes, thin white hair in a small bun, wearing a plain white cotton saree with a thin green border, silver bangles on both wrists",
+  "BAHU": "Kunwar Bai's daughter-in-law, a hard-working Indian village woman about 45 years old with a lean face, hair in a bun, small red bindi, wearing a faded dark green cotton saree with the end tucked at the waist",
+  "MASON": "a village mason, a lean Indian man about 35 years old with short black hair and a thin moustache, wearing a cream vest and a brown checked lungi, an orange cloth tied on his head",
+  "FARMER": "a village farmer, an Indian man about 45 years old with a grey-black moustache, wearing a white kurta and white dhoti with a red checked cloth on his shoulder",
+  "NEIGHBOUR": "a young Indian village woman about 30 years old with a round face, red bindi, wearing a bright yellow cotton saree with a red border"
+ },
+ "part": 4,
+ "mood": "emotional",
+ "hook": "गाँव कभी न छोड़ने वाली दादी…",
+ "ask": "क्या आपके गाँव में भी ऐसी कोई दादी है?",
+ "moral": "बदलाव की कोई उम्र नहीं होती…\nबस हिम्मत चाहिए",
+ "moral_spoken": "बदलाव की कोई उम्र नहीं होती… बस हिम्मत चाहिए।",
+ "scenes": [
+  {
+   "bg": "town",
+   "time": "morning",
+   "cam": "right",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "medium shot in early morning, {KUNWAR} in her white saree sitting nervously in the back seat window of a jeep on a village road, {BAHU} beside her, both with wide amazed eyes",
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "x": 380,
+     "cloth": [
+      240,
+      240,
+      228
+     ],
+     "pose": "pray",
+     "expr": "surprised"
+    },
+    {
+     "kind": "woman",
+     "x": 700,
+     "cloth": [
+      40,
+      110,
+      60
+     ],
+     "pose": "stand",
+     "expr": "surprised"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "बकरियाँ बेचकर, शौचालय बनाने वाली कुँवर बाई ने, कभी अपना गाँव नहीं छोड़ा था।",
+     "show": "कभी गाँव\nनहीं छोड़ा था…"
+    },
+    {
+     "text": "पर आज, उन्हें एक बड़े सरकारी समारोह में बुलाया गया था!",
+     "show": "बड़ा समारोह…\nबुलावा!",
+     "pre": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "type": "horn",
+     "at": 0.5
+    }
+   ],
+   "mood": "tense",
+   "image": "aicache/p4s0.jpg"
+  },
+  {
+   "bg": "stage",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "sparkles"
+   ],
+   "ai": "wide shot of a large open-air government function with a decorated stage and a big crowd, {KUNWAR} standing on the stage with folded hands, a marigold garland around her neck, overwhelmed and teary",
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "x": 540,
+     "cloth": [
+      240,
+      240,
+      228
+     ],
+     "pose": "pray",
+     "expr": "cry"
+    }
+   ],
+   "props": [
+    {
+     "type": "flowers",
+     "on": 0
+    }
+   ],
+   "lines": [
+    {
+     "text": "इक्कीस फ़रवरी, दो हज़ार सोलह, राजनांदगाँव ज़िले का कुर्रूभाट गाँव।",
+     "show": "21 फ़रवरी 2016\nराजनांदगाँव"
+    },
+    {
+     "text": "मंच पर, देश के प्रधानमंत्री ने, झुककर, कुँवर बाई के पैर छू लिए!",
+     "show": "प्रधानमंत्री ने\nपैर छू लिए!",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "cheer",
+     "at": 4.0
+    }
+   ],
+   "mood": "emotional",
+   "image": "aicache/p4s1.jpg"
+  },
+  {
+   "bg": "village",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds"
+   ],
+   "ai": "close-up at sunset outside her mud hut, {KUNWAR} smiling shyly with tears of joy, {BAHU} beside her laughing happily, warm golden light",
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "x": 380,
+     "cloth": [
+      240,
+      240,
+      228
+     ],
+     "pose": "stand",
+     "expr": "joy"
+    },
+    {
+     "kind": "woman",
+     "x": 700,
+     "cloth": [
+      40,
+      110,
+      60
+     ],
+     "pose": "stand",
+     "expr": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "वो स्वच्छ भारत अभियान की, पहचान बन गईं। धमतरी, राज्य का पहला खुले में शौच मुक्त ज़िला बना।",
+     "show": "धमतरी…\nराज्य में पहला!"
+    },
+    {
+     "text": "दादी ने कहा, मैंने कभी नहीं सोचा था, एक दिन इतनी मशहूर हो जाऊँगी।",
+     "show": "\"कभी नहीं सोचा था…\nइतनी मशहूर हो जाऊँगी\"",
+     "who": 0
+    }
+   ],
+   "sfx": [],
+   "mood": "happy",
+   "image": "aicache/p4s2.jpg"
+  },
+  {
+   "bg": "bokeh",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "fireflies"
+   ],
+   "ai": "a gentle memorial picture at night, a soft glowing oil lamp beside a framed photo of {KUNWAR} smiling, marigold flowers around it, warm calm light",
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "x": 540,
+     "cloth": [
+      240,
+      240,
+      228
+     ],
+     "pose": "pray",
+     "expr": "closed"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "फ़रवरी दो हज़ार अठारह में, क़रीब एक सौ छह साल की उम्र में, कुँवर बाई दुनिया से चली गईं।",
+     "show": "2018…\nकुँवर बाई अलविदा"
+    },
+    {
+     "text": "पर उनकी सात बकरियों ने, हज़ारों घरों की सोच बदल दी।",
+     "show": "7 बकरियाँ…\nहज़ारों घर बदले",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [],
+   "mood": "emotional",
+   "lights": [
+    [
+     540,
+     1300,
+     300
+    ]
+   ],
+   "image": "aicache/p4s3.jpg"
+  }
+ ]
+}
