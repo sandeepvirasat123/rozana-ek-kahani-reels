@@ -1,0 +1,283 @@
+{
+ "title": "माँ के कंगन",
+ "file": "Maa Ke Kangan",
+ "parts": 4,
+ "true_story": false,
+ "cast": {
+  "KAMLA": "Kamla, an Indian mother-in-law about 58 years old with grey hair in a bun, a round kind face, a red bindi and thin golden bangles, wearing a dark green cotton saree with a thin red border",
+  "MEERA": "Meera, a 26-year-old Indian young wife with long black hair in a braid, red sindoor in her hair parting and a small red bindi, wearing a mustard yellow cotton saree",
+  "VIKAS": "Vikas, an Indian man about 30 years old with short black hair and a clean-shaven face, wearing a light blue shirt and dark grey trousers",
+  "PUSHPA": "Pushpa, a plump Indian neighbour woman about 50 years old with curly black hair in a bun and a big red bindi, wearing a purple saree",
+  "LALA": "Lala ji, an old Indian jeweller about 65 years old with white hair, round glasses and a white moustache, wearing a white kurta with a black waistcoat",
+  "RAMDIN": "Ramdin, Meera's thin father, an Indian village man about 62 years old with a grey moustache, wearing a brown kurta, white dhoti and a white turban"
+ },
+ "part": 1,
+ "mood": "tense",
+ "hook": "कंगन चोरी! शक बहू पर!",
+ "ask": "क्या मीरा चोर है? आपको क्या लगता है?",
+ "scenes": [
+  {
+   "bg": "room",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "close-up, morning light from a window in a simple Indian home, {KAMLA} holding an open empty red velvet jewellery box with a shocked open mouth, {MEERA} standing behind her looking worried, {VIKAS} in the doorway",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 260,
+     "cloth": [
+      225,
+      175,
+      40
+     ],
+     "pose": "stand",
+     "expr": "surprised"
+    },
+    {
+     "kind": "oldwoman",
+     "x": 540,
+     "cloth": [
+      40,
+      110,
+      65
+     ],
+     "pose": "hold",
+     "expr": "surprised"
+    },
+    {
+     "kind": "man",
+     "x": 820,
+     "cloth": [
+      110,
+      160,
+      215
+     ],
+     "pose": "raise",
+     "expr": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "tiffin",
+     "on": 1,
+     "color": [
+      170,
+      30,
+      40
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "text": "मेरे सोने के कंगन… डिब्बे से ग़ायब हैं!",
+     "show": "\"मेरे सोने के कंगन…\nग़ायब हैं!\"",
+     "who": 1
+    },
+    {
+     "text": "मीरा की शादी को अभी छह महीने हुए थे… और घर में पहली बार चोरी हुई थी।",
+     "show": "शादी को 6 महीने…\nऔर पहली चोरी!"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 0.3
+    }
+   ],
+   "mood": "tense",
+   "image": "aicache/p1s0.jpg"
+  },
+  {
+   "bg": "street",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "medium shot, harsh noon light in a narrow Indian town lane outside a house door, {PUSHPA} whispering into the ear of {KAMLA} with raised eyebrows, {KAMLA} looking shocked",
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "x": 360,
+     "cloth": [
+      40,
+      110,
+      65
+     ],
+     "pose": "stand",
+     "expr": "surprised"
+    },
+    {
+     "kind": "woman",
+     "x": 680,
+     "cloth": [
+      120,
+      50,
+      135
+     ],
+     "pose": "point",
+     "expr": "angry"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "कल मैंने तुम्हारी बहू को सुनार की दुकान से निकलते देखा था!",
+     "show": "\"कल बहू सुनार की\nदुकान से निकली थी!\"",
+     "who": 1
+    },
+    {
+     "text": "हाथ में एक थैली भी थी… सोच लो कमला!",
+     "show": "\"हाथ में थैली थी…\nसोच लो कमला!\"",
+     "who": 1
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.2
+    }
+   ],
+   "image": "aicache/p1s1.jpg"
+  },
+  {
+   "bg": "kitchen",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "medium shot in a small Indian kitchen at sunset with orange light through the window, {VIKAS} asking a question with a serious face, {MEERA} near the stove looking down, holding a steel plate",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "cloth": [
+      225,
+      175,
+      40
+     ],
+     "pose": "hold",
+     "expr": "sad"
+    },
+    {
+     "kind": "man",
+     "x": 690,
+     "cloth": [
+      110,
+      160,
+      215
+     ],
+     "pose": "think",
+     "expr": "neutral"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "मीरा… क्या तुम कल सुनार के पास गई थीं?",
+     "show": "\"क्या तुम सुनार के\nपास गई थीं?\"",
+     "who": 1
+    },
+    {
+     "text": "हाँ… गई थी।",
+     "show": "\"हाँ… गई थी।\"",
+     "who": 0
+    },
+    {
+     "text": "पर क्यों गई थी… ये मीरा ने नहीं बताया।",
+     "show": "पर क्यों…?\nये नहीं बताया!",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 3
+    }
+   ],
+   "mood": "tense",
+   "image": "aicache/p1s2.jpg"
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "close-up at night in an Indian home under a dim tube light, {KAMLA} pointing angrily towards the door, {MEERA} crying with folded hands, {VIKAS} standing silent between them",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 260,
+     "cloth": [
+      225,
+      175,
+      40
+     ],
+     "pose": "pray",
+     "expr": "cry"
+    },
+    {
+     "kind": "man",
+     "x": 540,
+     "cloth": [
+      110,
+      160,
+      215
+     ],
+     "pose": "stand",
+     "expr": "sad"
+    },
+    {
+     "kind": "oldwoman",
+     "x": 820,
+     "cloth": [
+      40,
+      110,
+      65
+     ],
+     "pose": "point",
+     "expr": "angry"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "जिस घर में भरोसा नहीं, वहाँ बहू नहीं रह सकती!",
+     "show": "\"जहाँ भरोसा नहीं…\nवहाँ बहू नहीं!\"",
+     "who": 2
+    },
+    {
+     "text": "उसी रात मीरा ने रोते हुए अपने पिता को फ़ोन किया… क्या मीरा सच में चोर थी?",
+     "show": "क्या मीरा सच में\nचोर थी?",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "door",
+     "at": 0.2
+    },
+    {
+     "type": "phone",
+     "at": 4
+    }
+   ],
+   "mood": "emotional",
+   "image": "aicache/p1s3.jpg"
+  }
+ ]
+}

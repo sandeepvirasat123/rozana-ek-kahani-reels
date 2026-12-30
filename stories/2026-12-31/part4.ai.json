@@ -1,0 +1,288 @@
+{
+ "title": "माँ के कंगन",
+ "file": "Maa Ke Kangan",
+ "parts": 4,
+ "true_story": false,
+ "cast": {
+  "KAMLA": "Kamla, an Indian mother-in-law about 58 years old with grey hair in a bun, a round kind face, a red bindi and thin golden bangles, wearing a dark green cotton saree with a thin red border",
+  "MEERA": "Meera, a 26-year-old Indian young wife with long black hair in a braid, red sindoor in her hair parting and a small red bindi, wearing a mustard yellow cotton saree",
+  "VIKAS": "Vikas, an Indian man about 30 years old with short black hair and a clean-shaven face, wearing a light blue shirt and dark grey trousers",
+  "PUSHPA": "Pushpa, a plump Indian neighbour woman about 50 years old with curly black hair in a bun and a big red bindi, wearing a purple saree",
+  "LALA": "Lala ji, an old Indian jeweller about 65 years old with white hair, round glasses and a white moustache, wearing a white kurta with a black waistcoat",
+  "RAMDIN": "Ramdin, Meera's thin father, an Indian village man about 62 years old with a grey moustache, wearing a brown kurta, white dhoti and a white turban"
+ },
+ "part": 4,
+ "mood": "emotional",
+ "hook": "डिब्बे में असली कंगन!",
+ "ask": "क्या आपने कभी किसी पर ग़लत शक किया?",
+ "moral": "रिश्ते शक से नहीं…\nभरोसे से चलते हैं",
+ "moral_spoken": "रिश्ते शक से नहीं… भरोसे से चलते हैं।",
+ "scenes": [
+  {
+   "bg": "room",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "sparkles"
+   ],
+   "ai": "close-up in an Indian living room in soft daylight, {LALA} opening a small red velvet box showing two shining real gold bangles, {KAMLA} staring at them with an open mouth and wet eyes",
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "x": 360,
+     "cloth": [
+      40,
+      110,
+      65
+     ],
+     "pose": "stand",
+     "expr": "surprised"
+    },
+    {
+     "kind": "oldman",
+     "x": 700,
+     "cloth": [
+      35,
+      35,
+      40
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "tiffin",
+     "on": 1,
+     "color": [
+      170,
+      30,
+      40
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "text": "माँ ने बेटे की फ़ीस के लिए कंगन गिरवी रखे थे… और बहू पर चोरी का शक था!",
+     "show": "माँ ने कंगन गिरवी रखे…\nशक बहू पर था!"
+    },
+    {
+     "text": "ये आपके असली कंगन हैं, बहन जी। गिरवी से छुड़ा लिए गए हैं।",
+     "show": "\"आपके असली कंगन…\nछुड़ा लिए गए!\"",
+     "who": 1,
+     "voice": "oldman"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell",
+     "at": 0.3
+    }
+   ],
+   "image": "aicache/p4s0.jpg"
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "medium shot, {LALA} pointing proudly at {MEERA}, who stands shyly with her head down, {KAMLA} turning to look at her with shock and tears",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 260,
+     "cloth": [
+      225,
+      175,
+      40
+     ],
+     "pose": "stand",
+     "expr": "sad"
+    },
+    {
+     "kind": "oldwoman",
+     "x": 540,
+     "cloth": [
+      40,
+      110,
+      65
+     ],
+     "pose": "stand",
+     "expr": "cry"
+    },
+    {
+     "kind": "oldman",
+     "x": 820,
+     "cloth": [
+      35,
+      35,
+      40
+     ],
+     "pose": "point",
+     "expr": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "छुड़ाए किसने? आपकी बहू ने! छह महीने की ट्यूशन की कमाई से।",
+     "show": "\"बहू ने छुड़ाए!\n6 महीने की कमाई से!\"",
+     "who": 2,
+     "voice": "oldman"
+    },
+    {
+     "text": "नकली कंगन काले पड़ गए थे माँजी… संदूक में पर्ची मिली, तो सोचा चुपके से असली लौटा दूँ।",
+     "show": "\"सोचा चुपके से\nअसली लौटा दूँ…\"",
+     "who": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.2
+    }
+   ],
+   "mood": "emotional",
+   "image": "aicache/p4s1.jpg"
+  },
+  {
+   "bg": "room",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "close-up at sunset with warm golden light, {KAMLA} hugging {MEERA} tightly, both crying tears of joy, {VIKAS} touching his mother's feet",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 330,
+     "cloth": [
+      225,
+      175,
+      40
+     ],
+     "pose": "hold",
+     "expr": "joy"
+    },
+    {
+     "kind": "oldwoman",
+     "x": 560,
+     "cloth": [
+      40,
+      110,
+      65
+     ],
+     "pose": "hold",
+     "expr": "cry"
+    },
+    {
+     "kind": "man",
+     "x": 820,
+     "cloth": [
+      110,
+      160,
+      215
+     ],
+     "pose": "pray",
+     "expr": "cry"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "मुझे माफ़ कर दे बेटी… मैंने तुझे चोर कहा।",
+     "show": "\"माफ़ कर दे बेटी…\nमैंने तुझे चोर कहा।\"",
+     "who": 1
+    },
+    {
+     "text": "माँ, आपने मेरे लिए अपने कंगन तक दे दिए थे…",
+     "show": "\"आपने मेरे लिए\nकंगन तक दे दिए…\"",
+     "who": 2
+    }
+   ],
+   "sfx": [],
+   "mood": "emotional",
+   "image": "aicache/p4s2.jpg"
+  },
+  {
+   "bg": "street",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "sparkles",
+    "confetti"
+   ],
+   "ai": "medium shot at sunset outside the house door in an Indian lane, {KAMLA} smiling and sliding the gold bangles onto the wrists of {MEERA}, who smiles with happy tears, {PUSHPA} watching from the side looking embarrassed",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 300,
+     "cloth": [
+      225,
+      175,
+      40
+     ],
+     "pose": "hold",
+     "expr": "joy"
+    },
+    {
+     "kind": "oldwoman",
+     "x": 560,
+     "cloth": [
+      40,
+      110,
+      65
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    },
+    {
+     "kind": "woman",
+     "x": 830,
+     "cloth": [
+      120,
+      50,
+      135
+     ],
+     "pose": "facepalm",
+     "expr": "sad"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "आज से ये कंगन तेरे हैं… तू ही इस घर की असली दौलत है।",
+     "show": "\"तू ही इस घर की\nअसली दौलत है।\"",
+     "who": 1
+    },
+    {
+     "text": "जिस बहू पर चोरी का शक था… वही माँ का खोया मान लौटा लाई।",
+     "show": "जिस पर शक था…\nवही मान लौटा लाई!"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "cheer",
+     "at": 0.5
+    }
+   ],
+   "mood": "happy",
+   "image": "aicache/p4s3.jpg"
+  }
+ ]
+}

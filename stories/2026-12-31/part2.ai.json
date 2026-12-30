@@ -1,0 +1,276 @@
+{
+ "title": "माँ के कंगन",
+ "file": "Maa Ke Kangan",
+ "parts": 4,
+ "true_story": false,
+ "cast": {
+  "KAMLA": "Kamla, an Indian mother-in-law about 58 years old with grey hair in a bun, a round kind face, a red bindi and thin golden bangles, wearing a dark green cotton saree with a thin red border",
+  "MEERA": "Meera, a 26-year-old Indian young wife with long black hair in a braid, red sindoor in her hair parting and a small red bindi, wearing a mustard yellow cotton saree",
+  "VIKAS": "Vikas, an Indian man about 30 years old with short black hair and a clean-shaven face, wearing a light blue shirt and dark grey trousers",
+  "PUSHPA": "Pushpa, a plump Indian neighbour woman about 50 years old with curly black hair in a bun and a big red bindi, wearing a purple saree",
+  "LALA": "Lala ji, an old Indian jeweller about 65 years old with white hair, round glasses and a white moustache, wearing a white kurta with a black waistcoat",
+  "RAMDIN": "Ramdin, Meera's thin father, an Indian village man about 62 years old with a grey moustache, wearing a brown kurta, white dhoti and a white turban"
+ },
+ "part": 2,
+ "mood": "sad",
+ "hook": "बहू का बैग तैयार!",
+ "ask": "क्या कमला ने सही किया?",
+ "scenes": [
+  {
+   "bg": "room",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "medium shot, early morning in a simple Indian bedroom, {MEERA} with tears in her eyes packing clothes into a small brown bag on a cot, {VIKAS} standing near the window watching her helplessly",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 360,
+     "cloth": [
+      225,
+      175,
+      40
+     ],
+     "pose": "hold",
+     "expr": "cry"
+    },
+    {
+     "kind": "man",
+     "x": 720,
+     "cloth": [
+      110,
+      160,
+      215
+     ],
+     "pose": "think",
+     "expr": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "bag",
+     "on": 0,
+     "color": [
+      130,
+      85,
+      45
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "text": "सास के सोने के कंगन ग़ायब थे… और शक बहू मीरा पर था!",
+     "show": "सास के कंगन ग़ायब…\nशक बहू पर!"
+    },
+    {
+     "text": "बस एक बार सच बता दो, मीरा।",
+     "show": "\"बस एक बार\nसच बता दो!\"",
+     "who": 1
+    },
+    {
+     "text": "वक़्त आने पर सब बता दूँगी।",
+     "show": "\"वक़्त आने पर\nसब बता दूँगी।\"",
+     "who": 0
+    }
+   ],
+   "sfx": [],
+   "mood": "emotional",
+   "image": "aicache/p2s0.jpg"
+  },
+  {
+   "bg": "terrace",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "clouds",
+    "birds"
+   ],
+   "ai": "medium shot on a sunny Indian rooftop with clothes drying on a line, {PUSHPA} talking loudly with her hands on her hips, {KAMLA} wiping tears with the end of her saree",
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "x": 330,
+     "cloth": [
+      40,
+      110,
+      65
+     ],
+     "pose": "facepalm",
+     "expr": "cry"
+    },
+    {
+     "kind": "woman",
+     "x": 690,
+     "cloth": [
+      120,
+      50,
+      135
+     ],
+     "pose": "point",
+     "expr": "angry"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "पूरे मोहल्ले को पता चल गया है… बहू ने तुम्हारी नाक कटवा दी!",
+     "show": "\"पूरे मोहल्ले को\nपता चल गया!\"",
+     "who": 1
+    },
+    {
+     "text": "कमला चुप रही… पर उसके मन में कुछ और ही डर था।",
+     "show": "पर कमला के मन में\nकोई और डर था…"
+    }
+   ],
+   "sfx": [],
+   "image": "aicache/p2s1.jpg"
+  },
+  {
+   "bg": "room",
+   "time": "sunset",
+   "cam": "shake",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "close-up at sunset in a dim storeroom, {KAMLA} kneeling beside an old open tin trunk, searching through old papers with trembling hands and a frightened face",
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "x": 540,
+     "cloth": [
+      40,
+      110,
+      65
+     ],
+     "pose": "hold",
+     "expr": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "on": 0
+    }
+   ],
+   "lines": [
+    {
+     "text": "कमला ने पुराना संदूक खोला… और उसके हाथ काँप गए।",
+     "show": "पुराना संदूक…\nहाथ काँप गए!"
+    },
+    {
+     "text": "वो पर्ची… वो पर्ची भी ग़ायब है!",
+     "show": "\"वो पर्ची भी\nग़ायब है!\"",
+     "who": 0
+    },
+    {
+     "text": "कौन-सी पर्ची? ये राज़ कमला ने दस साल से सबसे छुपाया था।",
+     "show": "कौन-सी पर्ची?\n10 साल पुराना राज़!",
+     "pre": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 0.5
+    }
+   ],
+   "mood": "tense",
+   "image": "aicache/p2s2.jpg"
+  },
+  {
+   "bg": "street",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "medium shot in front of an Indian house door in daylight, {RAMDIN} with folded hands and a sad face, {MEERA} touching the feet of {KAMLA}, who turns her face away",
+   "chars": [
+    {
+     "kind": "oldman",
+     "x": 240,
+     "cloth": [
+      140,
+      95,
+      55
+     ],
+     "pose": "pray",
+     "expr": "sad"
+    },
+    {
+     "kind": "woman",
+     "x": 520,
+     "cloth": [
+      225,
+      175,
+      40
+     ],
+     "pose": "pray",
+     "expr": "cry"
+    },
+    {
+     "kind": "oldwoman",
+     "x": 800,
+     "cloth": [
+      40,
+      110,
+      65
+     ],
+     "pose": "stand",
+     "expr": "sad",
+     "back": true
+    }
+   ],
+   "props": [
+    {
+     "type": "bag",
+     "x": 400,
+     "y": 1720,
+     "s": 60,
+     "color": [
+      130,
+      85,
+      45
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "text": "बेटी को ले जाने आया हूँ, समधन जी।",
+     "show": "\"बेटी को ले जाने\nआया हूँ।\"",
+     "who": 0,
+     "voice": "oldman"
+    },
+    {
+     "text": "मीरा ने सास के पैर छुए… पर कमला ने मुँह फेर लिया।",
+     "show": "सास ने मुँह\nफेर लिया…"
+    },
+    {
+     "text": "बस छूटने में दस मिनट बाक़ी थे… क्या मीरा सच में ये घर छोड़ देगी?",
+     "show": "क्या मीरा सच में\nघर छोड़ देगी?",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "door",
+     "at": 0.2
+    }
+   ],
+   "mood": "sad",
+   "image": "aicache/p2s3.jpg"
+  }
+ ]
+}
