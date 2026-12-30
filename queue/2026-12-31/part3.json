@@ -1,0 +1,292 @@
+{
+ "title": "माँ के कंगन",
+ "file": "Maa Ke Kangan",
+ "parts": 4,
+ "true_story": false,
+ "cast": {
+  "KAMLA": "Kamla, an Indian mother-in-law about 58 years old with grey hair in a bun, a round kind face, a red bindi and thin golden bangles, wearing a dark green cotton saree with a thin red border",
+  "MEERA": "Meera, a 26-year-old Indian young wife with long black hair in a braid, red sindoor in her hair parting and a small red bindi, wearing a mustard yellow cotton saree",
+  "VIKAS": "Vikas, an Indian man about 30 years old with short black hair and a clean-shaven face, wearing a light blue shirt and dark grey trousers",
+  "PUSHPA": "Pushpa, a plump Indian neighbour woman about 50 years old with curly black hair in a bun and a big red bindi, wearing a purple saree",
+  "LALA": "Lala ji, an old Indian jeweller about 65 years old with white hair, round glasses and a white moustache, wearing a white kurta with a black waistcoat",
+  "RAMDIN": "Ramdin, Meera's thin father, an Indian village man about 62 years old with a grey moustache, wearing a brown kurta, white dhoti and a white turban"
+ },
+ "part": 3,
+ "mood": "tense",
+ "hook": "माँ का 10 साल पुराना राज़!",
+ "ask": "डिब्बे में क्या होगा? कमेंट करें",
+ "scenes": [
+  {
+   "bg": "street",
+   "time": "day",
+   "cam": "right",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "wide shot of a narrow Indian town lane in daylight, {MEERA} walking away with a brown bag beside {RAMDIN}, {VIKAS} running after them with his hand raised, calling out",
+   "chars": [
+    {
+     "kind": "oldman",
+     "x": 250,
+     "cloth": [
+      140,
+      95,
+      55
+     ],
+     "pose": "stand",
+     "expr": "sad"
+    },
+    {
+     "kind": "woman",
+     "x": 470,
+     "cloth": [
+      225,
+      175,
+      40
+     ],
+     "pose": "hold",
+     "expr": "sad"
+    },
+    {
+     "kind": "man",
+     "x": 800,
+     "cloth": [
+      110,
+      160,
+      215
+     ],
+     "pose": "raise",
+     "expr": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "bag",
+     "on": 1,
+     "color": [
+      130,
+      85,
+      45
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "text": "चोरी के शक में बहू मीरा घर छोड़कर जा रही थी… तभी विकास दौड़ा।",
+     "show": "चोरी के शक में\nबहू जा रही थी…"
+    },
+    {
+     "text": "रुको मीरा! माँ की एक पर्ची भी ग़ायब है… क्या वो भी तुमने ली?",
+     "show": "\"माँ की पर्ची भी\nतुमने ली?\"",
+     "who": 2
+    },
+    {
+     "text": "आपको… पर्ची के बारे में पता चल गया?",
+     "show": "\"आपको पर्ची का\nपता चल गया?\"",
+     "who": 1
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.3
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "bg": "room",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "close-up at sunset in an Indian living room, {VIKAS} holding the shoulders of {KAMLA}, who sits on a cot crying with her face in her hands, warm orange window light",
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "x": 380,
+     "cloth": [
+      40,
+      110,
+      65
+     ],
+     "pose": "facepalm",
+     "expr": "cry"
+    },
+    {
+     "kind": "man",
+     "x": 700,
+     "cloth": [
+      110,
+      160,
+      215
+     ],
+     "pose": "hold",
+     "expr": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "cot",
+     "x": 380,
+     "y": 1720,
+     "s": 90,
+     "front": false
+    }
+   ],
+   "lines": [
+    {
+     "text": "माँ, सच बताओ… कौन-सी पर्ची?",
+     "show": "\"माँ, सच बताओ…\nकौन-सी पर्ची?\"",
+     "who": 1
+    },
+    {
+     "text": "वो… गिरवी की पर्ची थी, बेटा।",
+     "show": "\"वो गिरवी की\nपर्ची थी, बेटा।\"",
+     "who": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 0.2
+    }
+   ],
+   "mood": "emotional"
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "flashback, warm diya light at night ten years ago, {KAMLA} quietly handing her gold bangles across a wooden counter to {LALA} in a small old jewellery shop, her eyes full of tears",
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "x": 360,
+     "cloth": [
+      40,
+      110,
+      65
+     ],
+     "pose": "hold",
+     "expr": "sad"
+    },
+    {
+     "kind": "oldman",
+     "x": 700,
+     "cloth": [
+      35,
+      35,
+      40
+     ],
+     "pose": "hold",
+     "expr": "neutral"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "दस साल पहले, तेरी इंजीनियरिंग की फ़ीस के लिए मैंने कंगन गिरवी रख दिए थे।",
+     "show": "10 साल पहले…\nफ़ीस के लिए कंगन गिरवी!"
+    },
+    {
+     "text": "तब से मैं नकली कंगन पहनती रही… किसी को बताया नहीं।",
+     "show": "तब से नकली कंगन…\nकिसी को नहीं बताया!"
+    }
+   ],
+   "sfx": [],
+   "mood": "emotional",
+   "lights": [
+    [
+     540,
+     1100,
+     360
+    ]
+   ]
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "medium shot in an Indian living room in daylight, {VIKAS} with tears and an open mouth, {KAMLA} wiping tears, {MEERA} standing quietly at the door with her bag",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 230,
+     "cloth": [
+      225,
+      175,
+      40
+     ],
+     "pose": "stand",
+     "expr": "sad"
+    },
+    {
+     "kind": "oldwoman",
+     "x": 520,
+     "cloth": [
+      40,
+      110,
+      65
+     ],
+     "pose": "stand",
+     "expr": "cry"
+    },
+    {
+     "kind": "man",
+     "x": 810,
+     "cloth": [
+      110,
+      160,
+      215
+     ],
+     "pose": "facepalm",
+     "expr": "cry"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "तो मीरा ने नकली कंगन क्यों लिए? और पर्ची क्यों?",
+     "show": "तो मीरा ने नकली कंगन\nक्यों लिए?"
+    },
+    {
+     "text": "तभी दरवाज़े पर दस्तक हुई… सामने सुनार लाला जी, हाथ में लाल डिब्बा!",
+     "show": "दरवाज़े पर सुनार…\nहाथ में लाल डिब्बा!",
+     "pre": 0.3
+    },
+    {
+     "text": "उस डिब्बे में क्या था?",
+     "show": "उस डिब्बे में\nक्या था?",
+     "pre": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "type": "knock",
+     "at": 3.5
+    },
+    {
+     "type": "heartbeat",
+     "at": 7
+    }
+   ],
+   "mood": "tense"
+  }
+ ]
+}
