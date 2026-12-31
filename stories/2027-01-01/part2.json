@@ -1,0 +1,294 @@
+{
+ "title": "मैरी कॉम का मुक्का",
+ "file": "Mary Kom Ka Mukka",
+ "part": 2,
+ "parts": 4,
+ "true_story": true,
+ "cast": {
+  "MARYGIRL": "young Mary Kom, a 17-year-old slim Indian girl from Manipur in northeast India, East Asian features, short black hair cut to the ears, determined dark eyes, wearing a red t-shirt and dark blue track pants",
+  "MARY": "Mary Kom, a 29-year-old slim Indian woman boxer from Manipur in northeast India, East Asian features, short black hair, strong determined face, wearing a red sports jersey and dark blue track pants",
+  "FATHER": "Mary's father, a thin hard-working Manipuri farmer about 45 years old with East Asian features, short black hair, a weathered tanned face, wearing a faded brown shirt and grey trousers, a woven cloth bag on his shoulder",
+  "MOTHER": "Mary's mother, a gentle Manipuri village woman about 40 years old with East Asian features, black hair tied back, wearing a traditional striped green and black wrap-around skirt (phanek) and a cream blouse",
+  "COACH": "a boxing coach, a fit Manipuri man about 40 years old with East Asian features, short black hair, a whistle around his neck, wearing a blue tracksuit",
+  "ONLER": "Onler, Mary's husband, a kind Manipuri man about 30 years old with East Asian features, short black hair, a gentle smile, wearing a navy blue jacket over a white t-shirt and jeans"
+ },
+ "mood": "tense",
+ "hook": "बेटी बॉक्सर… पापा को ख़बर लग गई!",
+ "ask": "क्या पापा का डर सही था?",
+ "scenes": [
+  {
+   "bg": "room",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "close-up of {FATHER} in a dim village house at night, holding the newspaper, worried tired eyes, {MARYGIRL} standing before him looking down, a single bulb lighting the room",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 330,
+     "cloth": [
+      200,
+      40,
+      45
+     ],
+     "pose": "stand",
+     "expr": "sad"
+    },
+    {
+     "kind": "man",
+     "x": 700,
+     "cloth": [
+      120,
+      85,
+      55
+     ],
+     "pose": "hold",
+     "expr": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "on": 1
+    }
+   ],
+   "lines": [
+    {
+     "text": "मैरी ने छुपकर बॉक्सिंग सीखी… और अख़बार ने राज़ खोल दिया!",
+     "show": "छुपकर बॉक्सिंग…\nराज़ खुल गया!"
+    },
+    {
+     "text": "पापा डरे थे। चोट लगेगी… और ख़ुराक का पैसा कहाँ से आएगा?",
+     "show": "ख़ुराक का पैसा\nकहाँ से आएगा?"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 0.4
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "bg": "kitchen",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "close-up in a simple village kitchen at night, {MARYGIRL} looking into her father's eyes with firm courage, {FATHER} listening, a small fire glowing in the clay stove",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 360,
+     "cloth": [
+      200,
+      40,
+      45
+     ],
+     "pose": "pray",
+     "expr": "neutral"
+    },
+    {
+     "kind": "man",
+     "x": 700,
+     "cloth": [
+      120,
+      85,
+      55
+     ],
+     "pose": "think",
+     "expr": "surprised"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "मैरी ने कहा, दूसरे पचास रुपये का खाएँगे… मैं पच्चीस का खा लूँगी।",
+     "show": "\"दूसरे रु. 50 का…\nमैं रु. 25 का!\"",
+     "style": "note"
+    },
+    {
+     "text": "ये ज़िद देखकर, पापा ने साथ देने का फ़ैसला किया।",
+     "show": "पापा ने\nसाथ देने का फ़ैसला किया",
+     "pre": 0.3
+    }
+   ],
+   "sfx": [],
+   "mood": "emotional",
+   "lights": [
+    [
+     540,
+     1600,
+     280
+    ]
+   ]
+  },
+  {
+   "bg": "stage",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "sparkles"
+   ],
+   "ai": "medium shot in an international boxing arena with bright lights, {MARYGIRL} in red gloves on the ring raising her arm, determined face, the crowd blurred behind",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 540,
+     "cloth": [
+      200,
+      40,
+      45
+     ],
+     "pose": "raise",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "medal",
+     "x": 760,
+     "y": 1300,
+     "s": 60,
+     "color": [
+      200,
+      200,
+      210
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "text": "दो हज़ार एक की वर्ल्ड चैंपियनशिप में, चाँदी मिली।",
+     "show": "2001\nवर्ल्ड चैंपियनशिप: चाँदी"
+    },
+    {
+     "text": "पर उसे चाँदी नहीं चाहिए थी… उसे चाहिए था सोना!",
+     "show": "चाहिए था…\nसोना!"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell",
+     "at": 0.2
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "bg": "stage",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "confetti"
+   ],
+   "ai": "close-up of {MARYGIRL} on a boxing podium in Turkey, a gold medal around her neck, happy tears in her eyes, golden arena lights",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 540,
+     "cloth": [
+      200,
+      40,
+      45
+     ],
+     "pose": "hold",
+     "expr": "joy"
+    }
+   ],
+   "props": [
+    {
+     "type": "medal",
+     "on": 0
+    }
+   ],
+   "lines": [
+    {
+     "text": "अगले साल, तुर्की में… मैरी वर्ल्ड चैंपियन बन गई!",
+     "show": "2002, तुर्की\nवर्ल्ड चैंपियन!"
+    },
+    {
+     "text": "फिर लगातार गोल्ड! पूरा मणिपुर नाच उठा।",
+     "show": "लगातार गोल्ड!"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "cheer",
+     "at": 0.3
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "bg": "village",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "medium shot at sunset in a Manipur village courtyard, {MARY} in a simple red top walking beside {ONLER}, both smiling shyly, village neighbours whispering in the background",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 380,
+     "cloth": [
+      205,
+      35,
+      40
+     ],
+     "pose": "stand",
+     "expr": "happy"
+    },
+    {
+     "kind": "man",
+     "x": 680,
+     "cloth": [
+      30,
+      40,
+      90
+     ],
+     "pose": "stand",
+     "expr": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "फिर मैरी ने फ़ुटबॉलर ओनलर से शादी की।",
+     "show": "ओनलर से शादी"
+    },
+    {
+     "text": "लोग बोले… अब बॉक्सिंग ख़त्म! क्या सच में?",
+     "show": "अब बॉक्सिंग ख़त्म?",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 2.5
+    }
+   ],
+   "mood": "tense"
+  }
+ ]
+}

@@ -1,0 +1,269 @@
+{
+ "title": "मैरी कॉम का मुक्का",
+ "file": "Mary Kom Ka Mukka",
+ "part": 3,
+ "parts": 4,
+ "true_story": true,
+ "cast": {
+  "MARYGIRL": "young Mary Kom, a 17-year-old slim Indian girl from Manipur in northeast India, East Asian features, short black hair cut to the ears, determined dark eyes, wearing a red t-shirt and dark blue track pants",
+  "MARY": "Mary Kom, a 29-year-old slim Indian woman boxer from Manipur in northeast India, East Asian features, short black hair, strong determined face, wearing a red sports jersey and dark blue track pants",
+  "FATHER": "Mary's father, a thin hard-working Manipuri farmer about 45 years old with East Asian features, short black hair, a weathered tanned face, wearing a faded brown shirt and grey trousers, a woven cloth bag on his shoulder",
+  "MOTHER": "Mary's mother, a gentle Manipuri village woman about 40 years old with East Asian features, black hair tied back, wearing a traditional striped green and black wrap-around skirt (phanek) and a cream blouse",
+  "COACH": "a boxing coach, a fit Manipuri man about 40 years old with East Asian features, short black hair, a whistle around his neck, wearing a blue tracksuit",
+  "ONLER": "Onler, Mary's husband, a kind Manipuri man about 30 years old with East Asian features, short black hair, a gentle smile, wearing a navy blue jacket over a white t-shirt and jeans"
+ },
+ "mood": "tense",
+ "hook": "माँ बनी… अब रिंग में लौटेगी?",
+ "ask": "क्या माँ बनकर सपने छोड़ने चाहिए?",
+ "scenes": [
+  {
+   "bg": "room",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "close-up inside a small home in daylight, {MARY} holding exactly two newborn baby boys wrapped in white cloth in her arms, tired but loving smile, {ONLER} beside her",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 400,
+     "cloth": [
+      205,
+      35,
+      40
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    },
+    {
+     "kind": "man",
+     "x": 700,
+     "cloth": [
+      30,
+      40,
+      90
+     ],
+     "pose": "stand",
+     "expr": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "वर्ल्ड चैंपियन मैरी कॉम, शादी के बाद रिंग से दूर थीं।",
+     "show": "3 बार की चैंपियन…\nरिंग से दूर"
+    },
+    {
+     "text": "दो हज़ार सात में, उनके घर जुड़वाँ बेटे आए।",
+     "show": "2007\nजुड़वाँ बेटे"
+    }
+   ],
+   "sfx": [],
+   "mood": "emotional",
+   "image": "aicache/p3s0.jpg"
+  },
+  {
+   "bg": "street",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "medium shot on a village lane, {MARY} walking past neighbours who whisper behind her, she looks back with a hurt but steady face, harsh noon light",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "cloth": [
+      205,
+      35,
+      40
+     ],
+     "pose": "stand",
+     "expr": "sad"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "लोगों को लगा, करियर ख़त्म।",
+     "show": "\"अब करियर ख़त्म…\""
+    },
+    {
+     "text": "पर ओनलर ने बच्चे सँभाले… और मैरी ने फिर दस्ताने पहन लिए।",
+     "show": "फिर से…\nदस्ताने पहन लिए!",
+     "pre": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 3.0
+    }
+   ],
+   "mood": "tense",
+   "image": "aicache/p3s1.jpg"
+  },
+  {
+   "bg": "school",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "motes"
+   ],
+   "ai": "medium shot at an early morning training ground with mist, {MARY} running with a skipping rope, sweat on her face, {COACH} timing her with a stopwatch",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 400,
+     "cloth": [
+      205,
+      35,
+      40
+     ],
+     "pose": "raise",
+     "expr": "angry"
+    },
+    {
+     "kind": "man",
+     "x": 700,
+     "cloth": [
+      40,
+      80,
+      170
+     ],
+     "pose": "point",
+     "expr": "neutral"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "सुबह अँधेरे में दौड़, दिन भर पसीना।",
+     "show": "दिन भर पसीना"
+    },
+    {
+     "text": "और दो हज़ार आठ में… मैरी फिर वर्ल्ड चैंपियन!",
+     "show": "2008, चीन\nफिर वर्ल्ड चैंपियन!"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "cheer",
+     "at": 4.5
+    }
+   ],
+   "image": "aicache/p3s2.jpg"
+  },
+  {
+   "bg": "office",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "close-up of {MARY} reading a sports newspaper headline about the London 2012 Olympics, surprised worried eyes, office window daylight",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "cloth": [
+      205,
+      35,
+      40
+     ],
+     "pose": "hold",
+     "expr": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "on": 0
+    }
+   ],
+   "lines": [
+    {
+     "text": "फिर ख़बर आई, लंदन ओलंपिक में पहली बार महिला बॉक्सिंग!",
+     "show": "लंदन 2012\nपहली बार महिला बॉक्सिंग!",
+     "style": "note"
+    },
+    {
+     "text": "पर सबसे छोटा वज़न इक्यावन किलो। मैरी लड़ती थीं अड़तालीस में!",
+     "show": "ओलंपिक: 51 किलो\nमैरी: 48 किलो",
+     "pre": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 2.0
+    }
+   ],
+   "mood": "tense",
+   "image": "aicache/p3s3.jpg"
+  },
+  {
+   "bg": "stage",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "close-up of {MARY} alone in an empty boxing ring at night under one spotlight, gloves on, staring at the far corner with fierce eyes",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "cloth": [
+      205,
+      35,
+      40
+     ],
+     "pose": "raise",
+     "expr": "angry"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "यानी भारी लड़कियों से टक्कर।",
+     "show": "भारी लड़कियों से\nटक्कर!"
+    },
+    {
+     "text": "क्या एक माँ, ओलंपिक में टिक पाएगी?",
+     "show": "क्या एक माँ…\nओलंपिक में टिक पाएगी?",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "thunder",
+     "at": 4.0
+    }
+   ],
+   "mood": "tense",
+   "lights": [
+    [
+     540,
+     1200,
+     380
+    ]
+   ],
+   "image": "aicache/p3s4.jpg"
+  }
+ ]
+}
