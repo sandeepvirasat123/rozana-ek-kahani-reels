@@ -1,0 +1,300 @@
+{
+ "title": "मैरी कॉम का मुक्का",
+ "file": "Mary Kom Ka Mukka",
+ "part": 4,
+ "parts": 4,
+ "true_story": true,
+ "cast": {
+  "MARYGIRL": "young Mary Kom, a 17-year-old slim Indian girl from Manipur in northeast India, East Asian features, short black hair cut to the ears, determined dark eyes, wearing a red t-shirt and dark blue track pants",
+  "MARY": "Mary Kom, a 29-year-old slim Indian woman boxer from Manipur in northeast India, East Asian features, short black hair, strong determined face, wearing a red sports jersey and dark blue track pants",
+  "FATHER": "Mary's father, a thin hard-working Manipuri farmer about 45 years old with East Asian features, short black hair, a weathered tanned face, wearing a faded brown shirt and grey trousers, a woven cloth bag on his shoulder",
+  "MOTHER": "Mary's mother, a gentle Manipuri village woman about 40 years old with East Asian features, black hair tied back, wearing a traditional striped green and black wrap-around skirt (phanek) and a cream blouse",
+  "COACH": "a boxing coach, a fit Manipuri man about 40 years old with East Asian features, short black hair, a whistle around his neck, wearing a blue tracksuit",
+  "ONLER": "Onler, Mary's husband, a kind Manipuri man about 30 years old with East Asian features, short black hair, a gentle smile, wearing a navy blue jacket over a white t-shirt and jeans"
+ },
+ "mood": "emotional",
+ "hook": "बच्चों की माँ… ओलंपिक रिंग में!",
+ "ask": "आपकी नज़र में असली चैंपियन कौन है?",
+ "moral": "हालात कितने भी कमज़ोर हों…\nहौसला हो तो जीत पक्की है",
+ "moral_spoken": "हालात कितने भी कमज़ोर हों… हौसला हो तो जीत पक्की है।",
+ "scenes": [
+  {
+   "bg": "stage",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "sparkles"
+   ],
+   "ai": "wide shot of a huge Olympic boxing arena in London at night, bright ring lights, {MARY} in red jersey and red gloves entering the ring, the crowd cheering, Indian flags in the stands",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "cloth": [
+      205,
+      35,
+      40
+     ],
+     "pose": "raise",
+     "expr": "neutral"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "दो बच्चों की माँ मैरी कॉम… भारी वज़न में, लंदन ओलंपिक में!",
+     "show": "माँ मैरी कॉम…\nलंदन ओलंपिक में!"
+    },
+    {
+     "text": "पूरा भारत टीवी से चिपका था।",
+     "show": "पूरा भारत\nटीवी पर"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "cheer",
+     "at": 0.4
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "medium shot inside a simple Manipur village house at night, {FATHER} and {MOTHER} sitting close in front of a small old television, hands folded in prayer, tense hopeful faces lit by the screen",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 360,
+     "cloth": [
+      120,
+      85,
+      55
+     ],
+     "pose": "pray",
+     "expr": "surprised"
+    },
+    {
+     "kind": "woman",
+     "x": 680,
+     "cloth": [
+      40,
+      110,
+      60
+     ],
+     "pose": "pray",
+     "expr": "sad"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "कांगाथेई में माँ बाप, हाथ जोड़कर बैठे थे।",
+     "show": "माँ-बाप…\nहाथ जोड़कर"
+    },
+    {
+     "text": "मैरी जीतती गईं… सेमीफ़ाइनल तक!",
+     "show": "सेमीफ़ाइनल तक!",
+     "pre": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 0.5
+    }
+   ],
+   "mood": "tense",
+   "lights": [
+    [
+     540,
+     1450,
+     300
+    ]
+   ]
+  },
+  {
+   "bg": "stage",
+   "time": "night",
+   "cam": "shake",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "close-up of {MARY} in the boxing ring at night after a fight, breathing hard, sweat on her face, eyes full of emotion, bright arena lights",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "cloth": [
+      205,
+      35,
+      40
+     ],
+     "pose": "stand",
+     "expr": "sad"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "सेमीफ़ाइनल में ब्रिटेन की निकोला एडम्स से, मैरी हार गईं।",
+     "show": "सेमीफ़ाइनल में…\nहार!"
+    },
+    {
+     "text": "पर ट्विस्ट! बॉक्सिंग में सेमीफ़ाइनल हारकर भी, ब्रॉन्ज़ मिलता है!",
+     "show": "ट्विस्ट!\nफिर भी मेडल!",
+     "pre": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell",
+     "at": 0.2
+    },
+    {
+     "type": "whoosh",
+     "at": 4.0
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "bg": "stage",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "confetti"
+   ],
+   "ai": "close-up of {MARY} on an Olympic podium wearing a bronze medal, holding the Indian flag, tears of joy, golden light",
+   "chars": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "cloth": [
+      205,
+      35,
+      40
+     ],
+     "pose": "hold",
+     "expr": "joy"
+    }
+   ],
+   "props": [
+    {
+     "type": "medal",
+     "on": 0,
+     "color": [
+      205,
+      127,
+      50
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "text": "मैरी कॉम बनीं, ओलंपिक मेडल जीतने वाली पहली भारतीय महिला बॉक्सर!",
+     "show": "पहली भारतीय\nमहिला बॉक्सर!"
+    },
+    {
+     "text": "फिर दो हज़ार अठारह में, छठी बार वर्ल्ड चैंपियन!",
+     "show": "2018\n6 बार वर्ल्ड चैंपियन!"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "cheer",
+     "at": 0.3
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "bg": "village",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "birds",
+    "sparkles"
+   ],
+   "ai": "medium shot in morning light in a Manipur village, {MARY} smiling warmly and showing her medal to {FATHER} and {MOTHER}, the parents with proud happy tears",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 300,
+     "cloth": [
+      120,
+      85,
+      55
+     ],
+     "pose": "stand",
+     "expr": "joy"
+    },
+    {
+     "kind": "woman",
+     "x": 540,
+     "cloth": [
+      205,
+      35,
+      40
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    },
+    {
+     "kind": "woman",
+     "x": 790,
+     "cloth": [
+      40,
+      110,
+      60
+     ],
+     "pose": "pray",
+     "expr": "joy"
+    }
+   ],
+   "props": [
+    {
+     "type": "medal",
+     "on": 1,
+     "color": [
+      205,
+      127,
+      50
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "text": "जिस बेटी की फ़ोटो देखकर, कभी पापा डर गए थे…",
+     "show": "कभी पापा\nडर गए थे…"
+    },
+    {
+     "text": "उसे देश ने पद्म विभूषण दिया। खेतों की बेटी, दुनिया की चैंपियन!",
+     "show": "पद्म विभूषण\nदुनिया की चैंपियन!"
+    }
+   ],
+   "sfx": [],
+   "mood": "emotional"
+  }
+ ]
+}

@@ -1,0 +1,295 @@
+{
+ "title": "मैरी कॉम का मुक्का",
+ "file": "Mary Kom Ka Mukka",
+ "part": 1,
+ "parts": 4,
+ "true_story": true,
+ "cast": {
+  "MARYGIRL": "young Mary Kom, a 17-year-old slim Indian girl from Manipur in northeast India, East Asian features, short black hair cut to the ears, determined dark eyes, wearing a red t-shirt and dark blue track pants",
+  "MARY": "Mary Kom, a 29-year-old slim Indian woman boxer from Manipur in northeast India, East Asian features, short black hair, strong determined face, wearing a red sports jersey and dark blue track pants",
+  "FATHER": "Mary's father, a thin hard-working Manipuri farmer about 45 years old with East Asian features, short black hair, a weathered tanned face, wearing a faded brown shirt and grey trousers, a woven cloth bag on his shoulder",
+  "MOTHER": "Mary's mother, a gentle Manipuri village woman about 40 years old with East Asian features, black hair tied back, wearing a traditional striped green and black wrap-around skirt (phanek) and a cream blouse",
+  "COACH": "a boxing coach, a fit Manipuri man about 40 years old with East Asian features, short black hair, a whistle around his neck, wearing a blue tracksuit",
+  "ONLER": "Onler, Mary's husband, a kind Manipuri man about 30 years old with East Asian features, short black hair, a gentle smile, wearing a navy blue jacket over a white t-shirt and jeans"
+ },
+ "mood": "tense",
+ "hook": "पिता ने अख़बार खोला… और चौंक गए!",
+ "ask": "क्या मैरी को पापा से छुपाना चाहिए था?",
+ "scenes": [
+  {
+   "bg": "town",
+   "time": "morning",
+   "cam": "shake",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "close-up of {FATHER} standing at a small roadside tea stall in a Manipur town in morning light, holding an open newspaper with both hands, shocked open mouth and wide eyes",
+   "chars": [
+    {
+     "kind": "man",
+     "x": 540,
+     "cloth": [
+      120,
+      85,
+      55
+     ],
+     "pose": "hold",
+     "expr": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "on": 0
+    }
+   ],
+   "lines": [
+    {
+     "text": "किसान पिता ने अख़बार खोला… उसमें बेटी की फ़ोटो थी!",
+     "show": "अख़बार में…\nबेटी की फ़ोटो!"
+    },
+    {
+     "text": "हाथों में, बॉक्सिंग के दस्ताने!",
+     "show": "हाथों में…\nबॉक्सिंग के दस्ताने!",
+     "pre": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 0.3
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "bg": "field",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "clouds",
+    "birds"
+   ],
+   "ai": "wide shot of green hilly jhum fields in Manipur under bright sun, {MARYGIRL} as a young girl carrying a heavy bamboo basket of firewood, {MOTHER} working the soil beside her, both sweating",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 380,
+     "cloth": [
+      200,
+      40,
+      45
+     ],
+     "pose": "hold",
+     "expr": "neutral"
+    },
+    {
+     "kind": "woman",
+     "x": 700,
+     "cloth": [
+      40,
+      110,
+      60
+     ],
+     "pose": "stand",
+     "expr": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "pot",
+     "on": 0
+    }
+   ],
+   "lines": [
+    {
+     "text": "ये मैरी कॉम हैं, मणिपुर के गाँव कांगाथेई की।",
+     "show": "मैरी कॉम\nकांगाथेई, मणिपुर"
+    },
+    {
+     "text": "माँ बाप दूसरों के खेतों में मज़दूरी करते थे।",
+     "show": "खेतों में मज़दूरी…"
+    }
+   ],
+   "sfx": [],
+   "mood": "hopeful"
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "medium shot inside a simple wooden village house at night, {MARYGIRL} sitting close to a small old radio, eyes shining with excitement, warm lamp light on her face",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 540,
+     "cloth": [
+      200,
+      40,
+      45
+     ],
+     "pose": "think",
+     "expr": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "lamp",
+     "x": 300,
+     "y": 1600,
+     "s": 55
+    }
+   ],
+   "lines": [
+    {
+     "text": "उन्नीस सौ अट्ठानवे में, मणिपुर के डिंको सिंह बॉक्सिंग का गोल्ड लाए।",
+     "show": "1998\nडिंको सिंह का गोल्ड!",
+     "style": "note"
+    },
+    {
+     "text": "उसी दिन मैरी ने ठान लिया… मैं भी बॉक्सर बनूँगी!",
+     "show": "\"मैं भी\nबॉक्सर बनूँगी!\"",
+     "pre": 0.3
+    }
+   ],
+   "sfx": [],
+   "mood": "hopeful",
+   "lights": [
+    [
+     300,
+     1540,
+     260
+    ]
+   ]
+  },
+  {
+   "bg": "school",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "motes"
+   ],
+   "ai": "medium shot in an open boxing training ground in Imphal at early morning, {MARYGIRL} in red boxing gloves punching pads held by {COACH}, sweat on her face, fierce look",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 400,
+     "cloth": [
+      200,
+      40,
+      45
+     ],
+     "pose": "raise",
+     "expr": "angry"
+    },
+    {
+     "kind": "man",
+     "x": 700,
+     "cloth": [
+      40,
+      80,
+      170
+     ],
+     "pose": "point",
+     "expr": "neutral",
+     "voice": "man2"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "इम्फाल में, चुपचाप ट्रेनिंग शुरू हुई।",
+     "show": "चुपचाप ट्रेनिंग\nइम्फाल"
+    },
+    {
+     "text": "घर पर किसी को नहीं बताया… बॉक्सिंग तो लड़कों का खेल था!",
+     "show": "घर में…\nकिसी को नहीं बताया!"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "snap",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "close-up inside a dim village house at night, {FATHER} sitting on a wooden stool holding the newspaper, stern worried frown, {MARYGIRL} standing at the door frozen with fear",
+   "chars": [
+    {
+     "kind": "girl",
+     "x": 330,
+     "cloth": [
+      200,
+      40,
+      45
+     ],
+     "pose": "stand",
+     "expr": "surprised"
+    },
+    {
+     "kind": "man",
+     "x": 700,
+     "cloth": [
+      120,
+      85,
+      55
+     ],
+     "pose": "hold",
+     "expr": "angry"
+    }
+   ],
+   "props": [
+    {
+     "type": "letter",
+     "on": 1
+    }
+   ],
+   "lines": [
+    {
+     "text": "फिर वो राज्य चैंपियनशिप जीत गई… और अख़बार में फ़ोटो छप गई।",
+     "show": "राज्य चैंपियन…\nफ़ोटो अख़बार में!"
+    },
+    {
+     "text": "और आज रात, पापा हाथ में वही अख़बार लिए बैठे थे… अब क्या होगा?",
+     "show": "अब क्या होगा?",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "door",
+     "at": 0.2
+    },
+    {
+     "type": "heartbeat",
+     "at": 3.5
+    }
+   ],
+   "mood": "tense"
+  }
+ ]
+}
