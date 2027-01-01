@@ -1,0 +1,257 @@
+{
+ "title": "फटे जूते",
+ "file": "Phate Joote",
+ "parts": 4,
+ "true_story": false,
+ "cast": {
+  "RAMU": "Ramu Kaka, a thin old Indian cobbler about 65 years old with short white hair, a white stubble beard, deep wrinkles and cracked rough hands, wearing a faded brown kurta, a grey woollen shawl and a white dhoti",
+  "GANGA": "Ganga, Ramu's frail wife, an Indian woman about 60 years old with grey hair in a bun and a small red bindi, wearing a maroon cotton saree and a beige woollen shawl",
+  "MOHAN": "Mohan, Ramu's son, an Indian man about 34 years old with short black hair and a thin moustache, wearing a dark green sweater over a white shirt and black trousers",
+  "MANAGER": "Mr Khanna, a stout Indian hospital billing manager about 50 years old with slicked-back black hair, a thick moustache and gold-rimmed glasses, wearing a navy blue suit with a red tie",
+  "ARJUN": "Dr Arjun, a tall Indian doctor about 32 years old with neat short black hair, a clean-shaven kind face and a stethoscope around his neck, wearing a white doctor's coat over a sky blue shirt",
+  "YOUNGARJUN": "young Arjun, a thin 10-year-old Indian school boy with messy short black hair and big eyes, wearing a white school shirt, navy blue shorts, a patched school bag and torn black school shoes"
+ },
+ "part": 1,
+ "mood": "tense",
+ "hook": "बीस हज़ार दो… वरना बेड खाली!",
+ "ask": "आप रामू काका होते तो क्या करते?",
+ "scenes": [
+  {
+   "bg": "hospital",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "close-up at night in a crowded Indian government-style hospital corridor under harsh white tube light, {MANAGER} behind a billing counter jabbing his finger angrily, {RAMU} standing in front with folded hands and tears in his eyes",
+   "chars": [
+    {
+     "kind": "oldman",
+     "x": 330,
+     "cloth": [
+      120,
+      80,
+      50
+     ],
+     "pose": "pray",
+     "expr": "cry"
+    },
+    {
+     "kind": "man",
+     "x": 720,
+     "cloth": [
+      35,
+      45,
+      90
+     ],
+     "pose": "point",
+     "expr": "angry"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "बीस हज़ार जमा करो… वरना मरीज़ को उठाकर ले जाओ!",
+     "show": "\"20,000 जमा करो…\nवरना मरीज़ ले जाओ!\"",
+     "who": 1,
+     "voice": "man2"
+    },
+    {
+     "text": "रामू काका की पत्नी गंगा को दिल का दौरा पड़ा था… और जेब में सिर्फ़ तीन सौ रुपये थे।",
+     "show": "पत्नी को दिल का दौरा…\nजेब में सिर्फ़ रु. 300!",
+     "pre": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 0.2
+    }
+   ],
+   "mood": "tense",
+   "image": "aicache/p1s0.jpg"
+  },
+  {
+   "bg": "street",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "motes"
+   ],
+   "ai": "medium shot on a cold foggy winter morning at a small Indian bus stand, {RAMU} sitting on the pavement beside his old wooden cobbler box with shoe brushes and polish tins, counting a few crumpled notes with a worried face",
+   "chars": [
+    {
+     "kind": "oldman",
+     "x": 540,
+     "cloth": [
+      120,
+      80,
+      50
+     ],
+     "pose": "hold",
+     "expr": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "tiffin",
+     "x": 780,
+     "y": 1740,
+     "s": 70,
+     "color": [
+      110,
+      70,
+      40
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "text": "चालीस साल से बस अड्डे पर जूते सी रहा था… दिन की कमाई दो सौ रुपये।",
+     "show": "40 साल से मोची…\nकमाई रु. 200 रोज़"
+    },
+    {
+     "text": "बीस हज़ार कहाँ से लाऊँ भगवान…",
+     "show": "\"20,000 कहाँ से\nलाऊँ भगवान…\"",
+     "who": 0
+    }
+   ],
+   "sfx": [],
+   "image": "aicache/p1s1.jpg"
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "close-up in a small poor Indian one-room home with a bare wall, {RAMU} holding an old keypad mobile phone to his ear, his face hopeful but worried",
+   "chars": [
+    {
+     "kind": "oldman",
+     "x": 540,
+     "cloth": [
+      120,
+      80,
+      50
+     ],
+     "pose": "hold",
+     "expr": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "phone",
+     "on": 0
+    }
+   ],
+   "lines": [
+    {
+     "text": "बेटा मोहन शहर में नौकरी करता था। काका ने काँपते हाथों से फ़ोन लगाया।",
+     "show": "बेटा शहर में था…\nकाका ने फ़ोन लगाया"
+    },
+    {
+     "text": "पापा, मेरे पास पैसे नहीं हैं… मुझसे मत माँगो!",
+     "show": "\"पापा, मेरे पास पैसे\nनहीं हैं… मत माँगो!\"",
+     "voice": "man"
+    },
+    {
+     "text": "और फ़ोन कट गया।",
+     "show": "और फ़ोन कट गया…",
+     "pre": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "type": "phone",
+     "at": 0.1
+    }
+   ],
+   "mood": "sad",
+   "image": "aicache/p1s2.jpg"
+  },
+  {
+   "bg": "hospital",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "stars"
+   ],
+   "ai": "medium shot at night in a hospital ward with dim blue light, {GANGA} lying weak on a hospital bed with an oxygen tube, {RAMU} sitting beside her holding her hand and crying silently, {MANAGER} standing at the door pointing at his wrist watch",
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "x": 300,
+     "cloth": [
+      140,
+      30,
+      50
+     ],
+     "pose": "stand",
+     "expr": "closed"
+    },
+    {
+     "kind": "oldman",
+     "x": 560,
+     "cloth": [
+      120,
+      80,
+      50
+     ],
+     "pose": "pray",
+     "expr": "cry"
+    },
+    {
+     "kind": "man",
+     "x": 830,
+     "cloth": [
+      35,
+      45,
+      90
+     ],
+     "pose": "point",
+     "expr": "angry"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "कल सुबह दस बजे तक पैसे नहीं आए… तो ऑपरेशन नहीं होगा!",
+     "show": "\"कल 10 बजे तक पैसे…\nवरना ऑपरेशन नहीं!\"",
+     "who": 2,
+     "voice": "man2"
+    },
+    {
+     "text": "एक गरीब मोची… एक रात… और बीस हज़ार। अब काका क्या करेंगे?",
+     "show": "अब रामू काका\nक्या करेंगे?",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "door",
+     "at": 0.2
+    },
+    {
+     "type": "heartbeat",
+     "at": 3.5
+    }
+   ],
+   "mood": "tense",
+   "image": "aicache/p1s3.jpg"
+  }
+ ]
+}

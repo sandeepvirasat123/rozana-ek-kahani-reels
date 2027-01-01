@@ -1,0 +1,291 @@
+{
+ "title": "फटे जूते",
+ "file": "Phate Joote",
+ "parts": 4,
+ "true_story": false,
+ "cast": {
+  "RAMU": "Ramu Kaka, a thin old Indian cobbler about 65 years old with short white hair, a white stubble beard, deep wrinkles and cracked rough hands, wearing a faded brown kurta, a grey woollen shawl and a white dhoti",
+  "GANGA": "Ganga, Ramu's frail wife, an Indian woman about 60 years old with grey hair in a bun and a small red bindi, wearing a maroon cotton saree and a beige woollen shawl",
+  "MOHAN": "Mohan, Ramu's son, an Indian man about 34 years old with short black hair and a thin moustache, wearing a dark green sweater over a white shirt and black trousers",
+  "MANAGER": "Mr Khanna, a stout Indian hospital billing manager about 50 years old with slicked-back black hair, a thick moustache and gold-rimmed glasses, wearing a navy blue suit with a red tie",
+  "ARJUN": "Dr Arjun, a tall Indian doctor about 32 years old with neat short black hair, a clean-shaven kind face and a stethoscope around his neck, wearing a white doctor's coat over a sky blue shirt",
+  "YOUNGARJUN": "young Arjun, a thin 10-year-old Indian school boy with messy short black hair and big eyes, wearing a white school shirt, navy blue shorts, a patched school bag and torn black school shoes"
+ },
+ "part": 4,
+ "mood": "emotional",
+ "hook": "डॉक्टर के हाथ में फटे जूते!",
+ "ask": "क्या आपकी नेकी भी कभी लौटकर आई?",
+ "moral": "नेकी कभी खोती नहीं…\nबस लौटने का वक़्त ढूँढती है",
+ "moral_spoken": "नेकी कभी खोती नहीं… बस लौटने का वक़्त ढूँढती है।",
+ "scenes": [
+  {
+   "bg": "hospital",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "sparkles"
+   ],
+   "ai": "medium shot outside an operation theatre in bright morning light, {ARJUN} coming out smiling with a mask around his neck, holding a pair of tiny old torn black school shoes with many stitches, {RAMU} and {MOHAN} looking at him in surprise",
+   "chars": [
+    {
+     "kind": "oldman",
+     "x": 280,
+     "cloth": [
+      120,
+      80,
+      50
+     ],
+     "pose": "stand",
+     "expr": "surprised"
+    },
+    {
+     "kind": "man",
+     "x": 500,
+     "cloth": [
+      40,
+      100,
+      60
+     ],
+     "pose": "stand",
+     "expr": "surprised"
+    },
+    {
+     "kind": "man",
+     "x": 790,
+     "cloth": [
+      240,
+      240,
+      245
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "tiffin",
+     "on": 2,
+     "color": [
+      30,
+      30,
+      30
+     ],
+     "s": 50
+    }
+   ],
+   "lines": [
+    {
+     "text": "गरीब मोची की पत्नी का ऑपरेशन किसी अनजान ने करवाया था… और अब वो सामने था।",
+     "show": "मोची की पत्नी का ऑपरेशन\nकिसने करवाया?"
+    },
+    {
+     "text": "काकी बिल्कुल ठीक हैं। और ये… पहचाना, काका?",
+     "show": "\"काकी ठीक हैं…\nये पहचाना, काका?\"",
+     "who": 2,
+     "voice": "man"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell",
+     "at": 0.3
+    }
+   ],
+   "image": "aicache/p4s0.jpg"
+  },
+  {
+   "bg": "street",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "motes"
+   ],
+   "ai": "flashback, warm soft golden light, twenty years ago at a small Indian bus stand, {RAMU} sitting on the pavement stitching a torn black school shoe, {YOUNGARJUN} standing barefoot in front of him with a shy smile and a school bag",
+   "chars": [
+    {
+     "kind": "oldman",
+     "x": 380,
+     "cloth": [
+      120,
+      80,
+      50
+     ],
+     "pose": "hold",
+     "expr": "happy"
+    },
+    {
+     "kind": "boy",
+     "x": 680,
+     "cloth": [
+      235,
+      235,
+      235
+     ],
+     "pose": "stand",
+     "expr": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "बीस साल पहले एक गरीब बच्चा फटे जूतों में स्कूल जाता था।",
+     "show": "20 साल पहले…\nफटे जूतों वाला बच्चा"
+    },
+    {
+     "text": "पैसे मत दे बेटा… बस पढ़ाई मत छोड़ना। जूते मैं सीता रहूँगा।",
+     "show": "\"बस पढ़ाई मत छोड़ना…\nजूते मैं सीता रहूँगा।\"",
+     "who": 0
+    }
+   ],
+   "sfx": [],
+   "mood": "emotional",
+   "image": "aicache/p4s1.jpg"
+  },
+  {
+   "bg": "hospital",
+   "time": "day",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "close-up in a hospital corridor in soft daylight, {ARJUN} touching {RAMU}'s feet with tears in his eyes, {RAMU} crying with joy and placing his hand on Arjun's head",
+   "chars": [
+    {
+     "kind": "oldman",
+     "x": 360,
+     "cloth": [
+      120,
+      80,
+      50
+     ],
+     "pose": "hold",
+     "expr": "joy"
+    },
+    {
+     "kind": "man",
+     "x": 680,
+     "cloth": [
+      240,
+      240,
+      245
+     ],
+     "pose": "pray",
+     "expr": "cry"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "वो बच्चा मैं था, काका… अर्जुन। आपके सिले जूतों में चलकर डॉक्टर बना हूँ।",
+     "show": "\"वो बच्चा मैं था…\nआज डॉक्टर हूँ।\"",
+     "who": 1,
+     "voice": "man"
+    },
+    {
+     "text": "मैंने कोई एहसान नहीं किया… बस पुराना कर्ज़ चुकाया है।",
+     "show": "\"बस पुराना\nकर्ज़ चुकाया है।\"",
+     "who": 1,
+     "voice": "man"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.2
+    }
+   ],
+   "mood": "emotional",
+   "image": "aicache/p4s2.jpg"
+  },
+  {
+   "bg": "hospital",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "sparkles"
+   ],
+   "ai": "medium shot at sunset in a hospital ward with warm golden light, {GANGA} sitting up in bed smiling weakly, {RAMU} holding her hand, {MOHAN} smiling beside them, {MANAGER} standing with folded hands and an embarrassed face",
+   "chars": [
+    {
+     "kind": "oldwoman",
+     "x": 260,
+     "cloth": [
+      140,
+      30,
+      50
+     ],
+     "pose": "stand",
+     "expr": "happy"
+    },
+    {
+     "kind": "oldman",
+     "x": 470,
+     "cloth": [
+      120,
+      80,
+      50
+     ],
+     "pose": "hold",
+     "expr": "joy"
+    },
+    {
+     "kind": "man",
+     "x": 680,
+     "cloth": [
+      40,
+      100,
+      60
+     ],
+     "pose": "stand",
+     "expr": "happy"
+    },
+    {
+     "kind": "man",
+     "x": 880,
+     "cloth": [
+      35,
+      45,
+      90
+     ],
+     "pose": "pray",
+     "expr": "sad"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "काका, मुझे माफ़ कर दीजिए… मैंने आपकी ग़रीबी देखी, आपका दिल नहीं।",
+     "show": "\"मैंने ग़रीबी देखी…\nआपका दिल नहीं।\"",
+     "who": 3,
+     "voice": "man2"
+    },
+    {
+     "text": "जिन हाथों को सबने छोटा समझा… उन्हीं हाथों ने एक डॉक्टर बनाया था।",
+     "show": "जिन हाथों को छोटा समझा…\nउन्होंने डॉक्टर बनाया!"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "cheer",
+     "at": 0.5
+    }
+   ],
+   "mood": "happy",
+   "image": "aicache/p4s3.jpg"
+  }
+ ]
+}
