@@ -1,0 +1,250 @@
+{
+ "title": "फटे जूते",
+ "file": "Phate Joote",
+ "parts": 4,
+ "true_story": false,
+ "cast": {
+  "RAMU": "Ramu Kaka, a thin old Indian cobbler about 65 years old with short white hair, a white stubble beard, deep wrinkles and cracked rough hands, wearing a faded brown kurta, a grey woollen shawl and a white dhoti",
+  "GANGA": "Ganga, Ramu's frail wife, an Indian woman about 60 years old with grey hair in a bun and a small red bindi, wearing a maroon cotton saree and a beige woollen shawl",
+  "MOHAN": "Mohan, Ramu's son, an Indian man about 34 years old with short black hair and a thin moustache, wearing a dark green sweater over a white shirt and black trousers",
+  "MANAGER": "Mr Khanna, a stout Indian hospital billing manager about 50 years old with slicked-back black hair, a thick moustache and gold-rimmed glasses, wearing a navy blue suit with a red tie",
+  "ARJUN": "Dr Arjun, a tall Indian doctor about 32 years old with neat short black hair, a clean-shaven kind face and a stethoscope around his neck, wearing a white doctor's coat over a sky blue shirt",
+  "YOUNGARJUN": "young Arjun, a thin 10-year-old Indian school boy with messy short black hair and big eyes, wearing a white school shirt, navy blue shorts, a patched school bag and torn black school shoes"
+ },
+ "part": 3,
+ "mood": "emotional",
+ "hook": "बेटे ने फ़ोन क्यों काटा था?",
+ "ask": "क्या आपने भी अपना दुख छुपाया है?",
+ "scenes": [
+  {
+   "bg": "hospital",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "medium shot at sunset in a hospital corridor, {MOHAN} running towards {RAMU} with a worried face and a cloth bag in his hand, {RAMU} standing up from a steel bench in shock",
+   "chars": [
+    {
+     "kind": "oldman",
+     "x": 330,
+     "cloth": [
+      120,
+      80,
+      50
+     ],
+     "pose": "stand",
+     "expr": "surprised"
+    },
+    {
+     "kind": "man",
+     "x": 720,
+     "cloth": [
+      40,
+      100,
+      60
+     ],
+     "pose": "raise",
+     "expr": "sad"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "जिस बेटे ने फ़ोन पर मना कर दिया था… वही मोहन अस्पताल पहुँच गया!",
+     "show": "जिसने मना किया था…\nवही बेटा आ गया!"
+    },
+    {
+     "text": "तू तो कह रहा था पैसे नहीं हैं…",
+     "show": "\"तू तो कह रहा था…\nपैसे नहीं हैं?\"",
+     "who": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.2
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "bg": "hospital",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "close-up, {MOHAN} with tears in his eyes and head bowed, confessing, {RAMU} listening with a shocked open mouth",
+   "chars": [
+    {
+     "kind": "oldman",
+     "x": 330,
+     "cloth": [
+      120,
+      80,
+      50
+     ],
+     "pose": "stand",
+     "expr": "surprised"
+    },
+    {
+     "kind": "man",
+     "x": 700,
+     "cloth": [
+      40,
+      100,
+      60
+     ],
+     "pose": "facepalm",
+     "expr": "cry"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "पापा, तीन महीने पहले मेरी नौकरी चली गई थी… शर्म के मारे बता नहीं पाया।",
+     "show": "\"3 महीने पहले नौकरी\nचली गई थी पापा…\"",
+     "who": 1
+    },
+    {
+     "text": "अपनी मोटरसाइकिल बेचकर आठ हज़ार लाया हूँ।",
+     "show": "\"बाइक बेचकर\n8,000 लाया हूँ।\"",
+     "who": 1
+    }
+   ],
+   "sfx": [],
+   "mood": "emotional"
+  },
+  {
+   "bg": "hospital",
+   "time": "night",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "stars"
+   ],
+   "ai": "close-up at night under a dim tube light, {RAMU} hugging his son {MOHAN} tightly, both crying",
+   "chars": [
+    {
+     "kind": "oldman",
+     "x": 400,
+     "cloth": [
+      120,
+      80,
+      50
+     ],
+     "pose": "hold",
+     "expr": "cry"
+    },
+    {
+     "kind": "man",
+     "x": 640,
+     "cloth": [
+      40,
+      100,
+      60
+     ],
+     "pose": "hold",
+     "expr": "cry"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "बाप-बेटे गले लगकर रो पड़े। पर अब भी पाँच हज़ार कम थे।",
+     "show": "बाप-बेटा गले मिले…\nपर अब भी 5,000 कम!"
+    },
+    {
+     "text": "कोई बात नहीं बेटा… रात भर में कुछ करेंगे।",
+     "show": "\"रात भर में\nकुछ करेंगे बेटा…\"",
+     "who": 0
+    }
+   ],
+   "sfx": [],
+   "mood": "emotional"
+  },
+  {
+   "bg": "hospital",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "close-up in the morning in a hospital ward, an empty neatly made hospital bed with a folded beige woollen shawl on it, {RAMU} and {MOHAN} standing beside it in panic, {MANAGER} at the door looking nervous",
+   "chars": [
+    {
+     "kind": "oldman",
+     "x": 300,
+     "cloth": [
+      120,
+      80,
+      50
+     ],
+     "pose": "raise",
+     "expr": "surprised"
+    },
+    {
+     "kind": "man",
+     "x": 540,
+     "cloth": [
+      40,
+      100,
+      60
+     ],
+     "pose": "stand",
+     "expr": "surprised"
+    },
+    {
+     "kind": "man",
+     "x": 800,
+     "cloth": [
+      35,
+      45,
+      90
+     ],
+     "pose": "stand",
+     "expr": "surprised"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "सुबह काका वार्ड में पहुँचे… गंगा का बिस्तर ख़ाली था!",
+     "show": "सुबह गंगा का\nबिस्तर ख़ाली था!"
+    },
+    {
+     "text": "मरीज़ को ऑपरेशन थिएटर ले गए… किसी ने पूरे पैसे भर दिए!",
+     "show": "\"किसी ने पूरे पैसे\nभर दिए!\"",
+     "who": 2,
+     "voice": "man2"
+    },
+    {
+     "text": "पर किसने? कौन था वो अनजान फ़रिश्ता?",
+     "show": "कौन था वो\nअनजान फ़रिश्ता?",
+     "pre": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 0.2
+    },
+    {
+     "type": "bell",
+     "at": 4
+    }
+   ],
+   "mood": "tense"
+  }
+ ]
+}

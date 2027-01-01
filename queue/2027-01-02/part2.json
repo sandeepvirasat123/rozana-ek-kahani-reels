@@ -1,0 +1,232 @@
+{
+ "title": "फटे जूते",
+ "file": "Phate Joote",
+ "parts": 4,
+ "true_story": false,
+ "cast": {
+  "RAMU": "Ramu Kaka, a thin old Indian cobbler about 65 years old with short white hair, a white stubble beard, deep wrinkles and cracked rough hands, wearing a faded brown kurta, a grey woollen shawl and a white dhoti",
+  "GANGA": "Ganga, Ramu's frail wife, an Indian woman about 60 years old with grey hair in a bun and a small red bindi, wearing a maroon cotton saree and a beige woollen shawl",
+  "MOHAN": "Mohan, Ramu's son, an Indian man about 34 years old with short black hair and a thin moustache, wearing a dark green sweater over a white shirt and black trousers",
+  "MANAGER": "Mr Khanna, a stout Indian hospital billing manager about 50 years old with slicked-back black hair, a thick moustache and gold-rimmed glasses, wearing a navy blue suit with a red tie",
+  "ARJUN": "Dr Arjun, a tall Indian doctor about 32 years old with neat short black hair, a clean-shaven kind face and a stethoscope around his neck, wearing a white doctor's coat over a sky blue shirt",
+  "YOUNGARJUN": "young Arjun, a thin 10-year-old Indian school boy with messy short black hair and big eyes, wearing a white school shirt, navy blue shorts, a patched school bag and torn black school shoes"
+ },
+ "part": 2,
+ "mood": "sad",
+ "hook": "मोची ने बेच दिया सब कुछ!",
+ "ask": "क्या मोहन ने सही किया?",
+ "scenes": [
+  {
+   "bg": "street",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "leaves"
+   ],
+   "ai": "close-up on a cold winter morning in a busy Indian market lane, {RAMU} handing over his old wooden cobbler box to a scrap shop counter with trembling hands, tears running down his wrinkled face",
+   "chars": [
+    {
+     "kind": "oldman",
+     "x": 540,
+     "cloth": [
+      120,
+      80,
+      50
+     ],
+     "pose": "hold",
+     "expr": "cry"
+    }
+   ],
+   "props": [
+    {
+     "type": "tiffin",
+     "on": 0,
+     "color": [
+      110,
+      70,
+      40
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "text": "पत्नी के ऑपरेशन के लिए बीस हज़ार चाहिए थे… और रामू काका ने अपना औज़ारों का बक्सा बेच दिया।",
+     "show": "ऑपरेशन को 20,000 चाहिए…\nकाका ने बक्सा बेच दिया!"
+    },
+    {
+     "text": "चालीस साल का साथी… सिर्फ़ पाँच सौ रुपये में।",
+     "show": "40 साल का साथी…\nसिर्फ़ रु. 500 में",
+     "pre": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.2
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "bg": "hospital",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "medium shot in a hospital billing area in morning light, {RAMU} placing a small pile of crumpled notes and a thin silver anklet on the counter, {MANAGER} laughing mockingly and pushing the money back",
+   "chars": [
+    {
+     "kind": "oldman",
+     "x": 330,
+     "cloth": [
+      120,
+      80,
+      50
+     ],
+     "pose": "pray",
+     "expr": "sad"
+    },
+    {
+     "kind": "man",
+     "x": 720,
+     "cloth": [
+      35,
+      45,
+      90
+     ],
+     "pose": "raise",
+     "expr": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "साहब, सात हज़ार हैं… बाकी मैं जूते सीकर चुका दूँगा।",
+     "show": "\"7,000 हैं साहब…\nबाकी चुका दूँगा।\"",
+     "who": 0
+    },
+    {
+     "text": "जूते सीकर? तेरी पूरी ज़िंदगी कम पड़ेगी!",
+     "show": "\"तेरी पूरी ज़िंदगी\nकम पड़ेगी!\"",
+     "who": 1,
+     "voice": "man2"
+    }
+   ],
+   "sfx": [],
+   "mood": "tense"
+  },
+  {
+   "bg": "hospital",
+   "time": "morning",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [
+    "motes"
+   ],
+   "ai": "medium shot in a hospital corridor, {ARJUN} walking past with a file in his hand, suddenly stopping and turning to stare at {RAMU}'s cracked rough hands with a surprised face",
+   "chars": [
+    {
+     "kind": "oldman",
+     "x": 330,
+     "cloth": [
+      120,
+      80,
+      50
+     ],
+     "pose": "stand",
+     "expr": "sad"
+    },
+    {
+     "kind": "man",
+     "x": 720,
+     "cloth": [
+      240,
+      240,
+      245
+     ],
+     "pose": "think",
+     "expr": "surprised"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "तभी पास से गुज़रते एक डॉक्टर ठिठक गए। उनकी नज़र काका के फटे हाथों पर टिक गई।",
+     "show": "एक डॉक्टर ठिठक गए…\nनज़र काका के हाथों पर!"
+    },
+    {
+     "text": "काका… आप कौन से बस अड्डे पर बैठते हो?",
+     "show": "\"काका… कौन से बस\nअड्डे पर बैठते हो?\"",
+     "who": 1,
+     "voice": "man"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 0.3
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "bg": "hospital",
+   "time": "sunset",
+   "cam": "in",
+   "focus": [
+    540,
+    1350
+   ],
+   "fx": [],
+   "ai": "close-up at sunset in the hospital corridor with orange light from a window, {RAMU} looking confused and alone on a steel bench, the corridor empty behind him",
+   "chars": [
+    {
+     "kind": "oldman",
+     "x": 540,
+     "cloth": [
+      120,
+      80,
+      50
+     ],
+     "pose": "think",
+     "expr": "sad"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "text": "सदर बस अड्डा, साहब।",
+     "show": "\"सदर बस अड्डा, साहब।\"",
+     "who": 0
+    },
+    {
+     "text": "डॉक्टर बिना कुछ कहे चले गए। शाम हो गई… पैसे अब भी नहीं थे।",
+     "show": "डॉक्टर चुपचाप चले गए…\nपैसे अब भी नहीं!"
+    },
+    {
+     "text": "और तभी गलियारे में… किसी ने पुकारा — पापा!",
+     "show": "तभी किसी ने पुकारा…\n\"पापा!\"",
+     "voice": "man",
+     "pre": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "door",
+     "at": 3.5
+    }
+   ],
+   "mood": "tense"
+  }
+ ]
+}
